@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s5_03",
+  "x_nodeName": "秋招提前批的宣讲会",
+  "semester": "s5",
+  "elapsedWeeks": 5,
+  "planSlots": 2,
+  "events": {
+    "node": "S5-03",
+    "relation": "S5-06",
+    "encounter": null
+  },
+  "x_window": "win.s5_27",
+  "sceneId": "classroom",
+  "x_transition": "宣讲会那天下午，你从图书馆出来，去教室占座。",
+  "facts": [],
+  "fallbackText": "秋招提前批的宣讲会：台上报出一个数字，台下有人低头算。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

@@ -1,0 +1,5476 @@
+[
+  {
+    "semesterId": "s1",
+    "id": "E01",
+    "title": "第一晚的闹钟",
+    "weeks": [
+      3,
+      4
+    ],
+    "scene": "gate",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "报到那天下了雨。宿舍在六楼，没有电梯。你把最后一个纸箱拖进门时，艾小同已经把自己的桌面擦了两遍。"
+      },
+      {
+        "who": "旁白",
+        "text": "张火善躺在床上刷手机，头也不抬地问你是哪里人。万不可戴着耳机，床帘拉了一半。"
+      },
+      {
+        "who": "艾小同",
+        "text": "明天六点半，别迟到。",
+        "ch": "chen",
+        "expr": "neutral"
+      },
+      {
+        "who": "旁白",
+        "text": "晚上十点，艾小同把闹钟定在六点半。张火善从床上坐起来，说，走，去吃夜宵。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "跟他们去吃夜宵",
+        "effects": {
+          "money": -60,
+          "energy": -2,
+          "pressure": -4,
+          "rel": {
+            "zhao": 6,
+            "lin": 2
+          }
+        },
+        "result": "南门的烧烤摊烟很大。张火善认识老板，多送了一盘花生。你回到宿舍时，已经快十二点。",
+        "archetype": "relational"
+      },
+      {
+        "text": "留下整理床铺，早点睡",
+        "effects": {
+          "energy": 6,
+          "focus": 2,
+          "sleep": -1,
+          "rel": {
+            "chen": 3
+          },
+          "study": 6
+        },
+        "result": "你把书一本本摆上架。艾小同看了一眼，说，明天六点半，别迟到。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E01": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "一个人下楼走走",
+        "effects": {
+          "pressure": -5,
+          "boundary": 2,
+          "selfTrust": 2
+        },
+        "result": "操场上还有人在跑步。你绕着走了两圈，给家里发了条「到了」。",
+        "archetype": "safe",
+        "infoText": [
+          "",
+          "室友关系会因此定一个调子。",
+          "大约 ±3 点关系，影响第一晚。",
+          "关系 +2–6；选错会让你第一周更累。"
+        ]
+      }
+    ],
+    "sfx": "door",
+    "slot": "B",
+    "threadId": "th.chen",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "chen",
+    "yearbookText": "「第一晚的闹钟」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E30"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E02A",
+    "title": "军训开营",
+    "category": "military",
+    "weeks": [
+      1,
+      1
+    ],
+    "forced": true,
+    "scene": "sports",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "报到后的第二天，军训开营。操场被分成一个个方阵，教官的声音从扩音器里传出来。"
+      },
+      {
+        "who": "教官",
+        "text": "从今天起，你们是一个排。站好了，别给集体丢人。",
+        "expr": "serious"
+      },
+      {
+        "who": "旁白",
+        "text": "太阳刚过九点，塑胶跑道已经开始发烫。你听见旁边有人小声骂了一句。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "认真站军姿，把动作做标准",
+        "effects": {
+          "energy": -8,
+          "selfTrust": 3,
+          "fame": 2,
+          "rel": {
+            "chen": 2
+          }
+        },
+        "result": "你的后背很快湿透。教官在你面前停了两秒，点了下头。",
+        "archetype": "relational"
+      },
+      {
+        "text": "主动当排头兵",
+        "effects": {
+          "energy": -6,
+          "pressure": 2,
+          "fame": 4,
+          "boundary": -1,
+          "rel": {
+            "su": 2
+          },
+          "study": 6
+        },
+        "result": "你站到最前面。全排的视线都落在你的后脑勺上，你一动也不敢动。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E02A": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "找理由去后勤帮忙",
+        "effects": {
+          "energy": 2,
+          "pressure": -2,
+          "fame": -2,
+          "selfTrust": -1
+        },
+        "result": "你搬了一下午矿泉水。方阵那边在喊口号，你假装没听见。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.chen",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "chen",
+    "yearbookText": "「军训开营」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E01"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E02",
+    "title": "军训",
+    "category": "military",
+    "weeks": [
+      2,
+      2
+    ],
+    "forced": true,
+    "scene": "sports",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "军训第二天，太阳把操场晒得发白。教官让每个排选一个通讯员，负责送水、传话、写简报。"
+      },
+      {
+        "who": "旁白",
+        "text": "方阵里有人小声说，通讯员不用一直站着。"
+      },
+      {
+        "who": "教官",
+        "text": "想干的举手。别勉强。",
+        "expr": "serious"
+      }
+    ],
+    "choices": [
+      {
+        "text": "站完自己的方阵",
+        "effects": {
+          "energy": -10,
+          "focus": 2,
+          "selfTrust": 2,
+          "fame": 2,
+          "rel": {
+            "chen": 3,
+            "su": 3
+          }
+        },
+        "result": "你的后背湿透了。休息时，艾小同递过来一瓶水，没说话。",
+        "archetype": "relational"
+      },
+      {
+        "text": "举手当通讯员",
+        "effects": {
+          "energy": -4,
+          "pressure": -2,
+          "boundary": 1,
+          "fame": 3,
+          "rel": {
+            "zhou": 2
+          },
+          "flags": {
+            "correspondent": true
+          }
+        },
+        "result": "你抱着一箱矿泉水在队伍之间跑。教官记住了你的名字。",
+        "archetype": "safe"
+      },
+      {
+        "text": "找辅导员请病假",
+        "effects": {
+          "energy": 6,
+          "pressure": 2,
+          "selfTrust": -3,
+          "fame": -2,
+          "rel": {
+            "chen": -3
+          },
+          "study": 6
+        },
+        "result": "戚姐给你开了假条。你躺在宿舍里，听见楼下喊口号，翻了个身。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E02": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "先不追这条线",
+        "effects": {},
+        "result": "你把这件事放下了。之后它偶尔还会被想起来。",
+        "archetype": "exit",
+        "closeThread": true
+      }
+    ],
+    "slot": "A",
+    "threadId": "th.node.s1_02",
+    "replayable": false,
+    "tags": [
+      "story"
+    ],
+    "yearbookText": "「军训」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E03",
+    "title": "班委竞选",
+    "weeks": [
+      2,
+      3
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "第一次班会，辅导员戚姐让大家竞选班委。艾小同第一个上台，PPT 做得像答辩。"
+      },
+      {
+        "who": "戚姐",
+        "text": "大学和高中不一样，班委不是管人的，是跑腿的。",
+        "ch": "teacher",
+        "expr": "smile"
+      },
+      {
+        "who": "旁白",
+        "text": "轮到你时，教室里安静了两秒。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "上台竞选",
+        "effects": {
+          "pressure": 4,
+          "selfTrust": 4,
+          "boundary": -2,
+          "rel": {
+            "chen": 2
+          },
+          "flags": {
+            "officer": true
+          },
+          "study": 6
+        },
+        "result": "你说了三分钟，下来时手心全是汗。票数不高，但戚姐把你的名字记在了备选里。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E03": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "帮艾小同拉票",
+        "effects": {
+          "pressure": -2,
+          "rel": {
+            "chen": 6
+          },
+          "flags": {
+            "helpedSu": true
+          }
+        },
+        "result": "你替艾小同发了半小时消息。他说，谢谢，改天请你喝奶茶。",
+        "archetype": "relational"
+      },
+      {
+        "text": "低头看手机",
+        "effects": {
+          "energy": 4,
+          "rel": {
+            "chen": -2
+          }
+        },
+        "result": "竞选结束时，你只记得窗外的树。艾小同当了班长。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.teacher",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "teacher",
+    "yearbookText": "「班委竞选」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E32"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E04",
+    "title": "百团大战",
+    "weeks": [
+      2,
+      4
+    ],
+    "scene": "gate",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "百团大战把主干道摆满了。陈舒涵的摊位在最里面，桌上放着一摞没发完的报名表。"
+      },
+      {
+        "who": "陈舒涵",
+        "text": "加一个吧，大学总得认识点人。",
+        "ch": "zhou",
+        "expr": "smile"
+      }
+    ],
+    "choices": [
+      {
+        "text": "填表加入",
+        "effects": {
+          "energy": -3,
+          "pressure": 1,
+          "rel": {
+            "zhou": 5
+          },
+          "flags": {
+            "club": true
+          }
+        },
+        "result": "你在报名表上写下名字。陈舒涵把群二维码递给你，说，周三晚上有例会。",
+        "archetype": "relational"
+      },
+      {
+        "text": "只留个微信",
+        "effects": {
+          "pressure": -1,
+          "rel": {
+            "zhou": 1
+          },
+          "study": 6
+        },
+        "result": "你扫了码，没有进群。陈舒涵也没再问。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E04": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "一个都不加",
+        "effects": {
+          "energy": 2,
+          "boundary": 2,
+          "pressure": -2
+        },
+        "result": "你从人群里挤出去。傍晚的操场很空，你忽然觉得轻松。",
+        "archetype": "safe"
+      },
+      {
+        "text": "先不追这条线",
+        "effects": {},
+        "result": "你把这件事放下了。之后它偶尔还会被想起来。",
+        "archetype": "exit",
+        "closeThread": true
+      }
+    ],
+    "slot": "A",
+    "threadId": "th.node.s1_03",
+    "replayable": false,
+    "tags": [
+      "story"
+    ],
+    "yearbookText": "「百团大战」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E05",
+    "title": "万不可没去上课",
+    "weeks": [
+      3,
+      5
+    ],
+    "scene": "classroom",
+    "time": "morning",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "周三上午，万不可的床帘还拉着。群里点名已经点到第三次。"
+      },
+      {
+        "who": "万不可",
+        "text": "帮我答个到。老师不会看的。",
+        "ch": "lin",
+        "expr": "tired"
+      }
+    ],
+    "choices": [
+      {
+        "text": "掀开帘子叫他",
+        "effects": {
+          "energy": -2,
+          "pressure": 2,
+          "rel": {
+            "lin": 6
+          },
+          "selfTrust": 1
+        },
+        "result": "他骂了一句，还是爬起来了。路上买了两个包子，塞给你一个。",
+        "archetype": "relational"
+      },
+      {
+        "text": "替他答到",
+        "effects": {
+          "pressure": 3,
+          "selfTrust": -2,
+          "rel": {
+            "lin": 4
+          },
+          "flags": {
+            "coverLin": true
+          },
+          "study": 6
+        },
+        "result": "老师念到他的名字，你说「到」。万不可在床上翻了个身，继续睡。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E05": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "装作没看见",
+        "effects": {
+          "energy": 1,
+          "rel": {
+            "lin": -4
+          },
+          "pressure": 1
+        },
+        "result": "你背着书包出门。门关上的时候，屋里没有声音。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.dorm",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "world": true,
+    "yearbookText": "「万不可没去上课」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E40"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E06",
+    "title": "高数小测",
+    "weeks": [
+      4,
+      4
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "高数课上，老师发了一张没有预告的小测卷。题目不难，但你没有复习。"
+      },
+      {
+        "who": "旁白",
+        "text": "前排的张惠已经把第一页写满了。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "硬着头皮做",
+        "effects": {
+          "study": 6,
+          "target": "math",
+          "pressure": 2,
+          "selfTrust": 1
+        },
+        "result": "最后一道大题只写了一半。交卷时，你记住了那个没解出来的积分。",
+        "archetype": "safe"
+      },
+      {
+        "text": "空着，回去再补",
+        "effects": {
+          "selfTrust": -3,
+          "pressure": 2,
+          "study": 6
+        },
+        "result": "你把卷子翻过来，趴在桌上。下课铃响得很慢。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E06": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "考完找张惠借笔记",
+        "effects": {
+          "study": 5,
+          "target": "math",
+          "rel": {
+            "su": 4
+          },
+          "boundary": -1
+        },
+        "result": "张惠把笔记本推过来，说，别抄，看不懂就问我。",
+        "archetype": "relational"
+      },
+      {
+        "text": "先不追这条线",
+        "effects": {},
+        "result": "你把这件事放下了。之后它偶尔还会被想起来。",
+        "archetype": "exit",
+        "closeThread": true
+      }
+    ],
+    "slot": "A",
+    "threadId": "th.node.s1_04",
+    "replayable": false,
+    "tags": [
+      "story"
+    ],
+    "yearbookText": "「高数小测」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E07",
+    "title": "食堂拼桌",
+    "weeks": [
+      4,
+      6
+    ],
+    "scene": "canteen",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "食堂二楼，你端着餐盘找位置。靠窗那桌只坐了一个人，正低头看一本很厚的书。"
+      },
+      {
+        "who": "旁白",
+        "text": "{{lover}}抬头看了你一眼，把对面的包挪开。"
+      },
+      {
+        "who": "{{lover}}",
+        "text": "这里没人。",
+        "ch": "lover",
+        "expr": "soft"
+      }
+    ],
+    "choices": [
+      {
+        "text": "坐下来聊几句",
+        "effects": {
+          "pressure": -3,
+          "selfTrust": 2,
+          "rel": {
+            "lover": 5
+          },
+          "flags": {
+            "loverClose": true
+          }
+        },
+        "result": "你们从课程聊到高中。饭凉了，谁也没先走。",
+        "archetype": "relational"
+      },
+      {
+        "text": "点头，换个位置",
+        "effects": {
+          "energy": 1,
+          "study": 6
+        },
+        "result": "你坐到了隔壁桌。那本书的封面你其实有点好奇。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E07": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "帮TA占着座位",
+        "effects": {
+          "pressure": -1,
+          "rel": {
+            "lover": 3
+          }
+        },
+        "result": "你指了指对面的空位。{{lover}}愣了一下，笑了。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.lover",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "lover",
+    "yearbookText": "「食堂拼桌」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E21"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E08",
+    "title": "张火善的夜宵",
+    "weeks": [
+      5,
+      6
+    ],
+    "scene": "sports",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "张火善晚上十一点在群里发定位：南门烧烤，来不来。"
+      },
+      {
+        "who": "旁白",
+        "text": "艾小同已经睡了。万不可的游戏刚开一局。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "去，吃到十二点",
+        "effects": {
+          "money": -50,
+          "energy": -3,
+          "pressure": -4,
+          "rel": {
+            "zhao": 5,
+            "lin": 2
+          }
+        },
+        "result": "你们聊到宿舍关门。张火善说他认识半个学校的人，说完自己先笑了。",
+        "archetype": "relational"
+      },
+      {
+        "text": "不去，背半小时单词",
+        "effects": {
+          "focus": 2,
+          "selfTrust": 2,
+          "rel": {
+            "zhao": -3
+          },
+          "english": 2,
+          "study": 6
+        },
+        "result": "你戴上耳机。十一点半，楼下传来张火善和别人说笑的声音。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E08": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "去坐一会儿就回",
+        "effects": {
+          "money": -30,
+          "pressure": -2,
+          "rel": {
+            "zhao": 2
+          },
+          "boundary": 1
+        },
+        "result": "你喝了半瓶汽水，说还有作业。张火善挥挥手，没留你。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「张火善的夜宵」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E53"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E09",
+    "title": "母亲的电话",
+    "weeks": [
+      5,
+      7
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "周四晚上，母亲打来电话。她先问你吃饭没有，又说家里降温了。"
+      },
+      {
+        "who": "母亲",
+        "text": "钱够不够？不够就说，别自己硬撑。",
+        "ch": "mom",
+        "expr": "soft"
+      }
+    ],
+    "choices": [
+      {
+        "text": "陪她聊久一点",
+        "effects": {
+          "pressure": -4,
+          "energy": -1,
+          "rel": {
+            "family": 6
+          }
+        },
+        "result": "她讲了邻居家孩子的事，讲到一半说，算了，你忙你的。挂了电话，你在阳台站了一会儿。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说忙，改天再打",
+        "effects": {
+          "pressure": 2,
+          "rel": {
+            "family": -4
+          },
+          "study": 6
+        },
+        "result": "你听见她「哦」了一声。屏幕暗下去，还有 37 秒的通话记录。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E09": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说生活费不太够",
+        "effects": {
+          "money": 300,
+          "pressure": -2,
+          "rel": {
+            "family": 2
+          },
+          "selfTrust": -1
+        },
+        "result": "第二天中午，卡里多了五百。转账备注写着：买点水果。",
+        "archetype": "safe"
+      }
+    ],
+    "sfx": "phone",
+    "slot": "B",
+    "threadId": "th.mom",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "mom",
+    "yearbookText": "「母亲的电话」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E10",
+    "title": "第一次例会",
+    "weeks": [
+      6,
+      7
+    ],
+    "scene": "gate",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "社团第一次例会，陈舒涵把一叠活动表拍在桌上。"
+      },
+      {
+        "who": "陈舒涵",
+        "text": "这学期有三个活动，谁想试试负责？",
+        "ch": "zhou",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "接下一个活动",
+        "effects": {
+          "energy": -4,
+          "pressure": 2,
+          "rel": {
+            "zhou": 4
+          },
+          "flags": {
+            "clubActive": true
+          }
+        },
+        "result": "陈舒涵把活动表推到你面前，说，有问题随时问我。她的手机又响了。",
+        "archetype": "relational"
+      },
+      {
+        "text": "先跟着看看",
+        "effects": {
+          "energy": 1,
+          "pressure": -1,
+          "rel": {
+            "zhou": -2
+          },
+          "study": 6
+        },
+        "result": "你坐在最后一排，记了几行。散会时，陈舒涵看了你一眼。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E10": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说想退出",
+        "effects": {
+          "pressure": -2,
+          "boundary": 2,
+          "rel": {
+            "zhou": -4
+          },
+          "unflag": [
+            "club"
+          ],
+          "flags": {
+            "clubQuit": true
+          }
+        },
+        "result": "陈舒涵点点头，说没事，想清楚了就好。你把群消息设成了免打扰。",
+        "archetype": "safe"
+      }
+    ],
+    "requirements": {
+      "flag": "club"
+    },
+    "slot": "B",
+    "threadId": "th.zhou",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhou",
+    "yearbookText": "「第一次例会」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E37"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E11",
+    "title": "图书馆的座位",
+    "weeks": [
+      6,
+      8
+    ],
+    "scene": "library",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "图书馆四楼，你刚把书摊开，对面的人说这个位置他一直在坐。"
+      },
+      {
+        "who": "旁白",
+        "text": "桌上确实放着一本占座的书，但已经落了灰。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "跟他讲道理",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": 1,
+          "study": 6
+        },
+        "result": "你们把管理员叫来了。那个人收起书，走的时候碰倒了你的水杯。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E11": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "换一层",
+        "effects": {
+          "energy": -1,
+          "focus": 1
+        },
+        "result": "你在三楼找到一个靠窗的位置。阳光有点刺眼，但很安静。",
+        "archetype": "safe"
+      },
+      {
+        "text": "去找管理员",
+        "effects": {
+          "pressure": -1,
+          "rel": {
+            "su": 1
+          }
+        },
+        "result": "管理员把占座的书收走了。你坐下时，心跳还有点快。",
+        "archetype": "relational"
+      },
+      {
+        "text": "先不追这条线",
+        "effects": {},
+        "result": "你把这件事放下了。之后它偶尔还会被想起来。",
+        "archetype": "exit",
+        "closeThread": true
+      }
+    ],
+    "slot": "A",
+    "threadId": "th.node.s1_05",
+    "replayable": false,
+    "tags": [
+      "story"
+    ],
+    "yearbookText": "「图书馆的座位」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E12",
+    "title": "孔嘉昕想转专业",
+    "weeks": [
+      7,
+      9
+    ],
+    "scene": "gate",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "选修课上，孔嘉昕坐在你旁边。她翻着培养方案，突然说，我想转专业。"
+      },
+      {
+        "who": "孔嘉昕",
+        "text": "你会不会觉得我很任性？",
+        "ch": "ke",
+        "expr": "sad"
+      }
+    ],
+    "choices": [
+      {
+        "text": "认真听她说完",
+        "effects": {
+          "pressure": -2,
+          "rel": {
+            "ke": 5
+          },
+          "selfTrust": 2
+        },
+        "result": "她讲了一节课，从高中讲到现在。下课铃响时，她说，你是第一个没劝我的人。",
+        "archetype": "relational"
+      },
+      {
+        "text": "劝她再想想",
+        "effects": {
+          "rel": {
+            "ke": 1
+          },
+          "pressure": 1,
+          "study": 6
+        },
+        "result": "她说，我知道。然后合上了培养方案。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E12": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说自己也不懂",
+        "effects": {
+          "rel": {
+            "ke": 2
+          }
+        },
+        "result": "她笑了一下，说，至少你诚实。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.classroom",
+    "replayable": true,
+    "tags": [
+      "study"
+    ],
+    "world": true,
+    "yearbookText": "「孔嘉昕想转专业」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E14"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E13",
+    "title": "艾小同借笔记",
+    "weeks": [
+      7,
+      9
+    ],
+    "scene": "classroom",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "艾小同站在你桌边，手里拿着高数作业本。"
+      },
+      {
+        "who": "艾小同",
+        "text": "你上周的笔记，能借我看看吗？",
+        "ch": "chen",
+        "expr": "awkward"
+      },
+      {
+        "who": "旁白",
+        "text": "他很少开口。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "借给他",
+        "effects": {
+          "rel": {
+            "chen": 6
+          },
+          "selfTrust": 2,
+          "promise": {
+            "id": "E13:chen-notes",
+            "who": "艾小同",
+            "text": "期末前整理一份高数笔记共享版",
+            "weeks": 6
+          }
+        },
+        "result": "他翻了两页，说，这里你记错了。然后坐下来，给你讲了一遍。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说自己也没记全",
+        "effects": {
+          "boundary": 2,
+          "rel": {
+            "chen": -5
+          },
+          "pressure": -1
+        },
+        "result": "他站了两秒，说，好。作业本被他捏出了一道折痕。",
+        "archetype": "safe"
+      },
+      {
+        "text": "一起复习",
+        "effects": {
+          "energy": -4,
+          "study": 6,
+          "target": "math",
+          "rel": {
+            "chen": 4
+          },
+          "focus": 2
+        },
+        "result": "你们在自习室坐到十点。他讲题很快，但会停下来等你。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E13": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.chen",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "chen",
+    "yearbookText": "「艾小同借笔记」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E64"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E14",
+    "title": "期中周",
+    "weeks": [
+      8,
+      8
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "第八周，教学楼的灯亮到很晚。期中考试排在下周，四门课的老师都说会算进总评。"
+      },
+      {
+        "who": "旁白",
+        "text": "你还有几天。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "稳妥复习，保住状态",
+        "effects": {
+          "strategy": "steady",
+          "study": 10,
+          "energy": -6,
+          "pressure": 2
+        },
+        "result": "你把每门课的重点过了一遍。没有押题，也没有漏掉太多。",
+        "archetype": "safe"
+      },
+      {
+        "text": "全力冲刺，赌一把",
+        "effects": {
+          "strategy": "rush",
+          "study": 6,
+          "energy": -12,
+          "pressure": 5,
+          "selfTrust": 2
+        },
+        "result": "你连续三个晚上坐到闭馆。回去的路上，路灯把你的影子拉得很长。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E14": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "保底求过，先保睡眠",
+        "effects": {
+          "strategy": "safe",
+          "study": 6,
+          "energy": -2,
+          "pressure": -2,
+          "boundary": 1
+        },
+        "result": "你把最基础的部分看了一遍，十一点准时上床。心里还是有点不踏实。",
+        "archetype": "relational"
+      }
+    ],
+    "forced": true,
+    "slot": "C",
+    "threadId": "th.world.classroom",
+    "replayable": true,
+    "tags": [
+      "study"
+    ],
+    "world": true,
+    "yearbookText": "「期中周」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E16"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E15",
+    "title": "期中成绩",
+    "weeks": [
+      9,
+      9
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "期中成绩贴在教学系统里，刷新了三次才出来。"
+      },
+      {
+        "who": "旁白",
+        "text": "张惠在班群里发了句「大家别太在意」，然后又撤回了。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "找老师问错题",
+        "effects": {
+          "selfTrust": 2,
+          "pressure": -2,
+          "study": 3
+        },
+        "result": "老师把卷子翻到最后一页，说，你这道题思路是对的，步骤太急。",
+        "archetype": "safe"
+      },
+      {
+        "text": "请张惠吃饭取经",
+        "effects": {
+          "money": -80,
+          "rel": {
+            "su": 5
+          },
+          "pressure": -2,
+          "study": 3
+        },
+        "result": "张惠把她的复习表拍给你。她说，别照抄，每个人不一样。",
+        "archetype": "relational"
+      },
+      {
+        "text": "一个人消化",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": 1,
+          "boundary": 1,
+          "study": 6
+        },
+        "result": "你把成绩单截了图，又删掉。晚上照常去上了自习。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E15": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.su",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "su",
+    "yearbookText": "「期中成绩」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E57"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E16",
+    "title": "四级报名",
+    "weeks": [
+      9,
+      11
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "班群转发了四级报名通知，截止周五。有人说大一考太早，也有人说越早越好。"
+      },
+      {
+        "who": "旁白",
+        "text": "报名费三十块。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "报名",
+        "effects": {
+          "money": -30,
+          "pressure": 2,
+          "english": 4,
+          "flags": {
+            "cet4": true
+          },
+          "study": 6
+        },
+        "result": "你填完信息，付款成功。下次再打开这个页面，就是十二月了。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E16": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "不报，下学期再说",
+        "effects": {
+          "pressure": -1,
+          "boundary": 1
+        },
+        "result": "你把通知划过去。宿舍里只有张火善报了名。",
+        "archetype": "safe"
+      },
+      {
+        "text": "问问学长再决定",
+        "effects": {
+          "pressure": -1,
+          "selfTrust": 1,
+          "flags": {
+            "cet4": true
+          },
+          "english": 2,
+          "money": -30
+        },
+        "result": "学长说，早考早解脱。你听完，还是把名报了。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.classroom",
+    "replayable": true,
+    "tags": [
+      "study"
+    ],
+    "world": true,
+    "yearbookText": "「四级报名」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E41"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E17",
+    "title": "万不可的通宵",
+    "weeks": [
+      10,
+      11
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "凌晨两点，万不可的键盘还在响。你翻身，看见他屏幕上的排位又掉了一段。"
+      },
+      {
+        "who": "万不可",
+        "text": "你先睡，我打完这局。",
+        "ch": "lin",
+        "expr": "tired"
+      }
+    ],
+    "choices": [
+      {
+        "text": "叫他一起去吃早饭",
+        "effects": {
+          "energy": -2,
+          "rel": {
+            "lin": 6
+          },
+          "selfTrust": 2
+        },
+        "result": "天亮时你们坐在食堂。他吃了两碗粥，说，好久没这么早吃过饭。",
+        "archetype": "relational"
+      },
+      {
+        "text": "陪他打一局",
+        "effects": {
+          "energy": -4,
+          "pressure": -3,
+          "rel": {
+            "lin": 4
+          },
+          "focus": -2
+        },
+        "result": "你输得很惨。他笑了很久，说，你这操作还不如我。",
+        "archetype": "safe"
+      },
+      {
+        "text": "戴上耳塞",
+        "effects": {
+          "energy": 1,
+          "rel": {
+            "lin": -3
+          },
+          "study": 6
+        },
+        "result": "你翻了个身。键盘声一直响到天快亮。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E17": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.lin",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "lin",
+    "yearbookText": "「万不可的通宵」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E42"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E18",
+    "title": "社团活动",
+    "weeks": [
+      10,
+      12
+    ],
+    "scene": "club",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "社团要办一场活动，陈舒涵把物料清单发给你。"
+      },
+      {
+        "who": "陈舒涵",
+        "text": "这次你多担一点，我下个月就退了。",
+        "ch": "zhou",
+        "expr": "serious"
+      }
+    ],
+    "choices": [
+      {
+        "text": "接下主要工作",
+        "effects": {
+          "energy": -6,
+          "pressure": 3,
+          "rel": {
+            "zhou": 6
+          },
+          "boundary": -2,
+          "selfTrust": 2,
+          "flags": {
+            "clubStar": true
+          }
+        },
+        "result": "活动结束已经十一点。陈舒涵请你喝了瓶汽水，说，你比我当年靠谱。",
+        "archetype": "relational"
+      },
+      {
+        "text": "只出人，不出力",
+        "effects": {
+          "energy": -2,
+          "rel": {
+            "zhou": -2
+          },
+          "study": 6
+        },
+        "result": "你搬了几箱水就站在一边。陈舒涵没说什么，只是自己把剩下的活干完了。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E18": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "推掉，这周太忙",
+        "effects": {
+          "pressure": -2,
+          "boundary": 2,
+          "rel": {
+            "zhou": -4
+          }
+        },
+        "result": "陈舒涵说理解，转头把清单发给了别人。群里很快刷起了「收到」。",
+        "archetype": "safe"
+      }
+    ],
+    "req": {
+      "flags": [
+        "club"
+      ],
+      "notFlags": [
+        "clubQuit"
+      ]
+    },
+    "slot": "B",
+    "threadId": "th.zhou",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhou",
+    "yearbookText": "「社团活动」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E46"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E19",
+    "title": "父亲的电话",
+    "weeks": [
+      11,
+      13
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "父亲很少主动打电话。这次他先问了你专业课难不难，又沉默了一会儿。"
+      },
+      {
+        "who": "父亲",
+        "text": "你妈让我问你，钱够不够。",
+        "ch": "dad",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "跟他聊聊专业",
+        "effects": {
+          "pressure": -2,
+          "rel": {
+            "family": 4
+          },
+          "selfTrust": 1
+        },
+        "result": "他听不太懂，但一直「嗯」。挂电话前，他说，学不明白就问老师，别硬撑。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说钱还够",
+        "effects": {
+          "money": 200,
+          "pressure": 1,
+          "rel": {
+            "family": 1
+          }
+        },
+        "result": "他说，不够就说。第二天卡里多了一笔钱，备注还是空的。",
+        "archetype": "safe"
+      },
+      {
+        "text": "说都挺好的",
+        "effects": {
+          "pressure": 2,
+          "rel": {
+            "family": -2
+          },
+          "study": 6
+        },
+        "result": "他沉默了几秒，说，那就好。电话挂得比平时快。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E19": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "sfx": "phone",
+    "slot": "B",
+    "threadId": "th.dad",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "dad",
+    "yearbookText": "「父亲的电话」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E20",
+    "title": "入冬生病",
+    "weeks": [
+      12,
+      13
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "rain",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "入冬后第一场雨，你开始咳嗽。宿舍里三个人都感冒了。"
+      },
+      {
+        "who": "旁白",
+        "text": "校医院排队要一小时，挂号十五块。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "去校医院",
+        "effects": {
+          "money": -150,
+          "energy": 10,
+          "pressure": -4,
+          "flags": {
+            "sick": true
+          }
+        },
+        "result": "医生说是普通感冒，开了两盒药。你回宿舍睡了一下午，醒来时天已经黑了。",
+        "archetype": "safe"
+      },
+      {
+        "text": "硬扛，多喝热水",
+        "effects": {
+          "energy": -8,
+          "pressure": 3,
+          "focus": -3,
+          "study": 6
+        },
+        "result": "你裹着被子去了教室。老师讲到一半，你咳得停不下来。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E20": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "早睡两天",
+        "effects": {
+          "energy": 6,
+          "pressure": -3,
+          "sleep": -1
+        },
+        "result": "你八点半就洗了澡。第二天醒来，喉咙还是疼，但脑子清楚了一点。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.dorm",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "world": true,
+    "yearbookText": "「入冬生病」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E25"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E21",
+    "title": "英语角",
+    "weeks": [
+      12,
+      13
+    ],
+    "scene": "library",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "英语角在图书馆地下室，每周三晚。{{lover}}在门口发传单，看见你，招了招手。"
+      },
+      {
+        "who": "{{lover}}",
+        "text": "今天聊「你理想的生活」。来吗？",
+        "ch": "lover",
+        "expr": "smile"
+      }
+    ],
+    "choices": [
+      {
+        "text": "进去，和TA一组",
+        "effects": {
+          "pressure": -3,
+          "english": 4,
+          "rel": {
+            "lover": 4
+          }
+        },
+        "result": "你说得很慢，TA一直没打断你。结束以后，TA说，你刚才那句说得挺好。",
+        "archetype": "relational"
+      },
+      {
+        "text": "进去，自己练口语",
+        "effects": {
+          "english": 3,
+          "selfTrust": 1,
+          "study": 6
+        },
+        "result": "你站在角落，跟着读了几段。没有人注意到你，你却放松了下来。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E21": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说还有作业，先走",
+        "effects": {
+          "study": 3,
+          "pressure": -1
+        },
+        "result": "TA说，下次再来。你点点头，背着书包回了自习室。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.lover",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "lover",
+    "yearbookText": "「英语角」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E22",
+    "title": "期末复习计划",
+    "weeks": [
+      13,
+      13
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "第十四周，离期末还有两周。宿舍里开始讨论复习计划。"
+      },
+      {
+        "who": "张火善",
+        "text": "去图书馆包个座，谁也别想跑。",
+        "ch": "zhao",
+        "expr": "smile"
+      },
+      {
+        "who": "万不可",
+        "text": "在宿舍也能看。",
+        "ch": "lin",
+        "expr": "tired"
+      }
+    ],
+    "choices": [
+      {
+        "text": "跟他们组队自习",
+        "effects": {
+          "study": 8,
+          "rel": {
+            "su": 3,
+            "zhao": 2
+          },
+          "pressure": 1
+        },
+        "result": "四个人占了同一张长桌。张火善看了十分钟书就开始玩手机，但有人一起，确实坐得住。",
+        "archetype": "relational"
+      },
+      {
+        "text": "按自己的节奏来",
+        "effects": {
+          "study": 6,
+          "focus": 3,
+          "boundary": 1
+        },
+        "result": "你列了一张表，按科目排到考试前一天。表贴在床头，每天划掉一行。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E22": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "先摆两天再说",
+        "effects": {
+          "energy": 4,
+          "pressure": -3,
+          "study": -4
+        },
+        "result": "你打了两天游戏。第三天打开书，发现上次看到哪一页都忘了。",
+        "archetype": "safe"
+      },
+      {
+        "text": "把整理好的高数笔记共享给艾小同",
+        "effects": {
+          "study": 6,
+          "rel": {
+            "chen": 4
+          },
+          "promiseResult": {
+            "id": "E13:chen-notes",
+            "status": "kept"
+          }
+        },
+        "result": "你把笔记复印了一份，夹进他桌上的书里。他没说什么，第二天在你桌上放了一瓶水。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E22": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「期末复习计划」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E23"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E23",
+    "title": "张火善借钱",
+    "weeks": [
+      13,
+      14
+    ],
+    "scene": "dorm",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "张火善在楼道里拦住你。他说家里这个月没打钱，想借三百，下周还。"
+      },
+      {
+        "who": "张火善",
+        "text": "真的下周就还。",
+        "ch": "zhao",
+        "expr": "awkward"
+      },
+      {
+        "who": "旁白",
+        "text": "他手机还在响，屏幕上是没回的消息。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "借给他",
+        "effects": {
+          "money": -300,
+          "rel": {
+            "zhao": 8
+          },
+          "pressure": 2
+        },
+        "result": "他连说了三声谢谢。下周他没有提还钱的事，你也没有问。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说自己也紧",
+        "effects": {
+          "boundary": 3,
+          "rel": {
+            "zhao": -5
+          },
+          "pressure": -1
+        },
+        "result": "他说没事，转身去敲了隔壁的门。你听见他又把同样的话说了一遍。",
+        "archetype": "safe"
+      },
+      {
+        "text": "问清楚再决定",
+        "effects": {
+          "rel": {
+            "zhao": 3
+          },
+          "selfTrust": 2,
+          "money": -100,
+          "study": 6
+        },
+        "result": "他讲了很久，最后你借了一百。他接过钱，说，够了。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E23": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「张火善借钱」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E60"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E24",
+    "title": "张惠的排名",
+    "weeks": [
+      13,
+      14
+    ],
+    "scene": "classroom",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "张惠在自习室坐了很久，书一页没翻。"
+      },
+      {
+        "who": "张惠",
+        "text": "我这次可能掉出前五了。",
+        "ch": "su",
+        "expr": "sad"
+      },
+      {
+        "who": "旁白",
+        "text": "她说这话时，没有看你。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "安慰她几句",
+        "effects": {
+          "rel": {
+            "su": 5
+          },
+          "pressure": -2,
+          "selfTrust": 1
+        },
+        "result": "她说，你不用安慰我。说完还是把椅子往你这边挪了一点。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说自己也很慌",
+        "effects": {
+          "rel": {
+            "su": 3
+          },
+          "pressure": 2,
+          "study": 6
+        },
+        "result": "她看了你一眼，说，那我们一起慌吧。然后翻开了书。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E24": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "不知道说什么，走开",
+        "effects": {
+          "rel": {
+            "su": -4
+          },
+          "boundary": 1
+        },
+        "result": "你走到门口，回头看见她还坐在那里。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.su",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "su",
+    "yearbookText": "「张惠的排名」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E44"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E25",
+    "title": "期末冲刺",
+    "weeks": [
+      14,
+      14
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "第十五周，宿舍的灯第一次在十二点前全灭了。"
+      },
+      {
+        "who": "旁白",
+        "text": "艾小同还在背书，张火善在群里发「有没有人一起通宵」。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "通宵冲一把",
+        "effects": {
+          "study": 6,
+          "energy": -14,
+          "pressure": 6,
+          "sleep": 2,
+          "selfTrust": -2
+        },
+        "result": "你在自习室看到天亮。第二天考场上，你盯着卷子，第一道题看了三遍。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E25": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "规律复习，十一点睡",
+        "effects": {
+          "study": 9,
+          "energy": -4,
+          "pressure": 1,
+          "focus": 2
+        },
+        "result": "你按表复习，十一点关灯。隔壁床的台灯亮到很晚，但你没受影响。",
+        "archetype": "safe"
+      },
+      {
+        "text": "放弃最难的一门",
+        "effects": {
+          "study": 4,
+          "pressure": -4,
+          "boundary": 1,
+          "flags": {
+            "giveUp": true
+          }
+        },
+        "result": "你把高数的书合上，去复习另外三门。这个决定让你轻松了一点。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.dorm",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "world": true,
+    "yearbookText": "「期末冲刺」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E26",
+    "title": "期末周",
+    "weeks": [
+      14,
+      14
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "第十六周，期末考试周。考场上不能带手机，监考老师把书包集中放在讲台边。"
+      },
+      {
+        "who": "旁白",
+        "text": "你还有最后一晚。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "稳：按计划过一遍",
+        "effects": {
+          "strategy": "steady",
+          "study": 6,
+          "energy": -4,
+          "pressure": 2
+        },
+        "result": "你把错题本翻了一遍，把该拿的分又确认了一次。",
+        "archetype": "safe"
+      },
+      {
+        "text": "冲：把重点全背下来",
+        "effects": {
+          "strategy": "rush",
+          "study": 6,
+          "energy": -10,
+          "pressure": 5
+        },
+        "result": "你背到凌晨一点。合上书的时候，脑子里全是公式。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E26": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "保：先保证会的不丢分",
+        "effects": {
+          "strategy": "safe",
+          "study": 3,
+          "energy": 2,
+          "pressure": -2
+        },
+        "result": "你只看了最基础的部分，然后早点睡了。",
+        "archetype": "relational"
+      },
+      {
+        "text": "先不追这条线",
+        "effects": {},
+        "result": "你把这件事放下了。之后它偶尔还会被想起来。",
+        "archetype": "exit",
+        "closeThread": true
+      }
+    ],
+    "forced": true,
+    "slot": "A",
+    "threadId": "th.node.s1_06",
+    "replayable": false,
+    "tags": [
+      "story"
+    ],
+    "yearbookText": "「期末周」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E27",
+    "title": "食堂的第一顿饭",
+    "weeks": [
+      1,
+      1
+    ],
+    "scene": "gate",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "放下行李，四个人一起去食堂。窗口排了很长的队，菜单上的字你有一半不认识。"
+      },
+      {
+        "who": "张火善",
+        "text": "第一顿我请，别跟我客气。",
+        "ch": "zhao",
+        "expr": "smile"
+      },
+      {
+        "who": "艾小同",
+        "text": "AA。",
+        "ch": "chen",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "主动把四个人的钱付了",
+        "effects": {
+          "money": -120,
+          "pressure": -2,
+          "rel": {
+            "zhao": 4,
+            "chen": 3,
+            "lin": 3
+          }
+        },
+        "result": "张火善拍着你的肩说够意思。艾小同把钱转给你，你没收。",
+        "archetype": "relational"
+      },
+      {
+        "text": "各付各的",
+        "effects": {
+          "money": -40,
+          "rel": {
+            "zhao": 2
+          },
+          "study": 6
+        },
+        "result": "四个人端着餐盘找了一张靠窗的桌子。饭不算好吃，但吃得很慢。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E27": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说不太饿，先回宿舍",
+        "effects": {
+          "energy": 2,
+          "boundary": 1
+        },
+        "result": "你一个人走回六楼。宿舍很安静，窗外有人在搬行李。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.canteen",
+    "replayable": true,
+    "tags": [
+      "money"
+    ],
+    "world": true,
+    "yearbookText": "「食堂的第一顿饭」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E59"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E28",
+    "title": "报到日的雨",
+    "weeks": [
+      1,
+      1
+    ],
+    "scene": "gate",
+    "time": "day",
+    "weather": "rain",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "校门口的雨下得很密。父亲把后备箱里的编织袋扛下来，母亲还在检查你的录取通知书。"
+      },
+      {
+        "who": "母亲",
+        "text": "到了就给我们发消息。缺什么就买，别省。",
+        "ch": "mom",
+        "expr": "soft"
+      }
+    ],
+    "choices": [
+      {
+        "text": "帮母亲提行李",
+        "effects": {
+          "energy": -2,
+          "rel": {
+            "family": 4
+          }
+        },
+        "result": "她一路说不用，手却没松开。走到宿舍楼下，她的鞋已经湿了。",
+        "archetype": "relational"
+      },
+      {
+        "text": "自己把箱子拖进去",
+        "effects": {
+          "energy": -3,
+          "pressure": 2,
+          "selfTrust": 2,
+          "study": 6
+        },
+        "result": "你让他们先回去。箱子在台阶上磕了一下，你一个人搬上了六楼。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E28": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "和父亲在校门口合影",
+        "effects": {
+          "pressure": -2,
+          "rel": {
+            "family": 3
+          },
+          "flags": {
+            "photo": true
+          }
+        },
+        "result": "父亲站得很直，手不知道放哪。照片里，他的伞歪向了你这边。",
+        "archetype": "safe"
+      },
+      {
+        "text": "先不追这条线",
+        "effects": {},
+        "result": "你把这件事放下了。之后它偶尔还会被想起来。",
+        "archetype": "exit",
+        "closeThread": true
+      }
+    ],
+    "sfx": "door",
+    "slot": "A",
+    "threadId": "th.node.s1_01",
+    "replayable": false,
+    "tags": [
+      "story"
+    ],
+    "yearbookText": "「报到日的雨」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E29",
+    "title": "手机里的高中群",
+    "weeks": [
+      2,
+      3
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "高中群里有人发了新学校的军训照。下面一排「羡慕」，又有人问，你们那边食堂怎么样。"
+      },
+      {
+        "who": "旁白",
+        "text": "你翻着聊天记录，发现自己已经插不上话。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "回几句，问问大家近况",
+        "effects": {
+          "pressure": -3,
+          "selfTrust": 1
+        },
+        "result": "你打了几行字，又删掉一半。群里很快有人回你，问你们学校怎么样。你说了句「挺好」。",
+        "archetype": "safe"
+      },
+      {
+        "text": "把群设成免打扰",
+        "effects": {
+          "focus": 2,
+          "boundary": 2,
+          "pressure": -1,
+          "study": 6
+        },
+        "result": "你把手机扣在桌上。宿舍里，张火善正在讲他高中同桌的事，另外两个人都在笑。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E29": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "发一张宿舍照片",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": -2
+        },
+        "result": "你拍了一张，又删掉，最后只发了一个「还行」。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.dorm",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "world": true,
+    "yearbookText": "「手机里的高中群」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E05"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E30",
+    "title": "早八",
+    "weeks": [
+      3,
+      3
+    ],
+    "scene": "classroom",
+    "time": "morning",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "周一早上八点，闹钟响了三遍。窗帘外面还是灰的。"
+      },
+      {
+        "who": "艾小同",
+        "text": "还有二十分钟。",
+        "ch": "chen",
+        "expr": "serious"
+      }
+    ],
+    "choices": [
+      {
+        "text": "爬起来，赶在上课前到",
+        "effects": {
+          "energy": -4,
+          "focus": 2,
+          "selfTrust": 1,
+          "study": 6
+        },
+        "result": "你踩着铃声进教室，坐到最后一排。老师看了你一眼，没说什么。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E30": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "再睡十分钟",
+        "effects": {
+          "energy": 3,
+          "pressure": 2,
+          "study": -2
+        },
+        "result": "你醒来时已经九点。群里有人发了签到码，已经过期。",
+        "archetype": "safe"
+      },
+      {
+        "text": "让艾小同帮忙带早饭",
+        "effects": {
+          "money": -10,
+          "rel": {
+            "chen": 2
+          },
+          "energy": 1
+        },
+        "result": "他把包子和豆浆放在你桌上，说，下不为例。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.chen",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "chen",
+    "yearbookText": "「早八」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E52"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E31",
+    "title": "洗衣机与晾衣绳",
+    "weeks": [
+      3,
+      3
+    ],
+    "scene": "dorm",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "攒了一周的脏衣服堆在床脚。楼下洗衣机排着队，阳台的晾衣绳也满了。"
+      },
+      {
+        "who": "张火善",
+        "text": "一起洗呗，省水。",
+        "ch": "zhao",
+        "expr": "smile"
+      }
+    ],
+    "choices": [
+      {
+        "text": "手洗，晾在窗边",
+        "effects": {
+          "energy": -2,
+          "pressure": 1,
+          "selfTrust": 1,
+          "study": 6
+        },
+        "result": "你洗到一半，水凉了。衣服挂在窗边，一滴一滴往下淌。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E31": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "排队用洗衣机",
+        "effects": {
+          "money": -8,
+          "energy": 1,
+          "pressure": 1
+        },
+        "result": "你抱着盆等了四十分钟。回宿舍时，衣服已经烘得半干。",
+        "archetype": "safe"
+      },
+      {
+        "text": "攒到周末再说",
+        "effects": {
+          "energy": 1,
+          "pressure": 2,
+          "boundary": 1
+        },
+        "result": "你把盆往床底一推。周末的时候，味道已经不太对了。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「洗衣机与晾衣绳」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E08"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E32",
+    "title": "机房的第一行代码",
+    "weeks": [
+      4,
+      5
+    ],
+    "scene": "lab",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "机房只开了半边灯。你的屏幕上，第一行程序报了一个红色的错。"
+      },
+      {
+        "who": "旁白",
+        "text": "旁边的同学已经运行成功，正在收拾书包。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "自己查文档，慢慢调",
+        "effects": {
+          "energy": -4,
+          "study": 6,
+          "target": "coding",
+          "focus": 2,
+          "selfTrust": 2
+        },
+        "result": "你查了半小时，发现少了一个分号。程序跑起来的时候，你差点笑出声。",
+        "archetype": "safe"
+      },
+      {
+        "text": "问助教",
+        "effects": {
+          "pressure": -1,
+          "study": 4,
+          "target": "coding",
+          "rel": {
+            "teacher": 3
+          }
+        },
+        "result": "助教看了两眼，说，这里缩进错了。你改完，屏幕终于输出了一行字。",
+        "archetype": "relational"
+      },
+      {
+        "text": "抄旁边同学的代码",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": -3,
+          "flags": {
+            "copiedCode": true
+          },
+          "study": 6
+        },
+        "result": "你复制过来，改了几个变量名。作业交了，但你知道那不是自己写的。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E32": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.teacher",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "teacher",
+    "yearbookText": "「机房的第一行代码」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E36"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E33",
+    "title": "操场夜跑",
+    "weeks": [
+      5,
+      6
+    ],
+    "scene": "sports",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "晚上九点，操场上的灯只开了一排。跑道上有人慢跑，也有人坐在看台上打电话。"
+      },
+      {
+        "who": "旁白",
+        "text": "你换上了那双很久没穿的运动鞋。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "跑三圈",
+        "effects": {
+          "energy": -5,
+          "pressure": -6,
+          "focus": 2,
+          "selfTrust": 2
+        },
+        "result": "跑到第二圈的时候你想停，第三圈反而轻松了。汗把外套里面浸湿了。",
+        "archetype": "safe"
+      },
+      {
+        "text": "沿着跑道走两圈",
+        "effects": {
+          "pressure": -3,
+          "boundary": 1,
+          "selfTrust": 1,
+          "study": 6
+        },
+        "result": "你走得很慢。有人从你身边跑过去，带起一点风。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E33": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "坐在看台上发呆",
+        "effects": {
+          "pressure": -4,
+          "selfTrust": 1,
+          "energy": 1
+        },
+        "result": "你看着跑道上的人一圈一圈地经过。什么也没想，时间就过去了。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.sports",
+    "replayable": true,
+    "tags": [
+      "health"
+    ],
+    "world": true,
+    "yearbookText": "「操场夜跑」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E34",
+    "title": "图书馆闭馆音乐",
+    "weeks": [
+      6,
+      7
+    ],
+    "scene": "library",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "九点五十，图书馆的闭馆音乐响起来。周围有人开始收书，也有人假装没听见。"
+      },
+      {
+        "who": "旁白",
+        "text": "你的高数还差一章。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "听完音乐再走",
+        "effects": {
+          "pressure": -3,
+          "selfTrust": 2
+        },
+        "result": "你坐在原位，直到灯灭了一半。走出图书馆时，夜里的风很凉。",
+        "archetype": "safe"
+      },
+      {
+        "text": "收拾东西，回宿舍继续",
+        "effects": {
+          "energy": 1,
+          "focus": 1,
+          "study": 6
+        },
+        "result": "你回到宿舍，摊开书。张火善在打游戏，你戴上耳机，看了二十分钟。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E34": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "约人一起去吃夜宵",
+        "effects": {
+          "money": -40,
+          "pressure": -3,
+          "rel": {
+            "su": 3,
+            "lover": 2
+          }
+        },
+        "result": "你们在教学楼底下分开，各自回宿舍。那碗馄饨很烫，你吃得很慢。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.su",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "su",
+    "yearbookText": "「图书馆闭馆音乐」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E15"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E35",
+    "title": "室友的生日",
+    "weeks": [
+      7,
+      7
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "张火善的生日是这周三。他自己没说，是万不可在群里提的。"
+      },
+      {
+        "who": "万不可",
+        "text": "要不要买个蛋糕？六寸的就行。",
+        "ch": "lin",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "一起凑钱买蛋糕",
+        "effects": {
+          "money": -100,
+          "pressure": -3,
+          "rel": {
+            "zhao": 6,
+            "chen": 4,
+            "lin": 4
+          }
+        },
+        "result": "蛋糕买回来的时候，张火善正在洗澡。他出来看见桌子，愣了两秒，说，你们至于吗。",
+        "archetype": "relational"
+      },
+      {
+        "text": "在群里发一句生日快乐",
+        "effects": {
+          "rel": {
+            "zhao": 2
+          }
+        },
+        "result": "他回了个笑脸。晚上他买了几瓶汽水，分给每个人。",
+        "archetype": "safe"
+      },
+      {
+        "text": "忘了这件事",
+        "effects": {
+          "selfTrust": -2,
+          "rel": {
+            "zhao": -3
+          },
+          "study": 6
+        },
+        "result": "熄灯以后你才想起来。你翻了个身，决定明天再说。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E35": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.lin",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "lin",
+    "yearbookText": "「室友的生日」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E54"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E36",
+    "title": "戚姐的谈话",
+    "weeks": [
+      7,
+      9
+    ],
+    "scene": "office",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "戚姐把你叫到办公室。桌上摊着你们班的期中成绩表。"
+      },
+      {
+        "who": "戚姐",
+        "text": "最近怎么样？不是问你成绩，是问你人。",
+        "ch": "teacher",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "坦白最近的压力",
+        "effects": {
+          "pressure": -4,
+          "rel": {
+            "teacher": 5
+          },
+          "selfTrust": 2
+        },
+        "result": "她听完，给你倒了杯水，说，大学第一年，很多人都会这样。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说没事，能应付",
+        "effects": {
+          "pressure": 1,
+          "rel": {
+            "teacher": 1
+          },
+          "study": 6
+        },
+        "result": "她看了你几秒，说，行，有需要再来。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E36": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "问问专业的出路",
+        "effects": {
+          "rel": {
+            "teacher": 3
+          },
+          "study": 2,
+          "pressure": -1
+        },
+        "result": "她讲了很久，最后说，别急着定，先把眼前这门课学明白。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.teacher",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "teacher",
+    "yearbookText": "「戚姐的谈话」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E50"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E37",
+    "title": "社团海报",
+    "weeks": [
+      9,
+      10
+    ],
+    "scene": "club",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "活动前三天，海报还没做。陈舒涵在群里问了三遍，没人应。"
+      },
+      {
+        "who": "陈舒涵",
+        "text": "你会排版吗？不会也行，我教你。",
+        "ch": "zhou",
+        "expr": "tired"
+      }
+    ],
+    "choices": [
+      {
+        "text": "接下设计",
+        "effects": {
+          "energy": -4,
+          "pressure": 2,
+          "rel": {
+            "zhou": 5
+          },
+          "focus": 1,
+          "selfTrust": 2,
+          "flags": {
+            "clubActive": true
+          }
+        },
+        "result": "你在电脑前坐到关楼。海报发出去的时候，陈舒涵在群里发了三个鼓掌。",
+        "archetype": "relational"
+      },
+      {
+        "text": "帮忙贴海报",
+        "effects": {
+          "energy": -2,
+          "rel": {
+            "zhou": 2
+          },
+          "study": 6
+        },
+        "result": "你们在食堂门口贴了两张。胶带不太粘，风一吹就翘边。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E37": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说自己不会，拒绝",
+        "effects": {
+          "boundary": 2,
+          "rel": {
+            "zhou": -2
+          }
+        },
+        "result": "陈舒涵说没事。第二天海报还是出现了，落款是另一个人的名字。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhou",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhou",
+    "yearbookText": "「社团海报」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E18"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E38",
+    "title": "高数挂科边缘",
+    "weeks": [
+      10,
+      10
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "高数老师在课上点了几个人，说，你们平时分再低一点，期末就危险了。"
+      },
+      {
+        "who": "旁白",
+        "text": "名单里有你。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "下课去办公室问",
+        "effects": {
+          "study": 6,
+          "target": "math",
+          "pressure": -2,
+          "rel": {
+            "teacher": 3
+          }
+        },
+        "result": "老师把作业本翻到最后一页，说，你不是不会，是做得太少。",
+        "archetype": "relational"
+      },
+      {
+        "text": "自己刷题补",
+        "effects": {
+          "study": 6,
+          "energy": -5,
+          "pressure": 2
+        },
+        "result": "你连着三个晚上做高数。错题本很快写满了半本。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E38": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "先放一放，保住别的课",
+        "effects": {
+          "pressure": -3,
+          "study": -3,
+          "boundary": 1
+        },
+        "result": "你把高数书塞到最底下。这个决定让你睡得好了一点。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.teacher",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "teacher",
+    "yearbookText": "「高数挂科边缘」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E39",
+    "title": "食堂涨价",
+    "weeks": [
+      10,
+      11
+    ],
+    "scene": "canteen",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "食堂二楼的几个窗口都涨了价。你常吃的那个套餐，从十二块变成了十五。"
+      },
+      {
+        "who": "张火善",
+        "text": "这月钱有点紧啊。",
+        "ch": "zhao",
+        "expr": "awkward"
+      }
+    ],
+    "choices": [
+      {
+        "text": "换到便宜窗口",
+        "effects": {
+          "money": -15,
+          "pressure": 1,
+          "selfTrust": 1
+        },
+        "result": "你端着一荤一素找了个角落。味道一般，但能吃饱。",
+        "archetype": "safe"
+      },
+      {
+        "text": "找份兼职",
+        "effects": {
+          "energy": -2,
+          "pressure": 2,
+          "money": 60,
+          "study": 6
+        },
+        "result": "你在校门口的发传单群里报了名。周六站了四个小时，挣了八十。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E39": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "和室友拼单",
+        "effects": {
+          "money": -25,
+          "pressure": -2,
+          "rel": {
+            "zhao": 2,
+            "lin": 2
+          }
+        },
+        "result": "你们点了一份大盘鸡，四个人分。吃到最后，汤都被蘸馒头吃完了。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「食堂涨价」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E58"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E40",
+    "title": "双十一",
+    "weeks": [
+      11,
+      11
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "零点前，宿舍里三个人都在刷购物车。张火善说，今年不买就亏了。"
+      },
+      {
+        "who": "旁白",
+        "text": "你的购物车里躺着羽绒服、耳机，还有一堆其实不需要的东西。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "清空购物车",
+        "effects": {
+          "money": -350,
+          "pressure": -2,
+          "selfTrust": -2
+        },
+        "result": "付款成功的一瞬间很快乐。三天后，你看到账单，快乐少了一半。",
+        "archetype": "safe"
+      },
+      {
+        "text": "只买必需品",
+        "effects": {
+          "money": -80,
+          "pressure": -1,
+          "focus": 1,
+          "boundary": 1,
+          "study": 6
+        },
+        "result": "你删掉了耳机，只留下羽绒服。这个冬天确实冷。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E40": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "关掉手机早点睡",
+        "effects": {
+          "focus": 2,
+          "boundary": 2,
+          "energy": 2,
+          "pressure": -2
+        },
+        "result": "你听着他们抢单的声音睡着了。第二天醒来，购物车还是空的。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.dorm",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "world": true,
+    "yearbookText": "「双十一」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E20"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E41",
+    "title": "冬天的第一场雨",
+    "weeks": [
+      12,
+      12
+    ],
+    "scene": "library",
+    "time": "day",
+    "weather": "rain",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "下课的时候，雨突然下大了。教学楼门口站满了没带伞的人。"
+      },
+      {
+        "who": "张惠",
+        "text": "你带伞了吗？",
+        "ch": "su",
+        "expr": "awkward"
+      },
+      {
+        "who": "旁白",
+        "text": "她手里那把伞很小。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "把伞借给她",
+        "effects": {
+          "rel": {
+            "su": 5
+          },
+          "selfTrust": 2,
+          "pressure": -1
+        },
+        "result": "她愣了一下，说，那你呢。你说，我跑回去。她撑着伞走远，回头看了两次。",
+        "archetype": "relational"
+      },
+      {
+        "text": "一起打伞去食堂",
+        "effects": {
+          "pressure": -2,
+          "rel": {
+            "su": 4
+          },
+          "boundary": -1
+        },
+        "result": "伞太小，你们的肩膀都湿了。她说，下次请你吃饭。",
+        "archetype": "safe"
+      },
+      {
+        "text": "说自己先走了",
+        "effects": {
+          "boundary": 1,
+          "rel": {
+            "su": -2
+          },
+          "study": 6
+        },
+        "result": "你把外套顶在头上跑回宿舍。雨比想象中大，鞋里全是水。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E41": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.classroom",
+    "replayable": true,
+    "tags": [
+      "study"
+    ],
+    "world": true,
+    "yearbookText": "「冬天的第一场雨」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E42",
+    "title": "校门口的烤红薯",
+    "weeks": [
+      12,
+      13
+    ],
+    "scene": "gate",
+    "time": "night",
+    "weather": "snow",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "校门口的烤红薯摊冒着白气。老板说，最后一个了，便宜卖你。"
+      },
+      {
+        "who": "旁白",
+        "text": "{{lover}}正好从对面走过来，手插在口袋里。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "买两个，分TA一个",
+        "effects": {
+          "money": -20,
+          "energy": 2,
+          "pressure": -3,
+          "rel": {
+            "lover": 3
+          }
+        },
+        "result": "你们站在路灯下分那只红薯。TA把最甜的那一半掰给你。",
+        "archetype": "safe"
+      },
+      {
+        "text": "买两个带回宿舍",
+        "effects": {
+          "money": -40,
+          "rel": {
+            "zhao": 3,
+            "lin": 3
+          },
+          "pressure": -3
+        },
+        "result": "张火善说你怎么这么好心。万不可从床上探出头，接过去的时候说了声谢。",
+        "archetype": "relational"
+      },
+      {
+        "text": "只买一个，自己吃",
+        "effects": {
+          "money": -10,
+          "energy": 1,
+          "pressure": -1,
+          "study": 6
+        },
+        "result": "红薯很烫，你在手里倒来倒去。走到宿舍楼下，还剩半个。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E42": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.lin",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "lin",
+    "yearbookText": "「校门口的烤红薯」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E43",
+    "title": "母亲的视频通话",
+    "weeks": [
+      13,
+      13
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "母亲的视频请求弹出来的时候，宿舍里正乱成一团。"
+      },
+      {
+        "who": "旁白",
+        "text": "你看了看桌上的外卖盒，和没叠的被子。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "接起来",
+        "effects": {
+          "rel": {
+            "family": 5
+          },
+          "pressure": -2
+        },
+        "result": "她把镜头凑得很近，问你脸怎么瘦了。你说食堂不好吃。她说明天给你寄点腊肉。",
+        "archetype": "relational"
+      },
+      {
+        "text": "挂掉，回一条文字",
+        "effects": {
+          "rel": {
+            "family": -1
+          },
+          "pressure": 1,
+          "study": 6
+        },
+        "result": "你打字说在图书馆。她回，那你忙，注意身体。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E43": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "接起来，给她看宿舍",
+        "effects": {
+          "rel": {
+            "family": 4
+          },
+          "energy": 1,
+          "pressure": -2
+        },
+        "result": "你把镜头转了一圈。她说，挺干净的。其实你刚把脏衣服塞进了柜子。",
+        "archetype": "safe"
+      }
+    ],
+    "sfx": "phone",
+    "slot": "B",
+    "threadId": "th.family",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "family",
+    "yearbookText": "「母亲的视频通话」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E47"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E44",
+    "title": "张惠的喜欢",
+    "weeks": [
+      13,
+      13
+    ],
+    "scene": "library",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "闭馆前十分钟，张惠一直没有收书。她把笔帽拔了又盖上，来回好几次。"
+      },
+      {
+        "who": "张惠",
+        "text": "我问你个事。你……有没有喜欢的人？",
+        "ch": "su",
+        "expr": "awkward"
+      }
+    ],
+    "choices": [
+      {
+        "text": "认真回应她",
+        "effects": {
+          "rel": {
+            "su": 6
+          },
+          "pressure": -3,
+          "selfTrust": 2,
+          "flags": {
+            "suClose": true
+          }
+        },
+        "result": "她低着头听完，说，知道了。然后笑了一下，像是终于放下什么。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说现在只想学习",
+        "effects": {
+          "rel": {
+            "su": -4
+          },
+          "boundary": 2
+        },
+        "result": "她点点头，说，挺好的。收拾书包的时候，动作比平时快。",
+        "archetype": "safe"
+      },
+      {
+        "text": "装没听懂",
+        "effects": {
+          "rel": {
+            "su": -2
+          },
+          "selfTrust": -1,
+          "study": 6
+        },
+        "result": "她看了你几秒，说，没事，我随便问问。闭馆音乐正好响了。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E44": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "req": {
+      "minRel": {
+        "su": 45
+      }
+    },
+    "slot": "B",
+    "threadId": "th.su",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "su",
+    "yearbookText": "「张惠的喜欢」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E45",
+    "title": "孔嘉昕的转专业决定",
+    "weeks": [
+      13,
+      13
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "孔嘉昕把转专业申请表放在你桌上。表已经填好了，只差签字。"
+      },
+      {
+        "who": "孔嘉昕",
+        "text": "我想好了。你说，我是不是在逃？",
+        "ch": "ke",
+        "expr": "serious"
+      }
+    ],
+    "choices": [
+      {
+        "text": "支持她的决定",
+        "effects": {
+          "rel": {
+            "ke": 6
+          },
+          "selfTrust": 2,
+          "pressure": -2
+        },
+        "result": "她长长地呼了一口气，说，谢谢你没有劝我留下。",
+        "archetype": "relational"
+      },
+      {
+        "text": "帮她查资料，确认课程",
+        "effects": {
+          "energy": -3,
+          "study": 6,
+          "rel": {
+            "ke": 4
+          }
+        },
+        "result": "你们在教务系统里翻了一晚上。她临走时说，不管成不成，这顿我请。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E45": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "劝她别冲动",
+        "effects": {
+          "rel": {
+            "ke": -3
+          },
+          "boundary": -1
+        },
+        "result": "她把表收进包里，说，我再想想。你看得出她有点失望。",
+        "archetype": "safe"
+      }
+    ],
+    "req": {
+      "minRel": {
+        "ke": 40
+      }
+    },
+    "slot": "B",
+    "threadId": "th.ke",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "ke",
+    "yearbookText": "「孔嘉昕的转专业决定」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E46",
+    "title": "社团换届",
+    "weeks": [
+      13,
+      14
+    ],
+    "scene": "club",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "社团换届，陈舒涵把名单写在白板上。她的名字被擦掉了，旁边空着一格。"
+      },
+      {
+        "who": "陈舒涵",
+        "text": "谁来接？我下学期就不在了。",
+        "ch": "zhou",
+        "expr": "smile"
+      }
+    ],
+    "choices": [
+      {
+        "text": "接下负责人",
+        "effects": {
+          "energy": -5,
+          "pressure": 3,
+          "rel": {
+            "zhou": 6
+          },
+          "selfTrust": 3,
+          "flags": {
+            "clubLeader": true,
+            "clubStar": true
+          }
+        },
+        "result": "你在名单上写下自己的名字。陈舒涵把群主转给你，说，别硬撑，撑不住就找人。",
+        "archetype": "relational"
+      },
+      {
+        "text": "只做普通成员",
+        "effects": {
+          "energy": 1,
+          "rel": {
+            "zhou": 1
+          },
+          "boundary": 1,
+          "study": 6
+        },
+        "result": "最后是另一个同学接了。散会时，陈舒涵拍了拍你的肩，说，也好。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E46": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "退社",
+        "effects": {
+          "boundary": 2,
+          "pressure": -3,
+          "rel": {
+            "zhou": -4
+          },
+          "unflag": [
+            "club"
+          ],
+          "flags": {
+            "clubQuit": true
+          }
+        },
+        "result": "你在群里发了退出消息。陈舒涵回了一个「好」，没有再问原因。",
+        "archetype": "safe"
+      }
+    ],
+    "req": {
+      "flags": [
+        "club"
+      ]
+    },
+    "slot": "B",
+    "threadId": "th.zhou",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhou",
+    "yearbookText": "「社团换届」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E47",
+    "title": "城市的夜",
+    "weeks": [
+      14,
+      14
+    ],
+    "scene": "city",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "复习不进去的时候，你坐地铁去了市中心。商场门口在放圣诞歌，街上的人比学校多。"
+      },
+      {
+        "who": "旁白",
+        "text": "你站在天桥上，看见车灯连成一条线。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "一个人走走",
+        "effects": {
+          "pressure": -4,
+          "selfTrust": 2,
+          "boundary": 2,
+          "energy": -1
+        },
+        "result": "你沿着主街走了很久，最后在一家便利店买了瓶热牛奶。",
+        "archetype": "safe"
+      },
+      {
+        "text": "给家里打个电话",
+        "effects": {
+          "money": 100,
+          "rel": {
+            "family": 3
+          },
+          "pressure": -2
+        },
+        "result": "母亲问你钱够不够。你说够。挂电话前，她让你早点回学校。",
+        "archetype": "relational"
+      },
+      {
+        "text": "还是回去学习",
+        "effects": {
+          "study": 6,
+          "energy": -3,
+          "pressure": 2,
+          "focus": 1
+        },
+        "result": "你坐地铁回到学校，自习室还有空位。那一晚效率出奇地高。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E47": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.family",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "family",
+    "yearbookText": "「城市的夜」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E48",
+    "title": "考试周的图书馆",
+    "weeks": [
+      14,
+      14
+    ],
+    "scene": "library",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "考试周的图书馆七点就坐满了。你绕着四层走了一圈，只看到几个空位。"
+      },
+      {
+        "who": "旁白",
+        "text": "有人在桌上贴了「已占」，但人一直没来。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "把书挪开坐下",
+        "effects": {
+          "study": 6,
+          "energy": -4,
+          "pressure": 2,
+          "selfTrust": 1
+        },
+        "result": "你坐到闭馆。占座的人一直没来，你也没再想这件事。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E48": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "去空教室",
+        "effects": {
+          "study": 6,
+          "focus": 2
+        },
+        "result": "教学楼里很安静，只有你和保洁阿姨。暖气不太足，但比图书馆自在。",
+        "archetype": "safe"
+      },
+      {
+        "text": "回宿舍躺一会儿",
+        "effects": {
+          "energy": 4,
+          "study": -3,
+          "pressure": -2
+        },
+        "result": "你本来只想躺十分钟，醒来时天已经黑了。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.library",
+    "replayable": true,
+    "tags": [
+      "study"
+    ],
+    "world": true,
+    "yearbookText": "「考试周的图书馆」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E49",
+    "title": "线上选修课",
+    "weeks": [
+      10,
+      11
+    ],
+    "scene": "online",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "线上选修课的视频挂在后台，进度条停在三分之一。老师的声音很平。"
+      },
+      {
+        "who": "旁白",
+        "text": "群里有人说，这课最后只看论文。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "认真看完，做笔记",
+        "effects": {
+          "study": 6,
+          "focus": 1,
+          "pressure": 1,
+          "selfTrust": 1
+        },
+        "result": "你开了倍速，还是看了两小时。笔记记了三页，虽然不知道以后用不用得上。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E49": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "挂机，去做别的事",
+        "effects": {
+          "energy": 2,
+          "study": -2,
+          "pressure": -1
+        },
+        "result": "视频播完了，你什么也没记住。进度条变成了百分之百。",
+        "archetype": "safe"
+      },
+      {
+        "text": "边看边做作业",
+        "effects": {
+          "study": 6,
+          "energy": -3,
+          "focus": 2
+        },
+        "result": "你把视频当背景音，作业写完了，课也听了个大概。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.online",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "world": true,
+    "yearbookText": "「线上选修课」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E50",
+    "title": "老师的办公室",
+    "weeks": [
+      9,
+      10
+    ],
+    "scene": "office",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "你去办公室交作业，高数老师正在批卷子。她抬头看了你一眼，说，来得正好。"
+      },
+      {
+        "who": "戚姐",
+        "text": "你最近上课总坐最后一排。前面有空位。",
+        "ch": "teacher",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "问高数的疑点",
+        "effects": {
+          "study": 5,
+          "target": "math",
+          "rel": {
+            "teacher": 4
+          },
+          "pressure": -2
+        },
+        "result": "她讲了十分钟，最后说，你不是听不懂，是不敢问。",
+        "archetype": "relational"
+      },
+      {
+        "text": "问转专业的事",
+        "effects": {
+          "study": 6,
+          "rel": {
+            "teacher": 3
+          },
+          "selfTrust": 1
+        },
+        "result": "她拿出一张培养方案，给你圈了几门课。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E50": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说只是路过",
+        "effects": {
+          "pressure": -1,
+          "energy": 1,
+          "rel": {
+            "teacher": -1
+          }
+        },
+        "result": "她点点头，继续批卷子。你走到门口，听见她叹了口气。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.teacher",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "teacher",
+    "yearbookText": "「老师的办公室」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E38"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E51",
+    "title": "室友矛盾",
+    "weeks": [
+      9,
+      10
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "张火善的外放声音有点大。万不可翻了个身，床板响了一声。"
+      },
+      {
+        "who": "张火善",
+        "text": "我戴耳机，我戴耳机。",
+        "ch": "zhao",
+        "expr": "awkward"
+      },
+      {
+        "who": "旁白",
+        "text": "十分钟后，声音又回来了。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "当面把话说开",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": 3,
+          "boundary": 2,
+          "rel": {
+            "chen": 3,
+            "zhao": -1
+          }
+        },
+        "result": "你们定了条规矩：十一点以后戴耳机。张火善答应了，第二天又忘了一次。",
+        "archetype": "relational"
+      },
+      {
+        "text": "忍一忍",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": -2,
+          "boundary": -2,
+          "study": 6
+        },
+        "result": "你戴上耳塞，还是能听见。半夜你醒了一次，声音已经停了。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E51": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "找张惠调解",
+        "effects": {
+          "rel": {
+            "su": 3
+          },
+          "pressure": -1
+        },
+        "result": "张惠在群里发了个寝室公约模板。张火善第一个回「收到」，后面跟了三个感叹号。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「室友矛盾」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E39"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E52",
+    "title": "艾小同的作息表",
+    "weeks": [
+      5,
+      6
+    ],
+    "scene": "library",
+    "time": "morning",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "艾小同的床头贴了一张表，从六点半到十一点，每一格都写着字。"
+      },
+      {
+        "who": "艾小同",
+        "text": "你要不要也弄一张？不一定要照我的。",
+        "ch": "chen",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "照着做一周试试",
+        "effects": {
+          "energy": -4,
+          "focus": 3,
+          "selfTrust": 2,
+          "study": 6
+        },
+        "result": "你坚持了四天。第五天早上，闹钟响的时候，你把它按掉了。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E52": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "觉得太紧了",
+        "effects": {
+          "boundary": 2,
+          "rel": {
+            "chen": -2
+          },
+          "pressure": -2
+        },
+        "result": "他说，也是。然后把表抚平，重新贴好。",
+        "archetype": "safe"
+      },
+      {
+        "text": "请他带你一起自习",
+        "effects": {
+          "energy": -3,
+          "study": 6,
+          "target": "math",
+          "rel": {
+            "chen": 4
+          }
+        },
+        "result": "你们六点半出门，食堂还没开门。他在路灯下背单词，你翻开了高数。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.chen",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "chen",
+    "yearbookText": "「艾小同的作息表」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E13"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E53",
+    "title": "张火善的社团",
+    "weeks": [
+      6,
+      7
+    ],
+    "scene": "gate",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "张火善在校门口支了个摊，说是帮朋友的社团招新。他远远看见你，挥手让你过去。"
+      },
+      {
+        "who": "张火善",
+        "text": "来捧个场，站十分钟就行。",
+        "ch": "zhao",
+        "expr": "smile"
+      }
+    ],
+    "choices": [
+      {
+        "text": "留下来帮忙",
+        "effects": {
+          "energy": -3,
+          "pressure": -3,
+          "rel": {
+            "zhao": 5
+          }
+        },
+        "result": "你们一起发完了半摞传单。他请你在旁边吃了碗面，说下次还找你。",
+        "archetype": "safe"
+      },
+      {
+        "text": "给他转一点活动经费",
+        "effects": {
+          "money": -200,
+          "rel": {
+            "zhao": 6
+          },
+          "pressure": 1
+        },
+        "result": "他愣了一下，说不用这么多。最后收了，说算你入股。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说有事，先走",
+        "effects": {
+          "rel": {
+            "zhao": -3
+          },
+          "boundary": 1,
+          "pressure": -1,
+          "study": 6
+        },
+        "result": "他挥挥手说没事。你走出很远，还听见他在跟别人介绍社团。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E53": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「张火善的社团」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E51"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E54",
+    "title": "万不可的退学念头",
+    "weeks": [
+      9,
+      10
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "万不可把游戏关了，坐在床沿，很久没动。"
+      },
+      {
+        "who": "万不可",
+        "text": "我有时候觉得，我可能不该来读这个专业。",
+        "ch": "lin",
+        "expr": "sad"
+      }
+    ],
+    "choices": [
+      {
+        "text": "认真听他说完",
+        "effects": {
+          "pressure": -2,
+          "rel": {
+            "lin": 7
+          },
+          "selfTrust": 2
+        },
+        "result": "他说了很多，从高考志愿讲到昨晚那局游戏。你一直没打断。天亮前，他睡着了。",
+        "archetype": "safe"
+      },
+      {
+        "text": "劝他去找戚姐聊聊",
+        "effects": {
+          "rel": {
+            "lin": 4,
+            "teacher": 2
+          },
+          "pressure": -1
+        },
+        "result": "他犹豫了两天，还是去了。回来的时候，手里多了一张心理咨询中心的预约单。",
+        "archetype": "relational"
+      },
+      {
+        "text": "说你也不太懂这些",
+        "effects": {
+          "rel": {
+            "lin": 1
+          },
+          "selfTrust": -1,
+          "study": 6
+        },
+        "result": "他笑了一下，说，没事，我就随口说说。然后重新戴上了耳机。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E54": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "req": {
+      "minRel": {
+        "lin": 40
+      }
+    },
+    "slot": "B",
+    "threadId": "th.lin",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "lin",
+    "yearbookText": "「万不可的退学念头」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E17"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E55",
+    "title": "高中同学来访",
+    "weeks": [
+      11,
+      12
+    ],
+    "scene": "city",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "高中同学来陇江玩，约你在市中心见面。他瘦了，头发也染了。"
+      },
+      {
+        "who": "旁白",
+        "text": "他说他学校的课很水，导师也不管。说到一半，问你绩点多少。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "请他吃顿饭，聊聊近况",
+        "effects": {
+          "money": -150,
+          "pressure": -3,
+          "selfTrust": 2
+        },
+        "result": "你们聊到下午。分开的时候，他说，你好像和高中不太一样了。",
+        "archetype": "safe"
+      },
+      {
+        "text": "带他逛校园",
+        "effects": {
+          "energy": -3,
+          "pressure": -2,
+          "selfTrust": 1,
+          "study": 6
+        },
+        "result": "你带他去了操场和图书馆。他在校门口拍了张照，说，你们学校真大。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E55": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "说自己忙，改天再约",
+        "effects": {
+          "pressure": 1,
+          "selfTrust": -2,
+          "boundary": 1
+        },
+        "result": "他说没事，下次。你回到宿舍，发现他发了一条朋友圈，定位在陇江。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.city",
+    "replayable": true,
+    "tags": [
+      "money"
+    ],
+    "world": true,
+    "yearbookText": "「高中同学来访」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E56",
+    "title": "体育课测",
+    "weeks": [
+      4,
+      5
+    ],
+    "scene": "sports",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "体育课测一千米。老师吹哨前说，跑不动就走，别硬撑。"
+      },
+      {
+        "who": "旁白",
+        "text": "你前一晚只睡了五个小时。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "认真跑完",
+        "effects": {
+          "energy": -6,
+          "selfTrust": 3,
+          "focus": 1,
+          "pressure": -2,
+          "study": 6
+        },
+        "result": "最后两百米你几乎是咬着牙跑完的。成绩不算好，但你没停。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E56": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "走完全程",
+        "effects": {
+          "energy": -2,
+          "pressure": -1,
+          "boundary": 1
+        },
+        "result": "你和另外两个人走在最后。老师看了你们一眼，在表上写了及格。",
+        "archetype": "safe"
+      },
+      {
+        "text": "找理由申请免测",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": -2,
+          "energy": 2
+        },
+        "result": "你说脚踝不舒服。老师让你下周补测，你点点头，心里有点发虚。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.sports",
+    "replayable": true,
+    "tags": [
+      "health"
+    ],
+    "world": true,
+    "yearbookText": "「体育课测」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E33"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E57",
+    "title": "英语演讲",
+    "weeks": [
+      10,
+      11
+    ],
+    "scene": "classroom",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "英语课轮到小组展示。原本负责开场的同学临时请假，大家看着你。"
+      },
+      {
+        "who": "张惠",
+        "text": "你口语不是还行吗？",
+        "ch": "su",
+        "expr": "serious"
+      }
+    ],
+    "choices": [
+      {
+        "text": "上台讲",
+        "effects": {
+          "pressure": 3,
+          "selfTrust": 4,
+          "english": 3,
+          "rel": {
+            "su": 2
+          }
+        },
+        "result": "你讲到第三句时卡了一下，然后自己圆了回来。下台后，手心全是汗。",
+        "archetype": "relational"
+      },
+      {
+        "text": "让组里其他人上",
+        "effects": {
+          "pressure": -1,
+          "boundary": 2,
+          "english": 1
+        },
+        "result": "另一个同学顶上去了。你负责做 PPT，做得比讲得好。",
+        "archetype": "safe"
+      },
+      {
+        "text": "说自己也不舒服，请假",
+        "effects": {
+          "pressure": 2,
+          "selfTrust": -3,
+          "english": -1,
+          "study": 6
+        },
+        "result": "你坐在教室最后，看着组员在台上。那一页 PPT 是你昨晚做的。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E57": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.su",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "su",
+    "yearbookText": "「英语演讲」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E24"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E58",
+    "title": "程序设计大作业",
+    "weeks": [
+      12,
+      13
+    ],
+    "scene": "lab",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "程序设计大作业下周截止。题目不简单，群里已经有人开始求代码。"
+      },
+      {
+        "who": "张火善",
+        "text": "要不咱们组个队？我负责写报告。",
+        "ch": "zhao",
+        "expr": "awkward"
+      }
+    ],
+    "choices": [
+      {
+        "text": "自己扛下核心代码",
+        "effects": {
+          "study": 6,
+          "target": "coding",
+          "energy": -8,
+          "pressure": 4,
+          "selfTrust": 3
+        },
+        "result": "你在机房待到凌晨。程序终于跑通的时候，楼道里只剩应急灯。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E58": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "分工合作",
+        "effects": {
+          "study": 6,
+          "target": "coding",
+          "rel": {
+            "zhao": 2,
+            "lin": 3
+          },
+          "focus": 1
+        },
+        "result": "你写代码，万不可帮你调界面，张火善把报告写得很漂亮。最后拿了不错的分数。",
+        "archetype": "relational"
+      },
+      {
+        "text": "网上找份模板改",
+        "effects": {
+          "study": 4,
+          "target": "coding",
+          "pressure": -2,
+          "flags": {
+            "copiedCode": true
+          }
+        },
+        "result": "你改了几处变量名，运行通过。答辩时老师问了一个问题，你答得不太好。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「程序设计大作业」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E22"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E59",
+    "title": "食堂阿姨",
+    "weeks": [
+      6,
+      7
+    ],
+    "scene": "canteen",
+    "time": "day",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "打饭的阿姨认出你了。她说，你每次都点这个，不腻吗。"
+      },
+      {
+        "who": "旁白",
+        "text": "今天她多给你舀了一勺肉。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "说声谢谢，和她聊两句",
+        "effects": {
+          "pressure": -3,
+          "energy": 1,
+          "selfTrust": 1
+        },
+        "result": "她说她儿子也在外地上大学。你走的时候，她又往你碗里加了点汤。",
+        "archetype": "safe"
+      },
+      {
+        "text": "笑着说下次换个菜",
+        "effects": {
+          "pressure": -1,
+          "energy": 1,
+          "study": 6
+        },
+        "result": "她哈哈笑起来，说，年轻人就该多尝尝。第二天你点了别的，她记得。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E59": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "低头吃完就走",
+        "effects": {
+          "energy": 2,
+          "boundary": 1
+        },
+        "result": "你吃得很干净。把餐盘放回去的时候，阿姨正在擦桌子。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.canteen",
+    "replayable": true,
+    "tags": [
+      "money"
+    ],
+    "world": true,
+    "yearbookText": "「食堂阿姨」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E60",
+    "title": "宿舍停电",
+    "weeks": [
+      13,
+      13
+    ],
+    "scene": "dorm",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "晚上十点，整栋楼突然黑了。楼道里有人喊了一声，接着是此起彼伏的笑声。"
+      },
+      {
+        "who": "张火善",
+        "text": "我手机还有百分之八。",
+        "ch": "zhao",
+        "expr": "surprised"
+      },
+      {
+        "who": "艾小同",
+        "text": "别开手电，省电。",
+        "ch": "chen",
+        "expr": "neutral"
+      }
+    ],
+    "choices": [
+      {
+        "text": "点根蜡烛，四个人聊天",
+        "effects": {
+          "pressure": -5,
+          "rel": {
+            "chen": 3,
+            "zhao": 4,
+            "lin": 4
+          },
+          "energy": -1
+        },
+        "result": "你们聊到手机都快没电。张火善讲了他小时候的事，艾小同居然也笑了。",
+        "archetype": "relational"
+      },
+      {
+        "text": "早点睡",
+        "effects": {
+          "energy": 4,
+          "pressure": -2,
+          "sleep": -1
+        },
+        "result": "你在黑暗里躺下。隔壁床的呼吸声很快变得均匀。",
+        "archetype": "safe"
+      },
+      {
+        "text": "去自习室蹭灯",
+        "effects": {
+          "study": 6,
+          "energy": -4,
+          "focus": 1
+        },
+        "result": "自习室挤满了人。你找了个角落，把高数看到了一半。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E60": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「宿舍停电」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E61"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E61",
+    "title": "跨年",
+    "weeks": [
+      14,
+      14
+    ],
+    "scene": "city",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "十二月三十一号，市中心的广场有倒计时。宿舍群里有人在问，谁去。"
+      },
+      {
+        "who": "旁白",
+        "text": "期末还有几天，你桌上还摊着没看完的书。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "和大家一起去",
+        "effects": {
+          "money": -120,
+          "pressure": -5,
+          "rel": {
+            "zhao": 4,
+            "su": 3,
+            "lin": 3
+          }
+        },
+        "result": "人很多，你们被挤散了两次。倒计时的时候，有人喊你的名字，你回头，看见他们都在。",
+        "archetype": "relational"
+      },
+      {
+        "text": "一个人去看烟花",
+        "effects": {
+          "pressure": -2,
+          "selfTrust": 2,
+          "boundary": 2,
+          "energy": -1
+        },
+        "result": "你站在人群外面，烟花在楼顶炸开。你给家里发了张照片，母亲回：早点回去。",
+        "archetype": "safe"
+      },
+      {
+        "text": "留在宿舍复习",
+        "effects": {
+          "energy": -2,
+          "study": 6,
+          "pressure": 2,
+          "focus": 1
+        },
+        "result": "十二点的时候，窗外响起了烟花声。你合上书，站到阳台上看了一会儿。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E61": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.zhao",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "zhao",
+    "yearbookText": "「跨年」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E62",
+    "title": "回家的票",
+    "weeks": [
+      14,
+      14
+    ],
+    "scene": "classroom",
+    "time": "night",
+    "weather": "snow",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "期末考试的日期出来了。你打开购票软件，回家的高铁票已经不多了。"
+      },
+      {
+        "who": "旁白",
+        "text": "母亲发来消息：考完就回来，家里杀了年猪。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "买最早的一班",
+        "effects": {
+          "money": -120,
+          "rel": {
+            "family": 4
+          },
+          "pressure": -2
+        },
+        "result": "付款成功。你把车次发到家里的群里，父亲回了一个「好」。",
+        "archetype": "relational"
+      },
+      {
+        "text": "等成绩出来再走",
+        "effects": {
+          "pressure": 2,
+          "money": -80,
+          "study": 3
+        },
+        "result": "你买了晚两天的票。宿舍会空几天，你想把成绩单看完再回去。",
+        "archetype": "safe"
+      },
+      {
+        "text": "留校几天，把项目做完",
+        "effects": {
+          "study": 6,
+          "target": "coding",
+          "energy": -2,
+          "pressure": 1
+        },
+        "result": "你申请了假期留校。楼里的人一个个走了，走廊变得很安静。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E62": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      }
+    ],
+    "slot": "C",
+    "threadId": "th.world.home",
+    "replayable": true,
+    "tags": [
+      "self"
+    ],
+    "world": true,
+    "yearbookText": "「回家的票」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E63",
+    "title": "线上群聊",
+    "weeks": [
+      1,
+      2
+    ],
+    "scene": "online",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "新生群里有人问，高数用什么教材。下面很快刷了十几条，答案互相矛盾。"
+      },
+      {
+        "who": "旁白",
+        "text": "你刚好在教务系统里看过培养方案。"
+      }
+    ],
+    "choices": [
+      {
+        "text": "把自己查到的发到群里",
+        "effects": {
+          "pressure": -3,
+          "selfTrust": 2,
+          "rel": {
+            "zhao": 2
+          }
+        },
+        "result": "有人回你「谢谢学长」，你愣了一下，才想起自己也是新生。",
+        "archetype": "safe"
+      },
+      {
+        "text": "潜水，看他们聊",
+        "effects": {
+          "focus": 2,
+          "boundary": 2,
+          "energy": 1,
+          "study": 6
+        },
+        "result": "你翻了很久的聊天记录，什么也没说。熄灯后，群里还在响。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E63": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "私下问张惠",
+        "effects": {
+          "rel": {
+            "su": 3
+          },
+          "study": 2,
+          "selfTrust": 1
+        },
+        "result": "张惠秒回，还把教材的电子版发给了你。她说，以后有事先问我。",
+        "archetype": "relational"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.su",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "su",
+    "yearbookText": "「线上群聊」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06",
+    "threadNext": "E34"
+  },
+  {
+    "semesterId": "s1",
+    "id": "E64",
+    "title": "期末前夜",
+    "weeks": [
+      13,
+      14
+    ],
+    "scene": "online",
+    "time": "night",
+    "weather": "clear",
+    "lines": [
+      {
+        "who": "旁白",
+        "text": "期末前最后一晚，宿舍里四个人都在看书。台灯把每个人的脸照得很黄。"
+      },
+      {
+        "who": "艾小同",
+        "text": "最后一门是程序设计。你复习到哪了？",
+        "ch": "chen",
+        "expr": "tired"
+      }
+    ],
+    "choices": [
+      {
+        "text": "和室友互相提问",
+        "effects": {
+          "study": 7,
+          "rel": {
+            "chen": 2,
+            "lin": 2
+          },
+          "pressure": -2
+        },
+        "result": "你们轮流问对方问题，答不上来就翻书。张火善问得最多，也错得最多。",
+        "archetype": "relational"
+      },
+      {
+        "text": "给家里报个平安",
+        "effects": {
+          "rel": {
+            "family": 3
+          },
+          "pressure": -2,
+          "energy": 1,
+          "study": 6
+        },
+        "result": "母亲说，考完就回来，别想太多。你应了一声，把手机放到一边。",
+        "archetype": "stake",
+        "check": {
+          "metric": "stat.selfTrust",
+          "gte": 30
+        },
+        "failEffects": {
+          "pressure": 2,
+          "flags": {
+            "stakeFail_E64": true
+          }
+        },
+        "failResult": "你把时机判断错了，这件事没有按你想的走。"
+      },
+      {
+        "text": "早点睡，明天靠状态",
+        "effects": {
+          "energy": 6,
+          "pressure": -2,
+          "focus": 1
+        },
+        "result": "你十一点就关了灯。另外三个人还在翻书，但你没再睁眼。",
+        "archetype": "safe"
+      }
+    ],
+    "slot": "B",
+    "threadId": "th.chen",
+    "replayable": true,
+    "tags": [
+      "relation"
+    ],
+    "characterId": "chen",
+    "yearbookText": "「期末前夜」这件事，你后来没有赶上。",
+    "threadDueNode": "evt.node.s1_06"
+  }
+]

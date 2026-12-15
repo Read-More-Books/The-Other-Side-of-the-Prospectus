@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s5_04",
+  "x_nodeName": "推免政策说明会",
+  "semester": "s5",
+  "elapsedWeeks": 6,
+  "planSlots": 2,
+  "events": {
+    "node": "S5-04",
+    "relation": "S5-09",
+    "encounter": null
+  },
+  "x_window": "win.s5_28",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "推免政策说明会：政策念到第三页，你把日期抄进日历。",
+  "status": "active",
+  "nodeOrdinal": 3
+}

@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s4_06",
+  "x_nodeName": "你成了什么样的人",
+  "semester": "s4",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E3-06",
+    "relation": "E3-12",
+    "encounter": "E3-14"
+  },
+  "x_window": "win.s4_24",
+  "sceneId": "dorm",
+  "x_transition": "公示贴出来的那天夜里，你从教室回宿舍，楼道里已经熄灯。",
+  "facts": [],
+  "fallbackText": "你成了什么样的人：宿舍熄灯以后，没有人先开口。",
+  "status": "active",
+  "nodeOrdinal": 5
+}

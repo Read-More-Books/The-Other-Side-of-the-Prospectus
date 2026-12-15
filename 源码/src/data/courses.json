@@ -1,0 +1,905 @@
+[
+  {
+    "id": "math",
+    "name": "高等数学",
+    "type": "theory",
+    "credits": 5,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 60,
+      "recentPractice": 60,
+      "stability": 52,
+      "confidence": 46,
+      "attendance": 95,
+      "homework": 82,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "english",
+    "name": "大学英语",
+    "type": "language",
+    "credits": 3,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 64,
+      "recentPractice": 64,
+      "stability": 56,
+      "confidence": 48,
+      "attendance": 96,
+      "homework": 86,
+      "quiz": 74,
+      "curve": 5
+    }
+  },
+  {
+    "id": "coding",
+    "name": "程序设计基础",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 58,
+      "recentPractice": 58,
+      "stability": 48,
+      "confidence": 45,
+      "attendance": 94,
+      "homework": 80,
+      "quiz": 66,
+      "curve": 3
+    }
+  },
+  {
+    "id": "pe",
+    "name": "体育（篮球）",
+    "type": "sport",
+    "credits": 1,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 68,
+      "recentPractice": 68,
+      "stability": 58,
+      "confidence": 50,
+      "attendance": 98,
+      "homework": 92,
+      "quiz": 75,
+      "curve": 6
+    }
+  },
+  {
+    "id": "math2",
+    "name": "高等数学 II",
+    "type": "theory",
+    "credits": 5,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 64,
+      "recentPractice": 64,
+      "stability": 53,
+      "confidence": 47,
+      "attendance": 94,
+      "homework": 83,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "english2",
+    "name": "大学英语 II",
+    "type": "language",
+    "credits": 3,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 62,
+      "recentPractice": 62,
+      "stability": 58,
+      "confidence": 50,
+      "attendance": 94,
+      "homework": 86,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "physics",
+    "name": "大学物理",
+    "type": "theory",
+    "credits": 4,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 60,
+      "recentPractice": 60,
+      "stability": 51,
+      "confidence": 53,
+      "attendance": 94,
+      "homework": 81,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "data",
+    "name": "数据结构",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 58,
+      "recentPractice": 58,
+      "stability": 56,
+      "confidence": 46,
+      "attendance": 94,
+      "homework": 84,
+      "quiz": 74,
+      "curve": 3
+    }
+  },
+  {
+    "id": "pe2",
+    "name": "体育（排球）",
+    "type": "sport",
+    "credits": 1,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 65,
+      "recentPractice": 65,
+      "stability": 49,
+      "confidence": 49,
+      "attendance": 94,
+      "homework": 87,
+      "quiz": 68,
+      "curve": -1
+    }
+  },
+  {
+    "id": "ds",
+    "name": "数据结构与算法",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 63,
+      "recentPractice": 63,
+      "stability": 54,
+      "confidence": 52,
+      "attendance": 94,
+      "homework": 82,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "discrete",
+    "name": "离散数学",
+    "type": "theory",
+    "credits": 3,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 61,
+      "recentPractice": 61,
+      "stability": 59,
+      "confidence": 45,
+      "attendance": 94,
+      "homework": 85,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "digital",
+    "name": "数字逻辑",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 59,
+      "recentPractice": 59,
+      "stability": 52,
+      "confidence": 48,
+      "attendance": 94,
+      "homework": 80,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "english3",
+    "name": "学术英语",
+    "type": "language",
+    "credits": 3,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 57,
+      "recentPractice": 57,
+      "stability": 57,
+      "confidence": 51,
+      "attendance": 94,
+      "homework": 83,
+      "quiz": 74,
+      "curve": 3
+    }
+  },
+  {
+    "id": "pe3",
+    "name": "体育（游泳）",
+    "type": "sport",
+    "credits": 1,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 64,
+      "recentPractice": 64,
+      "stability": 50,
+      "confidence": 44,
+      "attendance": 94,
+      "homework": 86,
+      "quiz": 68,
+      "curve": -1
+    }
+  },
+  {
+    "id": "os",
+    "name": "操作系统",
+    "type": "theory",
+    "credits": 4,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 62,
+      "recentPractice": 62,
+      "stability": 55,
+      "confidence": 47,
+      "attendance": 94,
+      "homework": 81,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "db",
+    "name": "数据库系统",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 60,
+      "recentPractice": 60,
+      "stability": 48,
+      "confidence": 50,
+      "attendance": 94,
+      "homework": 84,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "net",
+    "name": "计算机网络",
+    "type": "theory",
+    "credits": 4,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 58,
+      "recentPractice": 58,
+      "stability": 53,
+      "confidence": 53,
+      "attendance": 94,
+      "homework": 87,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "stats",
+    "name": "概率论与数理统计",
+    "type": "theory",
+    "credits": 3,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 65,
+      "recentPractice": 65,
+      "stability": 58,
+      "confidence": 46,
+      "attendance": 94,
+      "homework": 82,
+      "quiz": 74,
+      "curve": 3
+    }
+  },
+  {
+    "id": "english4",
+    "name": "英语视听说",
+    "type": "language",
+    "credits": 2,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 63,
+      "recentPractice": 63,
+      "stability": 51,
+      "confidence": 49,
+      "attendance": 94,
+      "homework": 85,
+      "quiz": 68,
+      "curve": -1
+    }
+  },
+  {
+    "id": "algo",
+    "name": "算法设计与分析",
+    "type": "theory",
+    "credits": 4,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 61,
+      "recentPractice": 61,
+      "stability": 56,
+      "confidence": 52,
+      "attendance": 94,
+      "homework": 80,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "arch",
+    "name": "计算机组成原理",
+    "type": "theory",
+    "credits": 4,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 59,
+      "recentPractice": 59,
+      "stability": 49,
+      "confidence": 45,
+      "attendance": 94,
+      "homework": 83,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "ai",
+    "name": "人工智能导论",
+    "type": "theory",
+    "credits": 3,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 57,
+      "recentPractice": 57,
+      "stability": 54,
+      "confidence": 48,
+      "attendance": 94,
+      "homework": 86,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "software",
+    "name": "软件工程",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 64,
+      "recentPractice": 64,
+      "stability": 59,
+      "confidence": 51,
+      "attendance": 94,
+      "homework": 81,
+      "quiz": 74,
+      "curve": 3
+    }
+  },
+  {
+    "id": "pe4",
+    "name": "体育（羽毛球）",
+    "type": "sport",
+    "credits": 1,
+    "weights": {
+      "process": 0.4,
+      "mid": 0,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 62,
+      "recentPractice": 62,
+      "stability": 52,
+      "confidence": 44,
+      "attendance": 94,
+      "homework": 84,
+      "quiz": 68,
+      "curve": -1
+    }
+  },
+  {
+    "id": "ml",
+    "name": "机器学习",
+    "type": "lab",
+    "credits": 4,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 60,
+      "recentPractice": 60,
+      "stability": 57,
+      "confidence": 47,
+      "attendance": 94,
+      "homework": 87,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "security",
+    "name": "信息安全",
+    "type": "theory",
+    "credits": 3,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 58,
+      "recentPractice": 58,
+      "stability": 50,
+      "confidence": 50,
+      "attendance": 94,
+      "homework": 82,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "compiler",
+    "name": "编译原理",
+    "type": "theory",
+    "credits": 4,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 65,
+      "recentPractice": 65,
+      "stability": 55,
+      "confidence": 53,
+      "attendance": 94,
+      "homework": 85,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "web",
+    "name": "Web 开发",
+    "type": "lab",
+    "credits": 3,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 63,
+      "recentPractice": 63,
+      "stability": 48,
+      "confidence": 46,
+      "attendance": 94,
+      "homework": 80,
+      "quiz": 74,
+      "curve": 3
+    }
+  },
+  {
+    "id": "project",
+    "name": "项目实践",
+    "type": "lab",
+    "credits": 3,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 61,
+      "recentPractice": 61,
+      "stability": 53,
+      "confidence": 49,
+      "attendance": 94,
+      "homework": 83,
+      "quiz": 68,
+      "curve": -1
+    }
+  },
+  {
+    "id": "thesis1",
+    "name": "毕业设计（开题）",
+    "type": "thesis",
+    "credits": 6,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 59,
+      "recentPractice": 59,
+      "stability": 58,
+      "confidence": 52,
+      "attendance": 94,
+      "homework": 86,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "advanced",
+    "name": "专业前沿讲座",
+    "type": "theory",
+    "credits": 2,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 57,
+      "recentPractice": 57,
+      "stability": 51,
+      "confidence": 45,
+      "attendance": 94,
+      "homework": 81,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "cloud",
+    "name": "云计算基础",
+    "type": "lab",
+    "credits": 3,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 64,
+      "recentPractice": 64,
+      "stability": 56,
+      "confidence": 48,
+      "attendance": 94,
+      "homework": 84,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "ethics",
+    "name": "工程伦理",
+    "type": "theory",
+    "credits": 2,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 62,
+      "recentPractice": 62,
+      "stability": 49,
+      "confidence": 51,
+      "attendance": 94,
+      "homework": 87,
+      "quiz": 74,
+      "curve": 3
+    }
+  },
+  {
+    "id": "thesis2",
+    "name": "毕业设计（答辩）",
+    "type": "thesis",
+    "credits": 8,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 60,
+      "recentPractice": 60,
+      "stability": 54,
+      "confidence": 44,
+      "attendance": 94,
+      "homework": 82,
+      "quiz": 68,
+      "curve": -1
+    }
+  },
+  {
+    "id": "frontier",
+    "name": "行业前沿",
+    "type": "theory",
+    "credits": 2,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 58,
+      "recentPractice": 58,
+      "stability": 59,
+      "confidence": 47,
+      "attendance": 94,
+      "homework": 85,
+      "quiz": 72,
+      "curve": 0
+    }
+  },
+  {
+    "id": "career",
+    "name": "职业发展",
+    "type": "theory",
+    "credits": 2,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 65,
+      "recentPractice": 65,
+      "stability": 52,
+      "confidence": 50,
+      "attendance": 94,
+      "homework": 80,
+      "quiz": 76,
+      "curve": 1
+    }
+  },
+  {
+    "id": "summary",
+    "name": "毕业总结",
+    "type": "thesis",
+    "credits": 2,
+    "weights": {
+      "process": 0.2,
+      "mid": 0.2,
+      "final": 0.6
+    },
+    "initial": {
+      "mastery": 63,
+      "recentPractice": 63,
+      "stability": 57,
+      "confidence": 53,
+      "attendance": 94,
+      "homework": 83,
+      "quiz": 70,
+      "curve": 2
+    }
+  },
+  {
+    "id": "elective-ai",
+    "name": "人工智能应用（选修）",
+    "type": "elective",
+    "credits": 2,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 58,
+      "recentPractice": 58,
+      "stability": 53,
+      "confidence": 50,
+      "attendance": 95,
+      "homework": 84,
+      "quiz": 72,
+      "curve": 1
+    }
+  },
+  {
+    "id": "elective-data",
+    "name": "数据分析（选修）",
+    "type": "elective",
+    "credits": 2,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 60,
+      "recentPractice": 60,
+      "stability": 55,
+      "confidence": 48,
+      "attendance": 95,
+      "homework": 82,
+      "quiz": 74,
+      "curve": 2
+    }
+  },
+  {
+    "id": "elective-embedded",
+    "name": "嵌入式系统（选修）",
+    "type": "elective",
+    "credits": 2,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 57,
+      "recentPractice": 57,
+      "stability": 49,
+      "confidence": 46,
+      "attendance": 95,
+      "homework": 83,
+      "quiz": 70,
+      "curve": 0
+    }
+  },
+  {
+    "id": "elective-media",
+    "name": "数字媒体（选修）",
+    "type": "elective",
+    "credits": 2,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 61,
+      "recentPractice": 61,
+      "stability": 58,
+      "confidence": 52,
+      "attendance": 95,
+      "homework": 85,
+      "quiz": 73,
+      "curve": 3
+    }
+  },
+  {
+    "id": "elective-finance",
+    "name": "金融科技（选修）",
+    "type": "elective",
+    "credits": 2,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 59,
+      "recentPractice": 59,
+      "stability": 52,
+      "confidence": 49,
+      "attendance": 95,
+      "homework": 81,
+      "quiz": 71,
+      "curve": 2
+    }
+  },
+  {
+    "id": "elective-writing",
+    "name": "科技写作（选修）",
+    "type": "elective",
+    "credits": 2,
+    "weights": {
+      "process": 0.3,
+      "mid": 0,
+      "final": 0.7
+    },
+    "initial": {
+      "mastery": 62,
+      "recentPractice": 62,
+      "stability": 56,
+      "confidence": 54,
+      "attendance": 95,
+      "homework": 86,
+      "quiz": 75,
+      "curve": 3
+    }
+  }
+]

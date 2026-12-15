@@ -1,0 +1,20 @@
+{
+  "id": "evt.node.s5_02",
+  "x_nodeName": "报名截止的前一晚",
+  "semester": "s5",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "S5-02",
+    "relation": "E4-08",
+    "encounter": null
+  },
+  "x_window": "win.s5_26",
+  "sceneId": "library",
+  "x_transition": "报名截止的前一晚，你从宿舍出来，在图书馆一直坐到闭馆。",
+  "facts": [],
+  "fallbackText": "报名截止的前一晚：图书馆的灯还亮着，表格上的空只差一个名字。",
+  "status": "active",
+  "nodeOrdinal": 1,
+  "x_variantName": "保研·夏令营申请截止 / 考研·报名确认 / 就业·提前批测评 / 出国·语言考试报名 / 考公·省考报名 / 回家·抢票"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s8_03",
+  "x_nodeName": "尾声：最后一次关灯",
+  "semester": "s8",
+  "elapsedWeeks": 7,
+  "planSlots": 0,
+  "events": {
+    "node": "E7-03",
+    "relation": null,
+    "encounter": null
+  },
+  "x_window": "win.s8_38",
+  "sceneId": "dorm",
+  "x_transition": "晚会散场的夜里，你一个人回到宿舍，收拾最后几箱行李。",
+  "facts": [],
+  "fallbackText": "尾声：最后一次关灯：宿舍只剩你的行李，开关在门边。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

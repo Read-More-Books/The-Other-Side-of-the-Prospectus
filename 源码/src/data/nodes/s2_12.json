@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s2_06",
+  "x_nodeName": "学期末的三张表",
+  "semester": "s2",
+  "elapsedWeeks": 4,
+  "planSlots": 2,
+  "events": {
+    "node": "S2-06",
+    "relation": "S2-11",
+    "encounter": "S2-12"
+  },
+  "x_window": "win.s2_12",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "学期末的三张表：表格摊在桌上，你一行一行往回填。",
+  "status": "active",
+  "nodeOrdinal": 5
+}

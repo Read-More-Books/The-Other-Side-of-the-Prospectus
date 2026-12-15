@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s2_03",
+  "x_nodeName": "公告栏上的招聘启事",
+  "semester": "s2",
+  "elapsedWeeks": 2,
+  "planSlots": 2,
+  "events": {
+    "node": "S2-03",
+    "relation": "S2-07",
+    "encounter": "S2-13"
+  },
+  "x_window": "win.s2_09",
+  "sceneId": "gate",
+  "x_transition": "换届后的第二天中午，你从活动室出来，沿着主干道走到校门口的公告栏。",
+  "facts": [],
+  "fallbackText": "公告栏上的招聘启事：雨把纸角打湿了，号码还看得清。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

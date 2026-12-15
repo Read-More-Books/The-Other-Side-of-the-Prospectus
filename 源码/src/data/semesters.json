@@ -1,0 +1,415 @@
+[
+  {
+    "id": "s1",
+    "index": 0,
+    "name": "大一上",
+    "shortName": "大一上",
+    "academicYear": 1,
+    "season": "fall",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.3,
+    "masteryCap": 26,
+    "courseIds": [
+      "math",
+      "english",
+      "coding",
+      "pe"
+    ],
+    "routineMean": 72,
+    "routineSd": 8.5,
+    "nodePlan": {
+      "count": 6,
+      "eventSlotsPerNode": 3,
+      "planSlotsPerNode": 2,
+      "planNodes": 6
+    }
+  },
+  {
+    "id": "s2",
+    "index": 1,
+    "name": "大一下",
+    "shortName": "大一下",
+    "academicYear": 1,
+    "season": "spring",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.55,
+    "masteryCap": 26,
+    "courseIds": [
+      "math2",
+      "english2",
+      "physics",
+      "data",
+      "pe2"
+    ],
+    "routineMean": 72,
+    "routineSd": 8.5,
+    "selection": {
+      "title": "大一下选课",
+      "prompt": "这学期要在两门选修里选一门。你的选择会决定本学期的课程与考试内容。",
+      "options": [
+        {
+          "id": "data",
+          "name": "数据与统计",
+          "desc": "补一门数据分析，为后续数据库与机器学习打基础。",
+          "courseIds": [
+            "math2",
+            "english2",
+            "physics",
+            "data",
+            "pe2",
+            "elective-data"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "智能入门",
+          "desc": "提前接触人工智能应用，课堂更偏概念与案例。",
+          "courseIds": [
+            "math2",
+            "english2",
+            "physics",
+            "data",
+            "pe2",
+            "elective-ai"
+          ]
+        }
+      ]
+    },
+    "nodePlan": {
+      "count": 6,
+      "eventSlotsPerNode": 3,
+      "planSlotsPerNode": 2,
+      "planNodes": 6
+    }
+  },
+  {
+    "id": "s3",
+    "index": 2,
+    "name": "大二上",
+    "shortName": "大二上",
+    "academicYear": 2,
+    "season": "fall",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.7,
+    "masteryCap": 24,
+    "courseIds": [
+      "ds",
+      "discrete",
+      "digital",
+      "english3",
+      "pe3"
+    ],
+    "routineMean": 74,
+    "routineSd": 8.5,
+    "selection": {
+      "title": "大二上选课",
+      "prompt": "专业方向开始分化。选一门更贴近你打算走的路。",
+      "options": [
+        {
+          "id": "system",
+          "name": "系统底层",
+          "desc": "嵌入式系统，偏硬件与底层实现。",
+          "courseIds": [
+            "ds",
+            "discrete",
+            "digital",
+            "english3",
+            "pe3",
+            "elective-embedded"
+          ]
+        },
+        {
+          "id": "app",
+          "name": "应用开发",
+          "desc": "数字媒体，偏交互与产品实现。",
+          "courseIds": [
+            "ds",
+            "discrete",
+            "digital",
+            "english3",
+            "pe3",
+            "elective-media"
+          ]
+        }
+      ]
+    },
+    "nodePlan": {
+      "count": 6,
+      "eventSlotsPerNode": 3,
+      "planSlotsPerNode": 2,
+      "planNodes": 6
+    }
+  },
+  {
+    "id": "s4",
+    "index": 3,
+    "name": "大二下",
+    "shortName": "大二下",
+    "academicYear": 2,
+    "season": "spring",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.8,
+    "masteryCap": 24,
+    "courseIds": [
+      "os",
+      "db",
+      "net",
+      "stats",
+      "english4"
+    ],
+    "routineMean": 74,
+    "routineSd": 8.5,
+    "selection": {
+      "title": "大二下选课",
+      "prompt": "这学期的选修会写进成绩单，也会影响你后面的项目方向。",
+      "options": [
+        {
+          "id": "data",
+          "name": "数据平台",
+          "desc": "数据分析，继续往数据与后端走。",
+          "courseIds": [
+            "os",
+            "db",
+            "net",
+            "stats",
+            "english4",
+            "elective-data"
+          ]
+        },
+        {
+          "id": "product",
+          "name": "交互产品",
+          "desc": "数字媒体，把技术做成能看见的东西。",
+          "courseIds": [
+            "os",
+            "db",
+            "net",
+            "stats",
+            "english4",
+            "elective-media"
+          ]
+        }
+      ]
+    },
+    "nodePlan": {
+      "count": 6,
+      "eventSlotsPerNode": 3,
+      "planSlotsPerNode": 2,
+      "planNodes": 6
+    }
+  },
+  {
+    "id": "s5",
+    "index": 4,
+    "name": "大三上",
+    "shortName": "大三上",
+    "academicYear": 3,
+    "season": "fall",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.85,
+    "masteryCap": 22,
+    "courseIds": [
+      "algo",
+      "arch",
+      "ai",
+      "software",
+      "pe4"
+    ],
+    "routineMean": 76,
+    "routineSd": 8.5,
+    "selection": {
+      "title": "大三上选课",
+      "prompt": "大三开始不再安排体育课。把学分留给更重要的方向课。",
+      "options": [
+        {
+          "id": "research",
+          "name": "算法与写作",
+          "desc": "科技写作，为论文与保研材料做准备。",
+          "courseIds": [
+            "algo",
+            "arch",
+            "ai",
+            "software",
+            "elective-writing"
+          ]
+        },
+        {
+          "id": "industry",
+          "name": "系统与金融",
+          "desc": "嵌入式与金融科技，面向就业的复合组合。",
+          "courseIds": [
+            "algo",
+            "arch",
+            "ai",
+            "software",
+            "elective-embedded",
+            "elective-finance"
+          ]
+        }
+      ]
+    },
+    "nodePlan": {
+      "count": 4,
+      "eventSlotsPerNode": 2,
+      "planSlotsPerNode": 2,
+      "planNodes": 4
+    }
+  },
+  {
+    "id": "s6",
+    "index": 5,
+    "name": "大三下",
+    "shortName": "大三下",
+    "academicYear": 3,
+    "season": "spring",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.9,
+    "masteryCap": 22,
+    "courseIds": [
+      "ml",
+      "security",
+      "compiler",
+      "web",
+      "project"
+    ],
+    "routineMean": 76,
+    "routineSd": 8.5,
+    "selection": {
+      "title": "大三下选课",
+      "prompt": "最后一门方向选修。它会跟着你进大四的成绩单。",
+      "options": [
+        {
+          "id": "security",
+          "name": "安全与金融",
+          "desc": "金融科技，偏安全与业务结合。",
+          "courseIds": [
+            "ml",
+            "security",
+            "compiler",
+            "web",
+            "project",
+            "elective-finance"
+          ]
+        },
+        {
+          "id": "engineering",
+          "name": "工程与写作",
+          "desc": "科技写作，把项目沉淀成文档与论文。",
+          "courseIds": [
+            "ml",
+            "security",
+            "compiler",
+            "web",
+            "project",
+            "elective-writing"
+          ]
+        }
+      ]
+    },
+    "nodePlan": {
+      "count": 4,
+      "eventSlotsPerNode": 2,
+      "planSlotsPerNode": 2,
+      "planNodes": 4
+    }
+  },
+  {
+    "id": "s7",
+    "index": 6,
+    "name": "大四上",
+    "shortName": "大四上",
+    "academicYear": 4,
+    "season": "fall",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": true,
+    "gpaCap": 3.95,
+    "masteryCap": 20,
+    "courseIds": [
+      "thesis1",
+      "advanced",
+      "cloud",
+      "ethics"
+    ],
+    "routineMean": 78,
+    "routineSd": 8.5,
+    "selection": {
+      "title": "大四上选课",
+      "prompt": "大四上只剩最后几门课。选课会影响毕业设计与保研材料的方向。",
+      "options": [
+        {
+          "id": "thesis",
+          "name": "论文线",
+          "desc": "科技写作，配合毕业设计开题。",
+          "courseIds": [
+            "thesis1",
+            "advanced",
+            "cloud",
+            "ethics",
+            "elective-writing"
+          ]
+        },
+        {
+          "id": "career",
+          "name": "就业线",
+          "desc": "金融科技，给简历添一块业务背景。",
+          "courseIds": [
+            "thesis1",
+            "advanced",
+            "cloud",
+            "ethics",
+            "elective-finance"
+          ]
+        }
+      ]
+    },
+    "nodePlan": {
+      "count": 3,
+      "eventSlotsPerNode": 2,
+      "planSlotsPerNode": 2,
+      "planNodes": 3
+    }
+  },
+  {
+    "id": "s8",
+    "index": 7,
+    "name": "大四下",
+    "shortName": "大四下",
+    "academicYear": 4,
+    "season": "spring",
+    "weeks": 14,
+    "midtermWeek": 7,
+    "finalWeek": 14,
+    "hasMidterm": false,
+    "gpaCap": 3.95,
+    "masteryCap": 18,
+    "courseIds": [],
+    "routineMean": 78,
+    "routineSd": 8.5,
+    "nodePlan": {
+      "count": 3,
+      "eventSlotsPerNode": 1,
+      "planSlotsPerNode": 0,
+      "planNodes": 0
+    }
+  }
+]

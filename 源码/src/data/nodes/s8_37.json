@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s8_02",
+  "x_nodeName": "毕业晚会",
+  "semester": "s8",
+  "elapsedWeeks": 7,
+  "planSlots": 0,
+  "events": {
+    "node": "E7-02",
+    "relation": null,
+    "encounter": null
+  },
+  "x_window": "win.s8_37",
+  "sceneId": "hall",
+  "x_transition": "拍完毕业照的傍晚，你们从操场走到活动中心，晚会还没开场。",
+  "facts": [],
+  "fallbackText": "毕业晚会：活动中心的音响有点破，台下的人比台上安静。",
+  "status": "active",
+  "nodeOrdinal": 1
+}

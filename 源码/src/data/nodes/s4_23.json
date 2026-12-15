@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s4_05",
+  "x_nodeName": "绩点与奖学金公示",
+  "semester": "s4",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E3-05",
+    "relation": "E3-11",
+    "encounter": "E3-13"
+  },
+  "x_window": "win.s4_23",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "绩点与奖学金公示：名单贴出来，你从一等奖那栏开始往下看。",
+  "status": "active",
+  "nodeOrdinal": 4
+}

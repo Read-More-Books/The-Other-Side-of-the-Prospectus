@@ -1,0 +1,306 @@
+[
+  {
+    "id": "cet4",
+    "semesterId": "s1",
+    "week": 13,
+    "title": "大学英语四级",
+    "kicker": "CET-4",
+    "description": "报名已经结束。考场设在综合楼，听力需要自带耳机。",
+    "registrationFlag": "cet4Registered",
+    "base": 300,
+    "terms": [
+      {
+        "metric": "counter.english",
+        "weight": 4
+      },
+      {
+        "metric": "stat.focus",
+        "weight": 0.6
+      }
+    ],
+    "sigma": 35,
+    "minScore": 0,
+    "maxScore": 710,
+    "passScore": 425,
+    "outcomes": [
+      {
+        "minScore": 0,
+        "text": "成绩单出来了。你离 425 还差一点。",
+        "effects": {
+          "selfTrust": -3,
+          "pressure": 2
+        }
+      },
+      {
+        "minScore": 425,
+        "text": "你过了四级。成绩不算高，但够用了。",
+        "effects": {
+          "selfTrust": 5,
+          "pressure": -3,
+          "flags": {
+            "cet4Passed": true
+          }
+        }
+      }
+    ],
+    "skipText": "你没有报名，只能看着别人进考场。"
+  },
+  {
+    "id": "cet6",
+    "semesterId": "s3",
+    "week": 14,
+    "title": "大学英语六级",
+    "kicker": "CET-6",
+    "description": "六级比四级难得多，保研和部分岗位会看这个分数。",
+    "registrationFlag": "cet6Registered",
+    "base": 280,
+    "terms": [
+      {
+        "metric": "counter.english",
+        "weight": 4.5
+      },
+      {
+        "metric": "stat.focus",
+        "weight": 0.5
+      }
+    ],
+    "sigma": 40,
+    "minScore": 0,
+    "maxScore": 710,
+    "passScore": 425,
+    "outcomes": [
+      {
+        "minScore": 0,
+        "text": "六级没过。你还有机会再刷一次。",
+        "effects": {
+          "selfTrust": -4,
+          "pressure": 3
+        }
+      },
+      {
+        "minScore": 425,
+        "text": "六级过了。你把成绩截图存进了简历文件夹。",
+        "effects": {
+          "selfTrust": 6,
+          "flags": {
+            "cet6Passed": true
+          }
+        }
+      }
+    ],
+    "skipText": "你没有报名六级。"
+  },
+  {
+    "id": "kaoyan_mock",
+    "semesterId": "s6",
+    "week": 14,
+    "title": "考研全真模拟",
+    "kicker": "MOCK",
+    "description": "一次全真模拟，分数不代表最终结果，但能看出差距。",
+    "base": 180,
+    "terms": [
+      {
+        "metric": "counter.kaoyanProgress",
+        "weight": 1.5
+      },
+      {
+        "metric": "gpa",
+        "weight": 30
+      }
+    ],
+    "sigma": 25,
+    "minScore": 0,
+    "maxScore": 500,
+    "passScore": 300,
+    "outcomes": [
+      {
+        "minScore": 0,
+        "text": "模拟分数不理想。你还有时间调整。",
+        "effects": {
+          "pressure": 3,
+          "selfTrust": -2
+        }
+      },
+      {
+        "minScore": 300,
+        "text": "模拟过线。你第一次觉得这件事有希望。",
+        "effects": {
+          "selfTrust": 4,
+          "pressure": -2,
+          "flags": {
+            "mockPassed": true
+          }
+        }
+      }
+    ],
+    "skipText": "你没有参加模拟。"
+  },
+  {
+    "id": "autumn_recruit",
+    "semesterId": "s7",
+    "week": 8,
+    "title": "秋招面试",
+    "kicker": "AUTUMN",
+    "description": "几家公司的面试挤在同一周，你需要决定主攻哪一家。",
+    "registrationFlag": "jobSearch",
+    "base": 15,
+    "terms": [
+      {
+        "metric": "counter.internshipCount",
+        "weight": 18
+      },
+      {
+        "metric": "gpa",
+        "weight": 10
+      }
+    ],
+    "sigma": 12,
+    "minScore": 0,
+    "maxScore": 100,
+    "passScore": 40,
+    "outcomes": [
+      {
+        "minScore": 0,
+        "text": "面试没有通过。HR 说会保留简历。",
+        "effects": {
+          "selfTrust": -3,
+          "pressure": 3
+        }
+      },
+      {
+        "minScore": 40,
+        "text": "你拿到了一个 offer。",
+        "effects": {
+          "selfTrust": 5,
+          "pressure": -4,
+          "counter": {
+            "offers": 1
+          },
+          "flags": {
+            "offerSettled": true
+          }
+        }
+      },
+      {
+        "minScore": 70,
+        "text": "你拿到了两个 offer，开始比较城市和岗位。",
+        "effects": {
+          "selfTrust": 7,
+          "pressure": -3,
+          "counter": {
+            "offers": 2
+          },
+          "flags": {
+            "offerSettled": true
+          }
+        }
+      }
+    ],
+    "skipText": "你没有报名秋招面试。"
+  },
+  {
+    "id": "kaoyan",
+    "semesterId": "s7",
+    "week": 12,
+    "title": "考研初试",
+    "kicker": "KAOYAN",
+    "description": "政治、英语、数学、专业课。两天四场。",
+    "registrationFlag": "kaoyanRegistered",
+    "base": 220,
+    "terms": [
+      {
+        "metric": "counter.kaoyanProgress",
+        "weight": 1.2
+      },
+      {
+        "metric": "gpa",
+        "weight": 35
+      },
+      {
+        "metric": "counter.english",
+        "weight": 1.5
+      }
+    ],
+    "sigma": 28,
+    "minScore": 0,
+    "maxScore": 500,
+    "passScore": 300,
+    "outcomes": [
+      {
+        "minScore": 0,
+        "text": "初试分数不够。你开始认真考虑二战。",
+        "effects": {
+          "pressure": 6,
+          "selfTrust": -5,
+          "flags": {
+            "kaoyanFail": true
+          }
+        }
+      },
+      {
+        "minScore": 300,
+        "text": "初试过线。接下来是复试。",
+        "effects": {
+          "pressure": -4,
+          "selfTrust": 5,
+          "flags": {
+            "kaoyanPass": true
+          }
+        }
+      }
+    ],
+    "skipText": "你没有报名考研。"
+  },
+  {
+    "id": "spring_recruit",
+    "semesterId": "s8",
+    "week": 6,
+    "title": "春招面试",
+    "kicker": "SPRING",
+    "description": "最后一次校招机会，岗位比秋招少。",
+    "base": 10,
+    "terms": [
+      {
+        "metric": "counter.offers",
+        "weight": 20
+      },
+      {
+        "metric": "counter.internshipCount",
+        "weight": 12
+      },
+      {
+        "metric": "gpa",
+        "weight": 10
+      }
+    ],
+    "sigma": 12,
+    "minScore": 0,
+    "maxScore": 100,
+    "passScore": 35,
+    "outcomes": [
+      {
+        "minScore": 0,
+        "text": "春招没有结果。你决定先毕业再说。",
+        "effects": {
+          "pressure": 4,
+          "selfTrust": -4
+        }
+      },
+      {
+        "minScore": 35,
+        "text": "你拿到一个普通 offer，决定先签下来。",
+        "effects": {
+          "pressure": -5,
+          "selfTrust": 3,
+          "counter": {
+            "offers": 1
+          },
+          "flags": {
+            "offerSettled": true
+          }
+        }
+      }
+    ],
+    "skipText": "你没有参加春招。"
+  }
+]

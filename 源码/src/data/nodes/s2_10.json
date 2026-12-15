@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s2_04",
+  "x_nodeName": "四月的一次通宵",
+  "semester": "s2",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "S2-04",
+    "relation": "S2-08",
+    "encounter": "S2-14"
+  },
+  "x_window": "win.s2_10",
+  "sceneId": "lab",
+  "x_transition": "那周四的深夜，你从校门回来，直接进了机房。",
+  "facts": [],
+  "fallbackText": "四月的一次通宵：机房的灯到天亮才关，你们谁也没提复习。",
+  "status": "active",
+  "nodeOrdinal": 3
+}

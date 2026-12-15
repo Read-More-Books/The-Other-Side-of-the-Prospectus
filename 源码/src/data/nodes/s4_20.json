@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s4_02",
+  "x_nodeName": "竞赛初赛的报名表",
+  "semester": "s4",
+  "elapsedWeeks": 2,
+  "planSlots": 2,
+  "events": {
+    "node": "E3-02",
+    "relation": "E3-08",
+    "encounter": "E3-14"
+  },
+  "x_window": "win.s4_20",
+  "sceneId": "classroom",
+  "x_transition": "第一场雨停后的第二天上午，你走进教室，把竞赛报名表摊在桌上。",
+  "facts": [],
+  "fallbackText": "竞赛初赛的报名表：队伍一栏还空着，截止时间在下午。",
+  "status": "active",
+  "nodeOrdinal": 1
+}

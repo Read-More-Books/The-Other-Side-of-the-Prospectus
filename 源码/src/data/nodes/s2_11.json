@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s2_05",
+  "x_nodeName": "四级考场外",
+  "semester": "s2",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "S2-05",
+    "relation": "S2-10",
+    "encounter": "S2-09"
+  },
+  "x_window": "win.s2_11",
+  "sceneId": "classroom",
+  "x_transition": "四级考试那天的清晨，你离开机房，到教学楼外的考场排队。",
+  "facts": [],
+  "fallbackText": "四级考场外：队伍往里走，你把耳机线一圈圈绕好。",
+  "status": "active",
+  "nodeOrdinal": 4
+}

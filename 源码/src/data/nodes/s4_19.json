@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s4_01",
+  "x_nodeName": "开学第一场雨",
+  "semester": "s4",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "E3-01",
+    "relation": "E3-07",
+    "encounter": "E3-13"
+  },
+  "x_window": "win.s4_19",
+  "sceneId": "gate",
+  "facts": [],
+  "fallbackText": "开学第一场雨：校门口积了水，你站在屋檐下等了一会儿。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

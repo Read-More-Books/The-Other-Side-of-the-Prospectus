@@ -1,0 +1,122 @@
+[
+  {
+    "id": "chen",
+    "name": "艾小同",
+    "role": "班长 · 室友",
+    "type": "roommate",
+    "relatable": true,
+    "gender": "male"
+  },
+  {
+    "id": "zhao",
+    "name": "张火善",
+    "role": "室友",
+    "type": "roommate",
+    "relatable": true,
+    "gender": "male"
+  },
+  {
+    "id": "lin",
+    "name": "万不可",
+    "role": "室友",
+    "type": "roommate",
+    "relatable": true,
+    "gender": "male"
+  },
+  {
+    "id": "su",
+    "name": "张惠",
+    "role": "学习委员",
+    "type": "classmate",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "ke",
+    "name": "孔嘉昕",
+    "role": "文艺委员",
+    "type": "classmate",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "he",
+    "name": "于海洋",
+    "role": "团支书 · 科协会长",
+    "type": "classmate",
+    "relatable": true,
+    "gender": "male"
+  },
+  {
+    "id": "zhou",
+    "name": "陈舒涵",
+    "role": "街舞社社长",
+    "type": "org",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "xiaoman",
+    "name": "郭新遥",
+    "role": "宣传部主席",
+    "type": "org",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "mentor",
+    "name": "赵国庆",
+    "role": "学业班主任",
+    "type": "mentor",
+    "relatable": true,
+    "gender": "male"
+  },
+  {
+    "id": "teacher",
+    "name": "戚秒",
+    "role": "辅导员",
+    "type": "mentor",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "family",
+    "name": "家里",
+    "role": "家人",
+    "type": "family",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "mom",
+    "name": "母亲",
+    "role": "家人",
+    "type": "family",
+    "relatable": false,
+    "gender": "female"
+  },
+  {
+    "id": "dad",
+    "name": "父亲",
+    "role": "家人",
+    "type": "family",
+    "relatable": false,
+    "gender": "male"
+  },
+  {
+    "id": "lover",
+    "name": "知夏/江叙",
+    "role": "恋爱线",
+    "type": "lover",
+    "relatable": true,
+    "gender": "female"
+  },
+  {
+    "id": "laok",
+    "name": "老K",
+    "role": "校外",
+    "type": "mentor",
+    "relatable": false,
+    "gender": "male"
+  }
+]

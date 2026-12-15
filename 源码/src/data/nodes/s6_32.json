@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s6_04",
+  "x_nodeName": "考试周前一晚",
+  "semester": "s6",
+  "elapsedWeeks": 5,
+  "planSlots": 2,
+  "events": {
+    "node": "E5-04",
+    "relation": "E5-09",
+    "encounter": null
+  },
+  "x_window": "win.s6_32",
+  "sceneId": "library",
+  "x_transition": "招聘会散场的当晚，你回到学校，在图书馆找到最后一个位置。",
+  "facts": [],
+  "fallbackText": "考试周前一晚：图书馆闭馆的音乐响了，没人起身。",
+  "status": "active",
+  "nodeOrdinal": 3
+}

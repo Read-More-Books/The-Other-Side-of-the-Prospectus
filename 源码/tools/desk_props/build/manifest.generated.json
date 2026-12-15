@@ -1,0 +1,125 @@
+{
+  "props": {
+    "books": {
+      "node": "Book_stack_geometry",
+      "materials": [
+        "Ochre book cloth__books",
+        "Page edges__books",
+        "Bright paper__books",
+        "Aged brass__books",
+        "Ink blue book cloth__books",
+        "Terracotta tile__books",
+        "Wine book cloth__books",
+        "Olive book cloth__books",
+        "Slate book cloth__books",
+        "Rust book cloth__books",
+        "Deep teal book cloth__books",
+        "Charcoal book cloth__books"
+      ],
+      "triangles": 5340,
+      "ao": "bake/ao/books.png",
+      "aoSize": 1024
+    },
+    "lamp": {
+      "node": "Lamp_assembly",
+      "materials": [
+        "Blackened steel__lamp",
+        "Dark metal__lamp",
+        "Aged brass__lamp",
+        "Lamp inner enamel__lamp",
+        "Warm bulb__lamp",
+        "Lamp cable__lamp"
+      ],
+      "triangles": 5776,
+      "ao": "bake/ao/lamp.png",
+      "aoSize": 1024
+    },
+    "notebook": {
+      "node": "Notebook_assembly",
+      "materials": [
+        "Charcoal book cloth__notebook",
+        "Ink blue book cloth__notebook",
+        "Page edges__notebook",
+        "Bright paper__notebook",
+        "Terracotta tile__notebook",
+        "Blackened steel__notebook",
+        "Chrome__notebook"
+      ],
+      "triangles": 1560,
+      "ao": "bake/ao/notebook.png",
+      "aoSize": 512
+    },
+    "notebook_closed": {
+      "node": "Closed_notebook_assembly",
+      "materials": [
+        "Wine book cloth__notebook_closed",
+        "Page edges__notebook_closed",
+        "Bright paper__notebook_closed",
+        "Blackened steel__notebook_closed",
+        "Terracotta tile__notebook_closed"
+      ],
+      "triangles": 876,
+      "ao": "bake/ao/notebook_closed.png",
+      "aoSize": 512
+    },
+    "noodles": {
+      "node": "Noodle_cup_geometry",
+      "materials": [
+        "Ivory plastic__noodles",
+        "Cup orange band__noodles",
+        "Noodle broth__noodles",
+        "Noodle dough__noodles"
+      ],
+      "triangles": 5212,
+      "ao": "bake/ao/noodles.png",
+      "aoSize": 1024
+    },
+    "cork": {
+      "node": "Cork board face",
+      "materials": [
+        "Mid oak__cork",
+        "Cork__cork"
+      ],
+      "triangles": 1596,
+      "ao": "bake/ao/cork.png",
+      "aoSize": 512
+    },
+    "headphones": {
+      "node": "Headphone_assembly",
+      "materials": [
+        "Blackened steel__headphones",
+        "Dark metal__headphones",
+        "Ear pad leather__headphones"
+      ],
+      "triangles": 8288,
+      "ao": "bake/ao/headphones.png",
+      "aoSize": 512
+    },
+    "alarm": {
+      "node": "Alarm_clock_assembly",
+      "materials": [
+        "Aged brass__alarm",
+        "Dark metal__alarm",
+        "Bright paper__alarm",
+        "Blackened steel__alarm"
+      ],
+      "triangles": 2064,
+      "ao": "bake/ao/alarm.png",
+      "aoSize": 512
+    },
+    "calendar": {
+      "node": "Calendar_body",
+      "materials": [
+        "Paper shadow__calendar",
+        "Calendar paper__calendar",
+        "Page edges__calendar",
+        "Warm paper__calendar",
+        "Bright paper__calendar",
+        "Chrome__calendar"
+      ],
+      "triangles": 4472,
+      "ao": "bake/ao/calendar.png",
+      "aoSize": 512
+    }
+  }
+}

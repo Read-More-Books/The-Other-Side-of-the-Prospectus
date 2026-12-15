@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s4_03",
+  "x_nodeName": "第一场实习面试",
+  "semester": "s4",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E3-03",
+    "relation": "E3-09",
+    "encounter": "E3-15"
+  },
+  "x_window": "win.s4_21",
+  "sceneId": "city",
+  "x_transition": "面试那天早上，你从教学楼出来，坐地铁去市中心的写字楼。",
+  "facts": [],
+  "fallbackText": "第一场实习面试：写字楼的电梯很慢，你把简历又压平了一次。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

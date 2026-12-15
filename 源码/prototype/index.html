@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>剧情推进原型 · A/B/C</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="proto-chrome" role="toolbar" aria-label="原型控制">
+      <div class="pc-brand">STORY PROTOTYPE</div>
+      <div class="pc-group" role="group" aria-label="版本">
+        <button type="button" data-view="A">A · 重文本</button>
+        <button type="button" data-view="B">B · 影游</button>
+        <button type="button" data-view="C">C · 融合</button>
+      </div>
+      <div class="pc-group" role="group" aria-label="渲染方式">
+        <button type="button" data-render="dom">DOM</button>
+        <button type="button" data-render="canvas">Canvas</button>
+      </div>
+      <div class="pc-group" role="group" aria-label="事件">
+        <select id="pc-event" aria-label="选择事件"></select>
+      </div>
+      <div class="pc-group">
+        <button type="button" id="pc-choices">跳到选项</button>
+        <button type="button" id="pc-reset">重置</button>
+      </div>
+      <div class="pc-meta" id="pc-meta"></div>
+    </div>
+
+    <div id="stage" aria-live="polite">
+      <div class="scene-layer">
+        <img id="scene-img" alt="" />
+        <div class="scene-grade" aria-hidden="true"></div>
+        <div class="scene-grain" aria-hidden="true"></div>
+      </div>
+
+      <div class="portrait-layer" id="portrait-layer" aria-hidden="true">
+        <img id="portrait-img" alt="" />
+        <span class="portrait-cap" id="portrait-cap"></span>
+      </div>
+
+      <div id="view-root"></div>
+      <div class="chapter-card" id="chapter-card" hidden>
+        <div class="cc-kicker" id="cc-kicker"></div>
+        <div class="cc-title" id="cc-title"></div>
+        <div class="cc-rule"></div>
+        <div class="cc-sub" id="cc-sub"></div>
+        <div class="cc-hint">记录已归档 · 即将进入</div>
+      </div>
+      <div class="result-overlay" id="result-overlay" hidden>
+        <div class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title">
+          <div class="rc-kicker">选择结果 · RESULT</div>
+          <h2 id="result-title"></h2>
+          <p class="rc-choice" id="result-choice"></p>
+          <p class="rc-body" id="result-body"></p>
+          <div class="rc-effects" id="result-effects"></div>
+          <div class="rc-actions">
+            <span>Space / Enter 继续</span>
+            <button type="button" id="rc-next">下一条事件 →</button>
+          </div>
+        </div>
+      </div>
+      <div class="sr-live" id="sr-live" aria-live="polite" aria-atomic="true"></div>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./canvas.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

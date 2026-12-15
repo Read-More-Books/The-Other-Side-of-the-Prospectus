@@ -1,0 +1,1656 @@
+/* ============================================================
+   周计划 · 桌面多层视差（主游戏内）
+   所有规则都收在 .plan-desk 下，避免影响其它界面。
+   ============================================================ */
+
+.game-shell[data-phase="plan"] #topbar,
+.game-shell[data-phase="plan"] #bottombar {
+  display: none;
+}
+
+.plan-desk {
+  --pd-ink: #17150f;
+  --pd-ink-2: #474135;
+  --pd-ink-3: #746c5d;
+  --pd-ink-4: #9a9180;
+  --pd-cream: #efe8d6;
+  --pd-cream-2: #c7bfae;
+  --pd-cream-3: #948c7b;
+  --pd-cream-4: #6f6a5d;
+  --pd-paper: #f7f2e5;
+  --pd-seal: #a83a2a;
+  --pd-gold: #dfb06a;
+  --pd-green: #4e7357;
+  --pd-line: rgba(239, 232, 214, 0.16);
+  --pd-line-2: rgba(239, 232, 214, 0.3);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #070907;
+  color: var(--pd-cream);
+  font-family: var(--font-ui);
+  touch-action: none;
+}
+
+.plan-desk *,
+.plan-desk *::before,
+.plan-desk *::after {
+  box-sizing: border-box;
+}
+
+.plan-desk button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.plan-desk [hidden] {
+  display: none !important;
+}
+
+/* ---------- 2.5D 三层视差场景 ---------- */
+
+.plan-desk .world {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1280px;
+  height: 720px;
+  /* 背景用 transform 缩放；文字层由 planDesk 单独按原生字号排版。 */
+  transform: translate(-50%, -50%) scale(var(--world-scale, 1));
+  transform-origin: center center;
+}
+
+.plan-desk .parallax-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #070907;
+}
+
+/* 三层共用同一组裁切参数：1344×768 左对齐裁到 1280×720，不各自缩放。 */
+.plan-desk .p-layer {
+  position: absolute;
+  left: calc(-1 * var(--crop-x, 0px));
+  top: calc(-1 * var(--crop-y, 0px));
+  display: block;
+  width: var(--art-w, 1280px);
+  height: var(--art-h, 720px);
+  max-width: none;
+  object-fit: none;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+}
+
+.plan-desk .p-bg {
+  transform: translate3d(var(--bg-x, 0px), var(--bg-y, 0px), 0);
+}
+
+.plan-desk .p-mid {
+  transform: translate3d(var(--mid-x, 0px), var(--mid-y, 0px), 0);
+}
+
+.plan-desk .p-fg {
+  transform: translate3d(var(--fg-x, 0px), var(--fg-y, 0px), 0);
+}
+
+.plan-desk .hotspots {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* ---------- 物件热区：跟随所属层位移 ---------- */
+
+.plan-desk .obj {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  z-index: 5;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.plan-desk .obj[data-layer="bg"] {
+  transform: translate3d(var(--bg-x, 0px), var(--bg-y, 0px), 0);
+}
+
+.plan-desk .obj[data-layer="mid"] {
+  transform: translate3d(var(--mid-x, 0px), var(--mid-y, 0px), 0);
+}
+
+.plan-desk .obj[data-layer="fg"] {
+  transform: translate3d(var(--fg-x, 0px), var(--fg-y, 0px), 0);
+}
+
+/* 用对应层整图裁出物件区域，悬停时只把这一小块放大 1.02，不移动热区。 */
+.plan-desk .obj-focus {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 10px;
+  background-image: var(--focus-img);
+  background-repeat: no-repeat;
+  background-size: var(--art-w, 1344px) var(--art-h, 768px);
+  background-position: calc(0px - var(--crop-x, 32px) - var(--x)) calc(0px - var(--crop-y, 24px) - var(--y));
+  opacity: 0;
+  transform: scale(1);
+  transform-origin: 50% 58%;
+  filter: brightness(1.06) saturate(1.04);
+  -webkit-mask-image: radial-gradient(ellipse 64% 60% at 50% 50%, #000 66%, transparent 100%);
+  mask-image: radial-gradient(ellipse 64% 60% at 50% 50%, #000 66%, transparent 100%);
+  transition: opacity 160ms ease, transform 220ms cubic-bezier(0.2, 0.7, 0.3, 1), filter 160ms ease;
+  pointer-events: none;
+}
+
+.plan-desk .obj::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: 2;
+  border: 1px solid rgba(223, 176, 106, 0);
+  border-radius: 11px;
+  box-shadow: 0 0 0 rgba(255, 180, 90, 0);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+  pointer-events: none;
+}
+
+.plan-desk .obj:hover .obj-focus,
+.plan-desk .obj:focus-visible .obj-focus {
+  opacity: 1;
+  transform: scale(1.02);
+  filter: brightness(1.12) saturate(1.08);
+}
+
+.plan-desk .obj:hover::after,
+.plan-desk .obj:focus-visible::after {
+  border-color: rgba(223, 176, 106, 0.5);
+  box-shadow: 0 0 18px rgba(255, 180, 90, 0.22);
+}
+
+.plan-desk .obj.active .obj-focus {
+  opacity: 0.9;
+  filter: brightness(1.1) saturate(1.06);
+}
+
+.plan-desk .obj.active::after {
+  border-color: rgba(223, 176, 106, 0.82);
+  box-shadow: 0 0 24px rgba(255, 180, 90, 0.3), inset 0 0 0 1px rgba(223, 176, 106, 0.35);
+}
+
+.plan-desk .obj:hover,
+.plan-desk .obj:focus-visible {
+  z-index: 9;
+}
+
+.plan-desk .obj:focus-visible .olabel {
+  outline: 2px solid var(--pd-gold);
+  outline-offset: 2px;
+}
+
+/* ---------- 桌面物件标签定位 ---------- */
+
+/* 标签落在物件框的中心偏上，直接复用热区同一份 bbox 数据。 */
+.plan-desk .obj .olabel {
+  left: 50%;
+  top: 42%;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+}
+
+/* ---------- 物件标签：默认圆点 + 短词，悬停展开小胶囊 ---------- */
+
+.plan-desk .olabel {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: flex;
+  align-items: center;
+  gap: 0;
+  height: 20px;
+  padding: 0 7px 0 6px;
+  border-radius: 999px;
+  background: rgba(7, 10, 7, 0.5);
+  border: 1px solid rgba(239, 232, 214, 0.2);
+  color: var(--pd-cream-2);
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  pointer-events: auto;
+  backdrop-filter: blur(3px);
+  transition: border-color 160ms, background-color 160ms, color 160ms, padding 160ms, gap 160ms;
+}
+
+.plan-desk .olabel-dot {
+  width: 5px;
+  height: 5px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--pd-gold);
+  box-shadow: 0 0 6px rgba(223, 176, 106, 0.55);
+}
+
+.plan-desk .olabel b {
+  font-family: var(--font-ui);
+  font-size: 9.5px;
+  font-weight: 500;
+  color: var(--pd-cream);
+  margin-left: 5px;
+}
+
+.plan-desk .olabel span {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  color: var(--pd-gold);
+  transition: max-width 180ms ease, opacity 160ms ease, margin-left 180ms ease;
+  margin-left: 0;
+}
+
+.plan-desk .obj:hover .olabel,
+.plan-desk .obj.active .olabel,
+.plan-desk .obj:focus-visible .olabel {
+  gap: 6px;
+  padding: 0 9px 0 7px;
+  border-color: var(--pd-cream);
+  background: rgba(14, 18, 12, 0.94);
+}
+
+.plan-desk .obj:hover .olabel span,
+.plan-desk .obj.active .olabel span,
+.plan-desk .obj:focus-visible .olabel span {
+  max-width: 140px;
+  opacity: 1;
+  margin-left: 2px;
+}
+
+.plan-desk .obj.active .olabel {
+  background: var(--pd-gold);
+  border-color: var(--pd-gold);
+  color: #17140d;
+}
+
+.plan-desk .obj.active .olabel b,
+.plan-desk .obj.active .olabel span {
+  color: #17140d;
+}
+
+.plan-desk .obj.active .olabel-dot {
+  background: #17140d;
+  box-shadow: none;
+}
+
+.plan-desk .olabel:focus-visible,
+.plan-desk .pd-actions button:focus-visible,
+.plan-desk .panel-close:focus-visible,
+.plan-desk .plan-row:focus-visible,
+.plan-desk .slot:focus-visible,
+.plan-desk .complete-btn:focus-visible,
+.plan-desk .wi-btn:focus-visible {
+  outline: 2px solid var(--pd-gold);
+  outline-offset: 2px;
+}
+
+.plan-desk .scene-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+  background: radial-gradient(122% 102% at 50% 44%, transparent 54%, rgba(4, 5, 3, 0.4) 100%);
+}
+
+.plan-desk .scene-warm {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  pointer-events: none;
+  background:
+    radial-gradient(76% 66% at 70% 40%, rgba(255, 176, 96, 0.16), transparent 62%),
+    linear-gradient(180deg, rgba(90, 34, 10, 0.1), rgba(18, 28, 16, 0.1));
+  mix-blend-mode: soft-light;
+}
+
+.plan-desk .scene-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 9;
+  pointer-events: none;
+  opacity: 0.065;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+.plan-desk .dgrade {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(4, 6, 4, 0.5), transparent 16%, transparent 66%, rgba(4, 6, 4, 0.72)),
+    radial-gradient(120% 95% at 50% 44%, transparent 46%, rgba(3, 5, 3, 0.4) 100%);
+  mix-blend-mode: multiply;
+}
+
+/* ---------- 顶部 HUD ---------- */
+
+.plan-desk .pd-top {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 40;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 22px;
+  background: linear-gradient(180deg, rgba(7, 10, 7, 0.94), rgba(7, 10, 7, 0.62));
+  border-bottom: 1px solid var(--pd-line);
+  backdrop-filter: blur(10px);
+}
+
+.plan-desk .pd-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: var(--pd-cream-2);
+  white-space: nowrap;
+}
+
+.plan-desk .pd-brand b {
+  font-weight: 500;
+  color: var(--pd-cream);
+}
+
+.plan-desk .pd-brand em {
+  font-style: normal;
+  font-size: 8.5px;
+  letter-spacing: 0.1em;
+  color: var(--pd-cream-4);
+}
+
+.plan-desk .pd-mark {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.plan-desk .pd-mark img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.plan-desk .pd-week {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--pd-cream-3);
+  white-space: nowrap;
+}
+
+.plan-desk .pd-week b {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--pd-cream);
+}
+
+.plan-desk .pd-week span {
+  color: var(--pd-cream-2);
+}
+
+.plan-desk .pd-week em {
+  font-style: normal;
+  color: var(--pd-cream-4);
+}
+
+.plan-desk .pd-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  color: var(--pd-cream-3);
+  white-space: nowrap;
+}
+
+.plan-desk .pd-stat,
+.plan-desk .pd-money {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.plan-desk .pd-stat i,
+.plan-desk .pd-money i {
+  font-style: normal;
+  color: var(--pd-cream-4);
+}
+
+.plan-desk .pd-stat b,
+.plan-desk .pd-money b {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--pd-cream);
+}
+
+.plan-desk .pd-stat.warn b {
+  color: #e07055;
+}
+
+.plan-desk .pd-money b {
+  color: var(--pd-gold);
+}
+
+.plan-desk .pd-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.plan-desk .pd-actions button {
+  height: 26px;
+  padding: 0 9px;
+  border: 1px solid transparent;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  color: var(--pd-cream-2);
+}
+
+.plan-desk .pd-actions button:hover {
+  border-color: var(--pd-line-2);
+  background: rgba(239, 232, 214, 0.06);
+  color: var(--pd-cream);
+}
+
+/* ---------- 计划面板 ---------- */
+
+.plan-desk .panel {
+  position: absolute;
+  left: 24px;
+  top: 82px;
+  bottom: 112px;
+  width: 350px;
+  z-index: 24;
+  display: flex;
+  flex-direction: column;
+  padding: 13px 15px 11px;
+  background: var(--pd-paper);
+  color: var(--pd-ink);
+  border: 1px solid rgba(23, 21, 15, 0.42);
+  box-shadow: 0 26px 54px rgba(0, 0, 0, 0.5);
+  transform: rotate(-0.6deg);
+  animation: pd-panel-in 170ms ease-out both;
+}
+
+.plan-desk .panel.right {
+  left: auto;
+  right: 24px;
+  animation: pd-panel-in-right 170ms ease-out both;
+}
+
+@keyframes pd-panel-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px) rotate(-0.6deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(-0.6deg);
+  }
+}
+
+@keyframes pd-panel-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(12px) rotate(-0.6deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(-0.6deg);
+  }
+}
+
+.plan-desk .panel-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--pd-ink);
+}
+
+.plan-desk .panel-kicker {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  color: var(--pd-seal);
+}
+
+.plan-desk .panel-head h2 {
+  margin: 3px 0 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.plan-desk .panel-close {
+  margin-left: auto;
+  height: 22px;
+  padding: 0 7px;
+  border: 1px solid rgba(23, 21, 15, 0.24);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--pd-ink);
+}
+
+.plan-desk .panel-close:hover {
+  background: var(--pd-seal);
+  border-color: var(--pd-seal);
+  color: #fff8ef;
+}
+
+.plan-desk .plan-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 6px 2px 4px 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(23, 21, 15, 0.35) transparent;
+}
+
+.plan-desk .plan-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.plan-desk .plan-list::-webkit-scrollbar-thumb {
+  background: rgba(23, 21, 15, 0.3);
+}
+
+.plan-desk .plan-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 7px;
+  width: 100%;
+  padding: 7px 7px 7px 6px;
+  border-bottom: 1px dotted rgba(23, 21, 15, 0.22);
+  text-align: left;
+  color: var(--pd-ink);
+}
+
+.plan-desk .plan-row:hover {
+  background: rgba(78, 115, 87, 0.1);
+}
+
+.plan-desk .plan-row.assigned {
+  background: rgba(78, 115, 87, 0.14);
+  box-shadow: inset 3px 0 0 var(--pd-green);
+}
+
+.plan-desk .plan-row.locked {
+  opacity: 0.58;
+}
+
+.plan-desk .plan-row .pno {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--pd-cream-4);
+  padding-top: 2px;
+}
+
+.plan-desk .plan-row .pbody {
+  display: block;
+  min-width: 0;
+}
+
+.plan-desk .plan-row .ptop {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.plan-desk .plan-row .pname {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--pd-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plan-desk .plan-row .ptag {
+  flex: none;
+  padding: 0 4px;
+  background: var(--pd-green);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 6.5px;
+}
+
+.plan-desk .plan-row .ptag.alt {
+  background: var(--pd-seal);
+}
+
+.plan-desk .plan-row .pdesc {
+  display: block;
+  margin-top: 1px;
+  font-size: 9.5px;
+  line-height: 1.45;
+  color: var(--pd-ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plan-desk .plan-row .peff {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+.plan-desk .plan-row .peff em {
+  font-style: normal;
+  color: var(--pd-ink-3);
+}
+
+.plan-desk .plan-row .peff b {
+  font-weight: 500;
+}
+
+.plan-desk .plan-row .peff .good {
+  color: var(--pd-green);
+}
+
+.plan-desk .plan-row .peff .bad {
+  color: var(--pd-seal);
+}
+
+.plan-desk .plan-row .plock {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  color: var(--pd-seal);
+}
+
+.plan-desk .panel-foot {
+  padding-top: 7px;
+  border-top: 1px solid rgba(23, 21, 15, 0.22);
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  line-height: 1.6;
+  color: var(--pd-ink-3);
+}
+
+/* ---------- 窗口列表 ---------- */
+
+.plan-desk .win-list {
+  padding-top: 7px;
+}
+
+.plan-desk .win-item {
+  padding: 8px 6px;
+  border-bottom: 1px dotted rgba(23, 21, 15, 0.24);
+}
+
+.plan-desk .win-item.sel {
+  background: rgba(78, 115, 87, 0.14);
+  box-shadow: inset 3px 0 0 var(--pd-green);
+}
+
+.plan-desk .win-item.ask {
+  background: rgba(168, 58, 42, 0.08);
+  box-shadow: inset 3px 0 0 var(--pd-seal);
+}
+
+.plan-desk .wi-top {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.plan-desk .wi-top b {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.plan-desk .wi-top span {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  color: var(--pd-ink-3);
+  white-space: nowrap;
+}
+
+.plan-desk .wi-desc {
+  margin-top: 2px;
+  font-size: 9px;
+  line-height: 1.45;
+  color: var(--pd-ink-3);
+}
+
+.plan-desk .wi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.plan-desk .wi-btn {
+  height: 22px;
+  padding: 0 7px;
+  border: 1px solid rgba(23, 21, 15, 0.28);
+  font-size: 9px;
+  color: var(--pd-ink);
+}
+
+.plan-desk .wi-btn:hover,
+.plan-desk .wi-btn.on {
+  background: var(--pd-seal);
+  border-color: var(--pd-seal);
+  color: #fff8ef;
+}
+
+.plan-desk .wi-lock {
+  align-self: center;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  color: var(--pd-seal);
+}
+
+.plan-desk .wi-eff {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+.plan-desk .wi-eff em {
+  font-style: normal;
+  color: var(--pd-ink-3);
+}
+
+.plan-desk .wi-eff .good {
+  color: var(--pd-green);
+}
+
+.plan-desk .wi-eff .bad {
+  color: var(--pd-seal);
+}
+
+.plan-desk .pd-empty {
+  padding: 14px 4px;
+  font-size: 10px;
+  line-height: 1.7;
+  color: var(--pd-ink-3);
+}
+
+/* ---------- 底部三槽 ---------- */
+
+.plan-desk .dtray {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+  height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 22px;
+  background: linear-gradient(180deg, rgba(6, 8, 5, 0.7), #050704 44%);
+  border-top: 1px solid rgba(239, 232, 214, 0.22);
+  backdrop-filter: blur(12px);
+}
+
+.plan-desk .tray-slots {
+  display: flex;
+  gap: 9px;
+  min-width: 0;
+}
+
+.plan-desk .slot {
+  position: relative;
+  width: 240px;
+  height: 64px;
+  padding: 6px 9px;
+  background: rgba(247, 242, 229, 0.97);
+  color: var(--pd-ink);
+  border: 1px solid rgba(23, 21, 15, 0.4);
+  text-align: left;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+}
+
+.plan-desk .slot .sk {
+  position: absolute;
+  right: 6px;
+  top: 4px;
+  font-family: var(--font-mono);
+  font-size: 7px;
+  color: var(--pd-cream-4);
+}
+
+.plan-desk .slot .srole {
+  font-family: var(--font-mono);
+  font-size: 7px;
+  letter-spacing: 0.1em;
+  color: var(--pd-seal);
+}
+
+.plan-desk .slot .sname {
+  margin-top: 2px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plan-desk .slot .seff {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  color: var(--pd-ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plan-desk .slot .sx {
+  position: absolute;
+  right: 6px;
+  bottom: 4px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--pd-cream-4);
+}
+
+.plan-desk .slot:hover .sx {
+  color: var(--pd-seal);
+}
+
+.plan-desk .slot.empty {
+  background: rgba(247, 242, 229, 0.07);
+  border-style: dashed;
+  border-color: rgba(239, 232, 214, 0.36);
+  color: rgba(239, 232, 214, 0.82);
+  box-shadow: none;
+}
+
+.plan-desk .slot.empty .srole {
+  color: var(--pd-gold);
+}
+
+.plan-desk .slot.empty .seff {
+  color: rgba(239, 232, 214, 0.5);
+}
+
+.plan-desk .slot.empty .sname {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(239, 232, 214, 0.82);
+}
+
+.plan-desk .slot.empty .sk {
+  color: rgba(239, 232, 214, 0.45);
+}
+
+.plan-desk .slot.system {
+  border-color: rgba(223, 176, 106, 0.48);
+  background: rgba(223, 176, 106, 0.08);
+  color: var(--pd-cream);
+}
+
+.plan-desk .slot.system .srole {
+  color: var(--pd-gold);
+}
+
+.plan-desk .slot.system .sname {
+  font-size: 13px;
+  color: var(--pd-cream);
+}
+
+.plan-desk .slot.system .seff {
+  color: rgba(239, 232, 214, 0.55);
+}
+
+.plan-desk .tray-right {
+  margin-left: auto;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.plan-desk .tray-sum {
+  max-width: 260px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  line-height: 1.55;
+  color: var(--pd-cream-3);
+  text-align: right;
+}
+
+.plan-desk .complete-btn {
+  width: 150px;
+  height: 40px;
+  background: var(--pd-seal);
+  color: #fff8ef;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  box-shadow: 0 6px 16px rgba(139, 43, 31, 0.28);
+}
+
+.plan-desk .complete-btn:disabled {
+  background: rgba(239, 232, 214, 0.14);
+  color: rgba(239, 232, 214, 0.4);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.plan-desk .dhint {
+  position: absolute;
+  left: 24px;
+  bottom: 98px;
+  z-index: 20;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.03em;
+  color: rgba(239, 232, 214, 0.46);
+  pointer-events: none;
+}
+
+/* ---------- 1024×640 ---------- */
+
+@media (max-width: 1120px), (max-height: 680px) {
+  .plan-desk .pd-top {
+    height: 46px;
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .plan-desk .pd-brand {
+    font-size: 8px;
+  }
+
+  .plan-desk .pd-mark {
+    width: 21px;
+    height: 21px;
+    font-size: 10px;
+  }
+
+  .plan-desk .pd-week {
+    font-size: 8px;
+  }
+
+  .plan-desk .pd-stats {
+    gap: 9px;
+    font-size: 8px;
+  }
+
+  .plan-desk .pd-stat b,
+  .plan-desk .pd-money b {
+    font-size: 10px;
+  }
+
+  .plan-desk .pd-actions button {
+    height: 24px;
+    padding: 0 7px;
+    font-size: 8.5px;
+  }
+
+  .plan-desk .olabel {
+    height: 24px;
+    padding: 0 7px;
+    font-size: 7.5px;
+  }
+
+  .plan-desk .olabel b {
+    font-size: 9.5px;
+  }
+
+  .plan-desk .panel {
+    left: 14px;
+    top: 64px;
+    bottom: 98px;
+    width: 300px;
+    padding: 10px 12px 9px;
+  }
+
+  .plan-desk .panel.right {
+    left: auto;
+    right: 14px;
+  }
+
+  .plan-desk .panel-head h2 {
+    font-size: 19px;
+  }
+
+  .plan-desk .panel-foot {
+    display: none;
+  }
+
+  .plan-desk .plan-row {
+    padding: 5px 5px 5px 4px;
+  }
+
+  .plan-desk .plan-row .pname {
+    font-size: 12px;
+  }
+
+  .plan-desk .plan-row .pdesc {
+    font-size: 9px;
+  }
+
+  .plan-desk .dtray {
+    height: 78px;
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  .plan-desk .slot {
+    width: 196px;
+    height: 56px;
+    padding: 5px 7px;
+  }
+
+  .plan-desk .slot .sname {
+    font-size: 12.5px;
+  }
+
+  .plan-desk .slot .seff {
+    font-size: 7px;
+  }
+
+  .plan-desk .tray-right {
+    gap: 8px;
+  }
+
+  .plan-desk .tray-sum {
+    max-width: 190px;
+    font-size: 7.5px;
+  }
+
+  .plan-desk .complete-btn {
+    width: 126px;
+    height: 36px;
+    font-size: 11px;
+  }
+
+  .plan-desk .dhint {
+    left: 14px;
+    bottom: 84px;
+    font-size: 7px;
+  }
+}
+
+@media (max-height: 620px) {
+  .plan-desk .pd-top {
+    height: 42px;
+  }
+
+  .plan-desk .panel {
+    top: 56px;
+    bottom: 90px;
+  }
+
+  .plan-desk .dtray {
+    height: 72px;
+  }
+
+  .plan-desk .slot {
+    height: 50px;
+  }
+
+  .plan-desk .dhint {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .plan-desk .pd-brand b,
+  .plan-desk .pd-brand em,
+  .plan-desk .pd-stat i,
+  .plan-desk .pd-money i {
+    display: none;
+  }
+
+  .plan-desk .tray-sum {
+    display: none;
+  }
+}
+
+/* ---------- 道具 / 商店 / 校园浮层 ---------- */
+
+.items-modal .item-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+
+.items-modal .item-tabs .btn.on {
+  border-color: var(--gold, #d8b46a);
+  background: rgba(216, 180, 106, 0.16);
+  color: var(--ink, #f3ead8);
+}
+
+.items-modal .item-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-height: min(52vh, 520px);
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.items-modal .item-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.items-modal .item-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.items-modal .item-head b {
+  font-size: 15px;
+}
+
+.items-modal .item-head span {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.items-modal .item-desc {
+  font-size: 12px;
+  line-height: 1.55;
+  opacity: 0.82;
+}
+
+.items-modal .item-limit,
+.items-modal .item-hint {
+  font-size: 11px;
+  color: #d8b46a;
+}
+
+.items-modal .item-foot,
+.items-modal .item-targets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.items-modal .item-foot > span {
+  font-size: 12px;
+  opacity: 0.72;
+  margin-right: auto;
+}
+
+.items-modal .dice-note {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-left: 2px solid #d8b46a;
+  background: rgba(216, 180, 106, 0.08);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .items-modal .item-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== 第四波：建筑地点层 ===== */
+.modal.w1100 {
+  width: min(1100px, 94vw);
+  max-width: 94vw;
+}
+
+.items-modal .bld-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+  max-height: 62vh;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.items-modal .bld-card {
+  border: 1px solid rgba(216, 180, 106, 0.22);
+  background: rgba(18, 20, 25, 0.72);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.items-modal .bld-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.items-modal .bld-head b {
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.items-modal .bld-head span {
+  font-size: 10px;
+  color: #d8b46a;
+  opacity: 0.8;
+}
+
+.items-modal .bld-desc,
+.items-modal .bld-action-desc,
+.items-modal .bld-hint {
+  font-size: 11px;
+  line-height: 1.55;
+  opacity: 0.86;
+}
+
+.items-modal .bld-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.items-modal .bld-action {
+  border-top: 1px dashed rgba(216, 180, 106, 0.16);
+  padding-top: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.items-modal .bld-action.locked {
+  opacity: 0.6;
+}
+
+.items-modal .bld-action-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.items-modal .bld-action-head span {
+  font-size: 10px;
+  color: #d8b46a;
+}
+
+.items-modal .bld-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.items-modal .bld-select {
+  background: #17181d;
+  border: 1px solid rgba(216, 180, 106, 0.42);
+  color: #f2e9d8;
+  font-size: 11px;
+  padding: 3px 5px;
+  max-width: 120px;
+  color-scheme: dark;
+}
+
+.items-modal .bld-hint {
+  color: #d8b46a;
+  opacity: 0.72;
+}
+
+.plan-desk .slot .svenue {
+  font-size: 10px;
+  color: #d8b46a;
+  opacity: 0.9;
+  margin-top: 1px;
+}
+
+@media (max-width: 900px) {
+  .items-modal .bld-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==================== 第五波：选课 / 清单 / 校历 ==================== */
+
+.course-select-inner {
+  max-width: 1040px;
+}
+
+.course-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 8px;
+}
+
+.course-option {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  padding: 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  background: rgba(18, 20, 26, 0.72);
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 0.18s ease, transform 0.18s ease, background 0.18s ease;
+}
+
+.course-option:hover,
+.course-option:focus-visible {
+  border-color: rgba(240, 196, 120, 0.7);
+  background: rgba(30, 28, 24, 0.86);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.co-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.co-head b {
+  font-size: 17px;
+}
+
+.co-head span {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.co-desc {
+  font-size: 13px;
+  line-height: 1.65;
+  opacity: 0.82;
+}
+
+.co-courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.co-courses span {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+}
+
+.checklist-intro {
+  margin: 4px 0 14px;
+  font-size: 13px;
+  opacity: 0.78;
+}
+
+.checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.checklist-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(18, 20, 26, 0.6);
+}
+
+.checklist-card.locked {
+  opacity: 0.6;
+}
+
+.ch-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.ch-head b {
+  font-size: 15px;
+}
+
+.ch-head span {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.ch-desc {
+  font-size: 12px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+.ch-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.ch-progress {
+  font-size: 12px;
+  opacity: 0.68;
+}
+
+.annual-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.annual-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.annual-row.done {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+.annual-row.current {
+  color: #f0c478;
+  opacity: 1;
+}
+
+.ar-week {
+  min-width: 52px;
+  opacity: 0.7;
+}
+
+.ar-title {
+  flex: 1;
+}
+
+.ar-state {
+  opacity: 0.7;
+}
+
+@media (max-width: 760px) {
+  .course-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 本周剧情：计划阶段的叙事锚点，提示这一周为什么排这些计划。 */
+.pd-story {
+  position: absolute;
+  top: 66px;
+  left: 18px;
+  z-index: 7;
+  width: min(300px, 30vw);
+  padding: 11px 13px 10px;
+  border: 1px solid rgba(216, 186, 126, 0.28);
+  border-left: 2px solid rgba(216, 186, 126, 0.72);
+  background: linear-gradient(135deg, rgba(12, 16, 22, 0.86), rgba(12, 16, 22, 0.58));
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+  color: #e9e1d2;
+}
+
+.pds-kicker {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: #c9a86a;
+  line-height: 1;
+}
+
+.pds-title {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.pds-teaser {
+  margin: 5px 0 0;
+  font-size: 11px;
+  line-height: 1.55;
+  color: rgba(233, 225, 210, 0.72);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pds-directive {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px solid rgba(216, 186, 126, 0.18);
+}
+
+.pds-directive em {
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.3;
+  color: rgba(233, 225, 210, 0.9);
+}
+
+.pds-directive span {
+  flex: none;
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+  color: #c9a86a;
+}
+
+@media (max-width: 1100px) {
+  .pd-story {
+    width: 250px;
+    top: 62px;
+    left: 12px;
+    padding: 9px 11px;
+  }
+  .pds-teaser { display: none; }
+}
+
+.pds-capacity {
+  margin-top: 6px;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  color: rgba(233, 225, 210, 0.58);
+}
+
+.pds-lock {
+  margin-top: 5px;
+  padding-top: 5px;
+  border-top: 1px dashed rgba(216, 186, 126, 0.16);
+  font-size: 10px;
+  line-height: 1.45;
+  color: #d79a76;
+}
+
+.slot.story-occupied {
+  cursor: default;
+  border-style: dashed;
+  border-color: rgba(216, 186, 126, 0.34);
+  background: linear-gradient(160deg, rgba(216, 186, 126, 0.1), rgba(12, 16, 22, 0.4));
+}
+
+.slot.story-occupied .sk {
+  color: #c9a86a;
+}
+
+.slot.story-occupied .srole {
+  color: #c9a86a;
+}
+
+.slot.story-occupied .seff {
+  color: rgba(233, 225, 210, 0.6);
+}

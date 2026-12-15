@@ -1,0 +1,20 @@
+{
+  "id": "evt.node.s6_02",
+  "x_nodeName": "门开之前",
+  "semester": "s6",
+  "elapsedWeeks": 4,
+  "planSlots": 2,
+  "events": {
+    "node": "E5-02",
+    "relation": "E5-07",
+    "encounter": null
+  },
+  "x_window": "win.s6_30",
+  "sceneId": "office",
+  "x_transition": "那个周三上午，你从宿舍走到行政楼，走廊尽头的门还关着。",
+  "facts": [],
+  "fallbackText": "门开之前：走廊尽头的门关着，你在门口把要说的话过了一遍。",
+  "status": "active",
+  "nodeOrdinal": 1,
+  "x_variantName": "保研·推免面试 / 考研·复试面试 / 就业·HR 面谈 / 出国·英文面试 / 考公·面试 / 回家·陪人面试"
+}

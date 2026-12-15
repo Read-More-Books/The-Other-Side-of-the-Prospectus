@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s2_01",
+  "x_nodeName": "开学第一排的座位",
+  "semester": "s2",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "S2-01",
+    "relation": "E1-07",
+    "encounter": "S2-09"
+  },
+  "x_window": "win.s2_07",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "开学第一排的座位：你站在门口看了一眼，第一排还空着，后排已经坐满了人。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

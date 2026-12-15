@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s5_01",
+  "x_nodeName": "开学第一天的六张卡",
+  "semester": "s5",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "S5-01",
+    "relation": "E4-07",
+    "encounter": null
+  },
+  "x_window": "win.s5_25",
+  "sceneId": "dorm",
+  "facts": [],
+  "fallbackText": "开学第一天的六张卡：六张卡摊在床上，每一张都写着不同的截止日期。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s3_02",
+  "x_nodeName": "专业课第一次听不懂",
+  "semester": "s3",
+  "elapsedWeeks": 2,
+  "planSlots": 2,
+  "events": {
+    "node": "E2-02",
+    "relation": "E2-08",
+    "encounter": "E2-14"
+  },
+  "x_window": "win.s3_14",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "专业课第一次听不懂：黑板上的推导往前走，你的笔记停在上一行。",
+  "status": "active",
+  "nodeOrdinal": 1
+}

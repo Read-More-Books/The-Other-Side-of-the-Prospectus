@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s8_01",
+  "x_nodeName": "毕业照的那天",
+  "semester": "s8",
+  "elapsedWeeks": 0,
+  "planSlots": 0,
+  "events": {
+    "node": "E7-01",
+    "relation": null,
+    "encounter": null
+  },
+  "x_window": "win.s8_36",
+  "sceneId": "sports",
+  "facts": [],
+  "fallbackText": "毕业照的那天：操场上排了很久的队，快门按下时有人还在说话。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

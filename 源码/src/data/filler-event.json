@@ -1,0 +1,51 @@
+{
+  "semesterId": "s1",
+  "id": "filler",
+  "title": "普通的一周",
+  "weeks": [
+    1,
+    14
+  ],
+  "scene": "dorm",
+  "time": "night",
+  "weather": "clear",
+  "lines": [
+    {
+      "who": "旁白",
+      "text": "这一周没有发生什么大事。上课、吃饭、回宿舍，日子像被谁按了重复键。"
+    },
+    {
+      "who": "旁白",
+      "text": "周末晚上，你站在阳台上，听见楼下有人在唱歌。"
+    }
+  ],
+  "choices": [
+    {
+      "text": "下楼看看",
+      "effects": {
+        "pressure": -3,
+        "boundary": 1,
+        "energy": -1
+      },
+      "result": "是隔壁楼的人在弹吉他。你站在人群外面听完了两首，回去时心情轻了一点。"
+    },
+    {
+      "text": "回屋写作业",
+      "effects": {
+        "study": 4,
+        "focus": 1
+      },
+      "result": "你把下周要交的作业提前写完了。宿舍里很安静，只有笔尖的声音。"
+    },
+    {
+      "text": "给家里发条消息",
+      "effects": {
+        "rel": {
+          "family": 3
+        },
+        "pressure": -1
+      },
+      "result": "你拍了张窗外的照片发过去。母亲回了一个「早点睡」。"
+    }
+  ]
+}

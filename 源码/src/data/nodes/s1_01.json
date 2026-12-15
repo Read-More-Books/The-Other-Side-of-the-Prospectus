@@ -1,0 +1,31 @@
+{
+  "status": "active",
+  "id": "evt.node.s1_01",
+  "x_nodeName": "走进校门",
+  "semester": "s1",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "E28",
+    "relation": "E01",
+    "encounter": "E27"
+  },
+  "x_window": "win.s1_01",
+  "sceneId": "gate",
+  "facts": [
+    {
+      "id": "f.gate.first_sight",
+      "kind": "witness"
+    },
+    {
+      "id": "f.zhao.met",
+      "kind": "report"
+    },
+    {
+      "id": "f.mother.call_1",
+      "kind": "report"
+    }
+  ],
+  "fallbackText": "行李已经拖进门，走廊里只剩轮子的声音。",
+  "nodeOrdinal": 0
+}

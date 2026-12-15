@@ -1,0 +1,28 @@
+{
+  "status": "active",
+  "id": "evt.node.s1_05",
+  "x_nodeName": "没有安排的周四",
+  "semester": "s1",
+  "elapsedWeeks": 4,
+  "planSlots": 2,
+  "events": {
+    "node": "E11",
+    "relation": "E52",
+    "encounter": "E41"
+  },
+  "x_window": "win.s1_05",
+  "sceneId": "library",
+  "x_transition": "周四下午没有课，你离开教室，绕到图书馆四楼。",
+  "facts": [
+    {
+      "id": "f.time.self_scheduled",
+      "kind": "witness"
+    },
+    {
+      "id": "f.mother.call_2",
+      "kind": "report"
+    }
+  ],
+  "fallbackText": "没人叫你，这一晚就这样过去。",
+  "nodeOrdinal": 4
+}

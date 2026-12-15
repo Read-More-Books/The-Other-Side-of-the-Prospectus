@@ -1,0 +1,571 @@
+{
+  "generatedAt": "2026-12-02T10:36:38.098Z",
+  "config": {
+    "weeksPerSemester": 16,
+    "semesters": 8,
+    "totalWeeks": 128,
+    "monthsPerWeek": 0.25,
+    "freeSlotsPerWeek": 2,
+    "startMoney": 2000,
+    "startFriend": 10,
+    "startLove": 0,
+    "startReputation": 0,
+    "startStress": 0,
+    "monthlyIncome": 1500,
+    "monthlyTiers": {
+      "thrifty": {
+        "name": "省吃俭用",
+        "fixed": 900,
+        "socialFloor": 60,
+        "healthStress": 0.4,
+        "extraFriendDecay": 0.3
+      },
+      "normal": {
+        "name": "正常",
+        "fixed": 1180,
+        "socialFloor": 120,
+        "healthStress": 0,
+        "extraFriendDecay": 0
+      },
+      "decent": {
+        "name": "体面",
+        "fixed": 1600,
+        "socialFloor": 120,
+        "healthStress": 0,
+        "extraFriendDecay": 0
+      }
+    },
+    "monthlyEventChance": 0.45,
+    "monthlyEventMin": 60,
+    "monthlyEventMax": 260,
+    "monthlyPositiveChance": 0.1,
+    "monthlyPositiveMoney": 100,
+    "job": {
+      "wipe": {
+        "name": "擦桌子",
+        "money": 100,
+        "stress": 1.5,
+        "rep": 0
+      },
+      "flyer": {
+        "name": "发传单",
+        "money": 200,
+        "stress": 3,
+        "rep": -0.2
+      },
+      "tutor": {
+        "name": "家教",
+        "money": 250,
+        "stress": 2,
+        "rep": 0.5,
+        "studyGate": 180,
+        "repGate": 20
+      }
+    },
+    "studyGain": 8,
+    "social": {
+      "money": -90,
+      "stress": -1.5,
+      "friend": 3,
+      "rep": 0.6
+    },
+    "loveAction": {
+      "money": -80,
+      "stress": -1.5,
+      "love": 2.5,
+      "friend": 0.5
+    },
+    "restStress": -5,
+    "intervention": {
+      "money": -50,
+      "stress": -15,
+      "cooldown": 4
+    },
+    "breakIce": {
+      "money": -50,
+      "stress": 2,
+      "rep": -1,
+      "cooldown": 4
+    },
+    "talk": {
+      "rep": 3,
+      "stress": 2,
+      "cooldown": 4
+    },
+    "service": {
+      "rep": 5,
+      "money": -100,
+      "stress": 3,
+      "cooldown": 4
+    },
+    "stressBaselinePerWeek": 2,
+    "forcedSlotRest": -1.5,
+    "stressStudy": 0.9,
+    "stressWork": 2.5,
+    "stressSocial": -1.5,
+    "stressRest": -5,
+    "skipTable": [
+      {
+        "min": 90,
+        "p": 0.35
+      },
+      {
+        "min": 80,
+        "p": 0.25
+      },
+      {
+        "min": 70,
+        "p": 0.18
+      },
+      {
+        "min": 60,
+        "p": 0.12
+      },
+      {
+        "min": 50,
+        "p": 0.07
+      },
+      {
+        "min": 40,
+        "p": 0.03
+      }
+    ],
+    "friendDecay": 1,
+    "loveDecay": 0.6,
+    "repDecay": 0.6,
+    "friendFloor": -30,
+    "repFloor": -50,
+    "repGainWeeklyCap": 2,
+    "repBonusTiers": [
+      {
+        "min": 85,
+        "bonus": 0.3
+      },
+      {
+        "min": 50,
+        "bonus": 0.2
+      },
+      {
+        "min": 20,
+        "bonus": 0.1
+      }
+    ],
+    "friendLoanLimit": 500,
+    "crushLoanLimit": 300,
+    "loanTermWeeks": 4,
+    "overdueRep": -15,
+    "overdueStress": 10,
+    "gpaBase": 1.3,
+    "gpaPerStudyPoint": 0.0068,
+    "gpaNoise": 0.22,
+    "passGpa": 1.8,
+    "scholarship": [
+      {
+        "min": 3.5,
+        "money": 1000
+      },
+      {
+        "min": 3,
+        "money": 800
+      },
+      {
+        "min": 2.6,
+        "money": 500
+      }
+    ]
+  },
+  "runsPerStrategy": 1500,
+  "seed": 20261202,
+  "results": {
+    "study": {
+      "runs": 1500,
+      "endings": {
+        "毕业·孤独": 87.47,
+        "退学（学业）": 10.73,
+        "退学（名声）": 1.73,
+        "延毕/退学": 0.07
+      },
+      "money": {
+        "mean": 11754.15,
+        "p10": 10553.93,
+        "p50": 11911.05,
+        "p90": 12994.2,
+        "min": 5182.9,
+        "max": 14681.08
+      },
+      "gpa": {
+        "mean": 2.31,
+        "p10": 2.1,
+        "p50": 2.32,
+        "p90": 2.49
+      },
+      "friend": {
+        "mean": -30,
+        "p10": -30,
+        "p50": -30,
+        "p90": -30,
+        "min": -30,
+        "max": -30
+      },
+      "love": {
+        "mean": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0,
+        "min": 0,
+        "max": 0
+      },
+      "reputation": {
+        "mean": -28.37,
+        "p10": -48,
+        "p50": -30,
+        "p90": -10,
+        "min": -50,
+        "max": 2
+      },
+      "stress": {
+        "mean": 79.32,
+        "p10": 70.72,
+        "p50": 79.47,
+        "p90": 87.74,
+        "min": 61.47,
+        "max": 97.48
+      },
+      "deathWeek": {
+        "mean": 104.39,
+        "p10": 80,
+        "p50": 112,
+        "p90": 128
+      },
+      "rates": {
+        "graduate": 87.47,
+        "dropout": 12.53,
+        "bankrupt": 0,
+        "mentalLeave": 0,
+        "partner": 0,
+        "bestFriend": 0,
+        "repHigh": 0,
+        "repNegativeDeadEnd": 9.8,
+        "friendLocked": 100,
+        "stressOver70": 91.2,
+        "usedRescue": 0,
+        "usedBreakIce": 0,
+        "usedIntervention": 100
+      },
+      "averages": {
+        "scholarshipTotal": 225.93,
+        "borrowCount": 0,
+        "reportCount": 2.9,
+        "rescueCount": 0
+      }
+    },
+    "social": {
+      "runs": 1500,
+      "endings": {
+        "破产读档": 99.87,
+        "退学（学业）": 0.13
+      },
+      "money": {
+        "mean": -130.05,
+        "p10": -269.49,
+        "p50": -112.29,
+        "p90": -25.45,
+        "min": -528.35,
+        "max": 53.34
+      },
+      "gpa": {
+        "mean": 1.21,
+        "p10": 0.9,
+        "p50": 1.27,
+        "p90": 1.57
+      },
+      "friend": {
+        "mean": 66.8,
+        "p10": 51,
+        "p50": 62.1,
+        "p90": 97.56,
+        "min": 47.6,
+        "max": 100
+      },
+      "love": {
+        "mean": 38.11,
+        "p10": 24.5,
+        "p50": 38.3,
+        "p90": 52.1,
+        "min": 5.1,
+        "max": 73.9
+      },
+      "reputation": {
+        "mean": 9.61,
+        "p10": 3.8,
+        "p50": 7.4,
+        "p90": 22.4,
+        "min": 2.6,
+        "max": 32.4
+      },
+      "stress": {
+        "mean": 28.77,
+        "p10": 11.78,
+        "p50": 30.28,
+        "p90": 41.23,
+        "min": 0,
+        "max": 52.4
+      },
+      "deathWeek": {
+        "mean": 24.61,
+        "p10": 22,
+        "p50": 25,
+        "p90": 28
+      },
+      "rates": {
+        "graduate": 0,
+        "dropout": 0.13,
+        "bankrupt": 99.87,
+        "mentalLeave": 0,
+        "partner": 0,
+        "bestFriend": 5,
+        "repHigh": 0,
+        "repNegativeDeadEnd": 0,
+        "friendLocked": 0,
+        "stressOver70": 0,
+        "usedRescue": 100,
+        "usedBreakIce": 0,
+        "usedIntervention": 0
+      },
+      "averages": {
+        "scholarshipTotal": 0,
+        "borrowCount": 1.24,
+        "reportCount": 0,
+        "rescueCount": 7.96
+      }
+    },
+    "work": {
+      "runs": 1500,
+      "endings": {
+        "退学（学业）": 100
+      },
+      "money": {
+        "mean": 11072.47,
+        "p10": 9720.89,
+        "p50": 11250.82,
+        "p90": 11878.43,
+        "min": 8803.16,
+        "max": 17881.09
+      },
+      "gpa": {
+        "mean": 1.18,
+        "p10": 0.98,
+        "p50": 1.19,
+        "p90": 1.38
+      },
+      "friend": {
+        "mean": -23.26,
+        "p10": -24,
+        "p50": -23.2,
+        "p90": -22.4,
+        "min": -30,
+        "max": -22
+      },
+      "love": {
+        "mean": 0,
+        "p10": 0,
+        "p50": 0,
+        "p90": 0,
+        "min": 0,
+        "max": 0
+      },
+      "reputation": {
+        "mean": -13.75,
+        "p10": -19,
+        "p50": -9.2,
+        "p90": -8.8,
+        "min": -25.4,
+        "max": -8.2
+      },
+      "stress": {
+        "mean": 74.02,
+        "p10": 68.21,
+        "p50": 73.37,
+        "p90": 80.97,
+        "min": 64.03,
+        "max": 85.7
+      },
+      "deathWeek": {
+        "mean": 32.14,
+        "p10": 32,
+        "p50": 32,
+        "p90": 32
+      },
+      "rates": {
+        "graduate": 0,
+        "dropout": 100,
+        "bankrupt": 0,
+        "mentalLeave": 0,
+        "partner": 0,
+        "bestFriend": 0,
+        "repHigh": 0,
+        "repNegativeDeadEnd": 0,
+        "friendLocked": 100,
+        "stressOver70": 76.67,
+        "usedRescue": 0,
+        "usedBreakIce": 0,
+        "usedIntervention": 96.47
+      },
+      "averages": {
+        "scholarshipTotal": 0,
+        "borrowCount": 0,
+        "reportCount": 0.56,
+        "rescueCount": 0
+      }
+    },
+    "balanced": {
+      "runs": 1500,
+      "endings": {
+        "毕业·普通": 99.4,
+        "退学（学业）": 0.6
+      },
+      "money": {
+        "mean": 1121.52,
+        "p10": 807,
+        "p50": 1103.05,
+        "p90": 1446.29,
+        "min": 485.39,
+        "max": 2601.01
+      },
+      "gpa": {
+        "mean": 2.32,
+        "p10": 2.2,
+        "p50": 2.32,
+        "p90": 2.43
+      },
+      "friend": {
+        "mean": 82.87,
+        "p10": 76.3,
+        "p50": 82.7,
+        "p90": 90.85,
+        "min": 57.3,
+        "max": 98.48
+      },
+      "love": {
+        "mean": 14.12,
+        "p10": 1.65,
+        "p50": 12.4,
+        "p90": 27.9,
+        "min": 0,
+        "max": 52.1
+      },
+      "reputation": {
+        "mean": 7.09,
+        "p10": 0.1,
+        "p50": 6.2,
+        "p90": 14.7,
+        "min": 0,
+        "max": 26.6
+      },
+      "stress": {
+        "mean": 61.07,
+        "p10": 59.33,
+        "p50": 60.93,
+        "p90": 63.18,
+        "min": 56.96,
+        "max": 66.33
+      },
+      "deathWeek": {
+        "mean": 101.33,
+        "p10": 92.8,
+        "p50": 96,
+        "p90": 112
+      },
+      "rates": {
+        "graduate": 99.4,
+        "dropout": 0.6,
+        "bankrupt": 0,
+        "mentalLeave": 0,
+        "partner": 0,
+        "bestFriend": 0,
+        "repHigh": 0,
+        "repNegativeDeadEnd": 0,
+        "friendLocked": 0,
+        "stressOver70": 0,
+        "usedRescue": 16.6,
+        "usedBreakIce": 0,
+        "usedIntervention": 21.13
+      },
+      "averages": {
+        "scholarshipTotal": 431.53,
+        "borrowCount": 0,
+        "reportCount": 0,
+        "rescueCount": 0.18
+      }
+    }
+  },
+  "rawSample": {
+    "study": {
+      "ending": "毕业·孤独",
+      "deathWeek": null,
+      "money": 10806.54,
+      "gpa": 2.44,
+      "friend": -30,
+      "love": 0,
+      "reputation": -40,
+      "stress": 84.03,
+      "semesterGpas": [
+        3.43,
+        2.35,
+        2.55,
+        2.49,
+        2.14,
+        2.13,
+        2.45,
+        2.01
+      ]
+    },
+    "social": {
+      "ending": "破产读档",
+      "deathWeek": 27,
+      "money": -26.98,
+      "gpa": 1.35,
+      "friend": 63.1,
+      "love": 49.85,
+      "reputation": 10,
+      "stress": 19.83,
+      "semesterGpas": [
+        1.35
+      ]
+    },
+    "work": {
+      "ending": "退学（学业）",
+      "deathWeek": 32,
+      "money": 10618.08,
+      "gpa": 1.16,
+      "friend": -23.6,
+      "love": 0,
+      "reputation": -18.4,
+      "stress": 79.15,
+      "semesterGpas": [
+        1.52,
+        0.8
+      ]
+    },
+    "balanced": {
+      "ending": "毕业·普通",
+      "deathWeek": null,
+      "money": 1289.22,
+      "gpa": 2.2,
+      "friend": 84.6,
+      "love": 6.8,
+      "reputation": 5.2,
+      "stress": 59.6,
+      "semesterGpas": [
+        2.68,
+        2.24,
+        2.49,
+        2.09,
+        2.12,
+        2.3,
+        1.56,
+        2.12
+      ]
+    }
+  }
+}

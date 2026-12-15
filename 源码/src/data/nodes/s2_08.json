@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s2_02",
+  "x_nodeName": "社团换届那天",
+  "semester": "s2",
+  "elapsedWeeks": 2,
+  "planSlots": 2,
+  "events": {
+    "node": "S2-02",
+    "relation": "E1-08",
+    "encounter": "S2-12"
+  },
+  "x_window": "win.s2_08",
+  "sceneId": "club",
+  "x_transition": "周五傍晚下课以后，你从教室走到社团活动室，钥匙已经放在桌上。",
+  "facts": [],
+  "fallbackText": "社团换届那天：上一届的人把钥匙放在桌上，没有多说一句话。",
+  "status": "active",
+  "nodeOrdinal": 1
+}

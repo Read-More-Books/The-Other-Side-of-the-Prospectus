@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s3_03",
+  "x_nodeName": "竞赛报名与换届撞同一周",
+  "semester": "s3",
+  "elapsedWeeks": 2,
+  "planSlots": 2,
+  "events": {
+    "node": "E2-03",
+    "relation": "E2-09",
+    "encounter": "E2-15"
+  },
+  "x_window": "win.s3_15",
+  "sceneId": "club",
+  "x_transition": "周三下午的课一散，你从教室赶到社团活动室，换届的表决还没开始。",
+  "facts": [],
+  "fallbackText": "竞赛报名与换届撞同一周：两边的截止日期写着同一天，你把日历看了两遍。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

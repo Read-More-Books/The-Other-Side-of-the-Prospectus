@@ -1,0 +1,58 @@
+[
+  {
+    "id": "dorm",
+    "name": "C区18号公寓208"
+  },
+  {
+    "id": "classroom",
+    "name": "教室"
+  },
+  {
+    "id": "library",
+    "name": "图书馆"
+  },
+  {
+    "id": "canteen",
+    "name": "食堂"
+  },
+  {
+    "id": "sports",
+    "name": "操场"
+  },
+  {
+    "id": "club",
+    "name": "社团活动室"
+  },
+  {
+    "id": "lab",
+    "name": "机房"
+  },
+  {
+    "id": "office",
+    "name": "办公室"
+  },
+  {
+    "id": "gate",
+    "name": "校门"
+  },
+  {
+    "id": "city",
+    "name": "城市"
+  },
+  {
+    "id": "home",
+    "name": "家"
+  },
+  {
+    "id": "rental",
+    "name": "出租屋"
+  },
+  {
+    "id": "hall",
+    "name": "活动中心"
+  },
+  {
+    "id": "online",
+    "name": "线上"
+  }
+]

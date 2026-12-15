@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s4_04",
+  "x_nodeName": "课程设计答辩",
+  "semester": "s4",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E3-04",
+    "relation": "E3-10",
+    "encounter": "E3-16"
+  },
+  "x_window": "win.s4_22",
+  "sceneId": "classroom",
+  "x_transition": "面试结束的第二天上午，你回到学校，走进答辩用的教室。",
+  "facts": [],
+  "fallbackText": "课程设计答辩：投影亮起来，进度条停在最后百分之十。",
+  "status": "active",
+  "nodeOrdinal": 3
+}

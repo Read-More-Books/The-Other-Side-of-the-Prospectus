@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s3_06",
+  "x_nodeName": "第一次排名下滑",
+  "semester": "s3",
+  "elapsedWeeks": 4,
+  "planSlots": 2,
+  "events": {
+    "node": "E2-06",
+    "relation": "E2-12",
+    "encounter": "E2-14"
+  },
+  "x_window": "win.s3_18",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "第一次排名下滑：名单从后往前看，你的名字比上一次低了一截。",
+  "status": "active",
+  "nodeOrdinal": 5
+}

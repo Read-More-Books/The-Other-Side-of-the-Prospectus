@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s3_04",
+  "x_nodeName": "四六级前一周",
+  "semester": "s3",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E2-04",
+    "relation": "E2-10",
+    "encounter": "E2-16"
+  },
+  "x_window": "win.s3_16",
+  "sceneId": "library",
+  "x_transition": "那天晚上你锁好活动室的门，转去图书馆还书。",
+  "facts": [],
+  "fallbackText": "四六级前一周：真题摊在桌上，课程作业也压在同一周。",
+  "status": "active",
+  "nodeOrdinal": 3
+}

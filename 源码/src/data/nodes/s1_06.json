@@ -1,0 +1,32 @@
+{
+  "status": "active",
+  "id": "evt.node.s1_06",
+  "x_nodeName": "期末散场",
+  "semester": "s1",
+  "elapsedWeeks": 4,
+  "planSlots": 2,
+  "events": {
+    "node": "E26",
+    "relation": "E24",
+    "encounter": "E62"
+  },
+  "x_window": "win.s1_06",
+  "sceneId": "classroom",
+  "x_transition": "期末周的清晨，你从图书馆出来，提前进了考场所在的教室。",
+  "facts": [
+    {
+      "id": "f.term.settled",
+      "kind": "report"
+    },
+    {
+      "id": "f.chen.fear_line",
+      "kind": "report"
+    },
+    {
+      "id": "f.sem2.schedule",
+      "kind": "witness"
+    }
+  ],
+  "fallbackText": "最后一门考完，走廊的灯关了一半。",
+  "nodeOrdinal": 5
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "club_general",
+    "name": "社团成员",
+    "type": "club",
+    "maxLevel": 2,
+    "resumeWeight": 0.2,
+    "expiresAtSemester": 6
+  },
+  {
+    "id": "volunteer_summer",
+    "name": "暑期实践",
+    "type": "volunteer",
+    "maxLevel": 2,
+    "resumeWeight": 0.25,
+    "expiresAtSemester": 6
+  },
+  {
+    "id": "innovation_project",
+    "name": "大创项目",
+    "type": "research",
+    "maxLevel": 3,
+    "resumeWeight": 0.45,
+    "expiresAtSemester": 7
+  },
+  {
+    "id": "competition_general",
+    "name": "学科竞赛",
+    "type": "competition",
+    "maxLevel": 2,
+    "resumeWeight": 0.4,
+    "expiresAtSemester": 6
+  },
+  {
+    "id": "internship_spring",
+    "name": "春季实习",
+    "type": "internship",
+    "maxLevel": 3,
+    "resumeWeight": 0.5,
+    "expiresAtSemester": 6
+  },
+  {
+    "id": "internship_summer",
+    "name": "暑期实习",
+    "type": "internship",
+    "maxLevel": 3,
+    "resumeWeight": 0.6,
+    "expiresAtSemester": 5
+  },
+  {
+    "id": "lab_assistant",
+    "name": "实验室助理",
+    "type": "research",
+    "maxLevel": 3,
+    "resumeWeight": 0.55,
+    "expiresAtSemester": 7
+  },
+  {
+    "id": "summer_camp",
+    "name": "夏令营",
+    "type": "research",
+    "maxLevel": 2,
+    "resumeWeight": 0.5,
+    "expiresAtSemester": 6
+  },
+  {
+    "id": "thesis_project",
+    "name": "毕业设计",
+    "type": "research",
+    "maxLevel": 2,
+    "resumeWeight": 0.6,
+    "expiresAtSemester": 7
+  },
+  {
+    "id": "part_time",
+    "name": "兼职",
+    "type": "volunteer",
+    "maxLevel": 1,
+    "resumeWeight": 0.1,
+    "expiresAtSemester": 3
+  },
+  {
+    "id": "cet",
+    "name": "英语等级",
+    "type": "language",
+    "maxLevel": 1,
+    "resumeWeight": 0.2,
+    "expiresAtSemester": 5
+  },
+  {
+    "id": "civil_service",
+    "name": "公考备考",
+    "type": "volunteer",
+    "maxLevel": 2,
+    "resumeWeight": 0.3,
+    "expiresAtSemester": 7
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36",
+    "dpr": 1,
+    "viewport": [
+      1280,
+      720
+    ],
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "now": "2026-12-06T10:58:56.938Z"
+  },
+  "text": {
+    "chars": 20000,
+    "paragraphs": 40
+  },
+  "dom": {
+    "initialMs": 14.3,
+    "typewriter": {
+      "workAvg": 2.07,
+      "workP95": 3.7,
+      "workMax": 3.9,
+      "frameAvg": 16.67,
+      "frameP95": 16.7,
+      "dropped": 0,
+      "frames": 179
+    },
+    "scroll": {
+      "workAvg": 0.03,
+      "workP95": 0.1,
+      "workMax": 0.2,
+      "frameAvg": 16.67,
+      "frameP95": 16.7,
+      "dropped": 0,
+      "frames": 179
+    },
+    "memoryMB": 0.89,
+    "nodes": 40,
+    "surfaceMB": null
+  },
+  "canvas": {
+    "initialMs": 24.1,
+    "typewriter": {
+      "workAvg": 0.09,
+      "workP95": 0.2,
+      "workMax": 0.4,
+      "frameAvg": 16.67,
+      "frameP95": 16.7,
+      "dropped": 0,
+      "frames": 179
+    },
+    "scroll": {
+      "workAvg": 0.17,
+      "workP95": 0.3,
+      "workMax": 0.4,
+      "frameAvg": 16.67,
+      "frameP95": 16.8,
+      "dropped": 0,
+      "frames": 179
+    },
+    "memoryMB": 0.42,
+    "nodes": 0,
+    "surfaceMB": 0.75
+  },
+  "ime": {
+    "dom": {
+      "start": 1,
+      "update": 1,
+      "end": 1,
+      "input": 1,
+      "text": "你",
+      "isComposing": false,
+      "focusable": true,
+      "native": true
+    },
+    "canvas": {
+      "start": 1,
+      "update": 1,
+      "end": 1,
+      "input": 1,
+      "text": "你",
+      "isComposing": false,
+      "focusable": true,
+      "native": false
+    }
+  },
+  "a11y": {
+    "dom": {
+      "roles": 0,
+      "headings": 1,
+      "buttons": 1,
+      "ariaLive": 1,
+      "textLength": 24
+    },
+    "canvas": {
+      "roles": 0,
+      "headings": 0,
+      "buttons": 0,
+      "ariaLive": 0,
+      "textLength": 0,
+      "ariaLabel": "事件：报到那天下了雨。当前：旁白",
+      "focusable": true
+    }
+  },
+  "clarity": {
+    "sizes": [
+      13,
+      20
+    ],
+    "dpr": 1
+  },
+  "summary": {
+    "initialFaster": "DOM",
+    "initialRatio": 0.59,
+    "typewriterFaster": "Canvas",
+    "scrollFaster": "DOM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "active",
+  "id": "evt.node.s1_04",
+  "x_nodeName": "第一次高数小测",
+  "semester": "s1",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E06",
+    "relation": "E13",
+    "encounter": "E05"
+  },
+  "x_window": "win.s1_04",
+  "sceneId": "classroom",
+  "x_transition": "招新周的周三上午，第一节课的铃响，你走进教学楼。",
+  "facts": [
+    {
+      "id": "f.quiz.first",
+      "kind": "report"
+    },
+    {
+      "id": "f.chen.card_face_down",
+      "kind": "witness"
+    },
+    {
+      "id": "f.lin.absent",
+      "kind": "witness"
+    }
+  ],
+  "fallbackText": "分数贴出来又撤下，你没看清。",
+  "nodeOrdinal": 3
+}

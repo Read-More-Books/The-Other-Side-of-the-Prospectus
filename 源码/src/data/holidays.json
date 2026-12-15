@@ -1,0 +1,499 @@
+[
+  {
+    "id": "H1",
+    "afterSemesterId": "s1",
+    "title": "寒假",
+    "season": "winter",
+    "kicker": "第一次长假",
+    "intro": "第一个学期结束，你有五周时间。",
+    "options": [
+      {
+        "text": "回家",
+        "desc": "陪家里人过年，把作息养回来。",
+        "effects": {
+          "energy": 10,
+          "pressure": -8,
+          "rel": {
+            "family": 5
+          },
+          "flags": {
+            "winterHome": true
+          }
+        },
+        "result": "你在家睡了整整三天。"
+      },
+      {
+        "text": "参加社会实践",
+        "desc": "跟队去县里做调研。",
+        "effects": {
+          "energy": -4,
+          "pressure": 2,
+          "experience": [
+            {
+              "id": "volunteer_summer",
+              "level": 1,
+              "weeks": 3
+            }
+          ],
+          "flags": {
+            "socialPractice": true
+          }
+        },
+        "result": "你第一次把课堂上的东西讲给外面的人听。"
+      },
+      {
+        "text": "留校预习",
+        "desc": "把下学期的课先看一遍。",
+        "effects": {
+          "study": 8,
+          "energy": -2,
+          "pressure": 2,
+          "flags": {
+            "winterStudy": true
+          }
+        },
+        "result": "空校园很安静，你效率意外地高。"
+      },
+      {
+        "text": "打短工",
+        "desc": "赚一点下学期的生活费。",
+        "effects": {
+          "money": 1200,
+          "energy": -8,
+          "pressure": 3,
+          "counter": {
+            "partTimeWeeks": 3
+          }
+        },
+        "result": "你站了三个星期的柜台。"
+      }
+    ]
+  },
+  {
+    "id": "H2",
+    "afterSemesterId": "s2",
+    "title": "暑假",
+    "season": "summer",
+    "kicker": "第一年结束",
+    "intro": "你开始意识到，假期也可以拉开差距。",
+    "options": [
+      {
+        "text": "留校实习",
+        "desc": "去一家小公司做两个月。",
+        "effects": {
+          "money": 1500,
+          "energy": -8,
+          "pressure": 3,
+          "counter": {
+            "internshipCount": 1
+          },
+          "experience": [
+            {
+              "id": "internship_summer",
+              "level": 1,
+              "weeks": 8
+            }
+          ],
+          "flags": {
+            "summerIntern": true
+          }
+        },
+        "result": "你第一次知道上班是怎么回事。"
+      },
+      {
+        "text": "支教",
+        "desc": "去乡镇小学待四周。",
+        "effects": {
+          "energy": -4,
+          "pressure": -3,
+          "selfTrust": 4,
+          "experience": [
+            {
+              "id": "volunteer_summer",
+              "level": 2,
+              "weeks": 4
+            }
+          ]
+        },
+        "result": "孩子们把你的名字写在黑板上。"
+      },
+      {
+        "text": "竞赛集训",
+        "desc": "为下学期的比赛做准备。",
+        "effects": {
+          "study": 6,
+          "pressure": 4,
+          "counter": {
+            "competition": 1
+          },
+          "experience": [
+            {
+              "id": "competition_general",
+              "level": 1,
+              "weeks": 6
+            }
+          ]
+        },
+        "result": "你在机房度过了大部分夏天。"
+      },
+      {
+        "text": "回家",
+        "desc": "什么都不做，先休息。",
+        "effects": {
+          "energy": 12,
+          "pressure": -10,
+          "rel": {
+            "family": 4
+          }
+        },
+        "result": "你把手机调成了静音。"
+      }
+    ]
+  },
+  {
+    "id": "H3",
+    "afterSemesterId": "s3",
+    "title": "寒假",
+    "season": "winter",
+    "kicker": "大二上结束",
+    "intro": "专业课开始变难，你需要决定往哪边用力。",
+    "options": [
+      {
+        "text": "准备竞赛",
+        "desc": "寒假集训。",
+        "effects": {
+          "study": 5,
+          "pressure": 3,
+          "counter": {
+            "competition": 1
+          }
+        },
+        "result": "你提前回了学校。"
+      },
+      {
+        "text": "回家",
+        "desc": "陪家里人。",
+        "effects": {
+          "energy": 9,
+          "pressure": -7,
+          "rel": {
+            "family": 4
+          }
+        },
+        "result": "家里的饭还是那个味道。"
+      },
+      {
+        "text": "找实习",
+        "desc": "投几家小公司。",
+        "effects": {
+          "money": 600,
+          "counter": {
+            "internshipCount": 1
+          },
+          "experience": [
+            {
+              "id": "internship_spring",
+              "level": 1,
+              "weeks": 4
+            }
+          ]
+        },
+        "result": "你第一次写简历。"
+      },
+      {
+        "text": "准备六级",
+        "desc": "把单词和听力补上。",
+        "effects": {
+          "english": 10,
+          "pressure": 2,
+          "energy": -3
+        },
+        "result": "你每天听一套真题。"
+      }
+    ]
+  },
+  {
+    "id": "H4",
+    "afterSemesterId": "s4",
+    "title": "暑假",
+    "season": "summer",
+    "kicker": "大二结束",
+    "intro": "路线开始分岔，这个暑假很关键。",
+    "options": [
+      {
+        "text": "暑期实习",
+        "desc": "争取一段正式实习。",
+        "effects": {
+          "money": 2000,
+          "energy": -8,
+          "counter": {
+            "internshipCount": 1
+          },
+          "experience": [
+            {
+              "id": "internship_summer",
+              "level": 2,
+              "weeks": 8
+            }
+          ],
+          "flags": {
+            "summerIntern": true
+          }
+        },
+        "result": "你在大城市的合租房里住了两个月。"
+      },
+      {
+        "text": "大创推进",
+        "desc": "把项目做出阶段性成果。",
+        "effects": {
+          "pressure": 4,
+          "counter": {
+            "research": 1
+          },
+          "experience": [
+            {
+              "id": "innovation_project",
+              "level": 2,
+              "weeks": 8
+            }
+          ]
+        },
+        "result": "项目终于能跑起来。"
+      },
+      {
+        "text": "考研基础",
+        "desc": "数学和英语先过一轮。",
+        "effects": {
+          "study": 8,
+          "counter": {
+            "kaoyanProgress": 20
+          },
+          "energy": -4
+        },
+        "result": "你开始每天七点起床。"
+      },
+      {
+        "text": "回家",
+        "desc": "休息，陪家人。",
+        "effects": {
+          "energy": 12,
+          "pressure": -9,
+          "rel": {
+            "family": 5
+          }
+        },
+        "result": "这个暑假过得很慢。"
+      }
+    ]
+  },
+  {
+    "id": "H5",
+    "afterSemesterId": "s5",
+    "title": "寒假",
+    "season": "winter",
+    "kicker": "大三上结束",
+    "intro": "保研、考研、就业，三条线同时压过来。",
+    "options": [
+      {
+        "text": "准备夏令营材料",
+        "desc": "整理成绩单、简历、推荐信。",
+        "effects": {
+          "pressure": 3,
+          "flags": {
+            "baoyanPrep": true
+          },
+          "counter": {
+            "info": 1
+          }
+        },
+        "result": "你把材料改了七版。"
+      },
+      {
+        "text": "考研强化",
+        "desc": "寒假不回家，留在自习室。",
+        "effects": {
+          "study": 8,
+          "pressure": 5,
+          "counter": {
+            "kaoyanProgress": 25
+          }
+        },
+        "result": "自习室的人比想象中多。"
+      },
+      {
+        "text": "实习",
+        "desc": "为秋招补一段经历。",
+        "effects": {
+          "money": 800,
+          "counter": {
+            "internshipCount": 1
+          },
+          "experience": [
+            {
+              "id": "internship_spring",
+              "level": 2,
+              "weeks": 4
+            }
+          ]
+        },
+        "result": "你学会了在通勤路上背单词。"
+      },
+      {
+        "text": "回家",
+        "desc": "先把自己修好。",
+        "effects": {
+          "energy": 12,
+          "pressure": -10,
+          "rel": {
+            "family": 5
+          }
+        },
+        "result": "母亲没有问你未来怎么打算。"
+      }
+    ]
+  },
+  {
+    "id": "H6",
+    "afterSemesterId": "s6",
+    "title": "暑假",
+    "season": "summer",
+    "kicker": "大三结束",
+    "intro": "夏令营、实习、考研，最后一个完整暑假。",
+    "options": [
+      {
+        "text": "参加夏令营",
+        "desc": "去外地参加夏令营。",
+        "effects": {
+          "pressure": 4,
+          "counter": {
+            "summerCampOffer": 1
+          },
+          "experience": [
+            {
+              "id": "summer_camp",
+              "level": 2,
+              "weeks": 2
+            }
+          ]
+        },
+        "result": "你在陌生的校园里迷了两次路。"
+      },
+      {
+        "text": "暑期实习",
+        "desc": "争取转正机会。",
+        "effects": {
+          "money": 2200,
+          "energy": -8,
+          "counter": {
+            "internshipCount": 1,
+            "offers": 1
+          },
+          "experience": [
+            {
+              "id": "internship_summer",
+              "level": 3,
+              "weeks": 8
+            }
+          ]
+        },
+        "result": "主管说，秋招可以来试试。"
+      },
+      {
+        "text": "考研冲刺",
+        "desc": "把强化班坚持完。",
+        "effects": {
+          "study": 10,
+          "energy": -6,
+          "pressure": 5,
+          "counter": {
+            "kaoyanProgress": 30
+          }
+        },
+        "result": "你把错题本写满了。"
+      },
+      {
+        "text": "回家",
+        "desc": "短暂休整。",
+        "effects": {
+          "energy": 10,
+          "pressure": -8,
+          "rel": {
+            "family": 4
+          }
+        },
+        "result": "你在家待了十天，又回了学校。"
+      }
+    ]
+  },
+  {
+    "id": "H7",
+    "afterSemesterId": "s7",
+    "title": "寒假",
+    "season": "winter",
+    "kicker": "大四上结束",
+    "intro": "初试结束，春招还没开始。",
+    "options": [
+      {
+        "text": "准备复试",
+        "desc": "按初试结果准备面试。",
+        "effects": {
+          "pressure": 3,
+          "counter": {
+            "kaoyanProgress": 15
+          },
+          "flags": {
+            "interviewPrep": true
+          }
+        },
+        "result": "你对着镜子练了很多遍自我介绍。"
+      },
+      {
+        "text": "准备春招",
+        "desc": "把简历投出去。",
+        "effects": {
+          "pressure": 3,
+          "flags": {
+            "jobSearch": true
+          },
+          "counter": {
+            "offers": 0
+          }
+        },
+        "result": "你重新整理了作品集。"
+      },
+      {
+        "text": "推进毕设",
+        "desc": "把开题后的代码写起来。",
+        "effects": {
+          "study": 4,
+          "flags": {
+            "thesisProgress": true
+          },
+          "experience": [
+            {
+              "id": "thesis_project",
+              "level": 2,
+              "weeks": 6
+            }
+          ]
+        },
+        "result": "你的毕设终于有了一个能跑的版本。"
+      },
+      {
+        "text": "回家",
+        "desc": "过最后一个学生时代的年。",
+        "effects": {
+          "energy": 10,
+          "pressure": -9,
+          "rel": {
+            "family": 6
+          },
+          "flags": {
+            "home": true
+          }
+        },
+        "result": "你陪父亲去了一趟菜市场。"
+      }
+    ]
+  }
+]

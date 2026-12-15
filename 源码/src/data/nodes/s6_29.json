@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s6_01",
+  "x_nodeName": "三月的一场雨",
+  "semester": "s6",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "E5-01",
+    "relation": "E5-06",
+    "encounter": null
+  },
+  "x_window": "win.s6_29",
+  "sceneId": "dorm",
+  "facts": [],
+  "fallbackText": "三月的一场雨：雨点打在宿舍窗上，邮箱里多了一封已投递的回执。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

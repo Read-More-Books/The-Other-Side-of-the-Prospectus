@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: file: blob:; font-src 'self' data:; connect-src 'self' ws://localhost:5173 blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none';"
+    />
+    <title>Flipside · 招生简章的另一面</title>
+  </head>
+  <body>
+    <div id="windowbar" role="toolbar" aria-label="窗口控制">
+      <div id="wb-drag" class="wb-drag" title="拖动窗口；双击最大化">
+        <img class="wb-badge" src="./assets/brand/badge_simple_reverse_48.png" alt="" aria-hidden="true" draggable="false" />
+        <span class="wb-mark" id="wb-mark">FLIPSIDE</span>
+        <span class="wb-sub">陇江大学 · 校园档案</span>
+      </div>
+      <div class="wb-actions">
+        <button type="button" id="wb-home" class="wb-btn wb-home" data-action="to-title" aria-label="返回主界面（Esc）" title="返回主界面（Esc）" hidden>
+          <span class="wb-home-arrow" aria-hidden="true">↩</span><span>主界面</span><kbd>Esc</kbd>
+        </button>
+        <button type="button" id="wb-min" class="wb-btn" aria-label="最小化" title="最小化">
+          <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5h6" /></svg>
+        </button>
+        <button type="button" id="wb-max" class="wb-btn" aria-label="最大化" title="最大化">
+          <svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1" /></svg>
+        </button>
+        <button type="button" id="wb-close" class="wb-btn wb-close" aria-label="关闭" title="关闭">
+          <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.5 2.5l5 5M7.5 2.5l-5 5" /></svg>
+        </button>
+      </div>
+    </div>
+    <div id="viewport">
+      <div id="stage">
+        <div id="screen">
+          <div class="boot-loading" aria-live="polite">
+            <div class="bl-kicker">陇江大学 · 招生简章的另一面</div>
+            <div class="bl-title">Flipside</div>
+            <div class="bl-sub">正在读取本机存档…</div>
+          </div>
+        </div>
+        <div id="overlay"></div>
+        <div id="toast" role="status" aria-live="polite"></div>
+        <div id="sr-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+      </div>
+    </div>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

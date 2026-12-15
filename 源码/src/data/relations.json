@@ -1,0 +1,462 @@
+{
+  "types": [
+    {
+      "type": "roommate",
+      "label": "室友",
+      "decay": {
+        "affection": 0.3,
+        "trust": 0.1,
+        "tension": 0
+      },
+      "proximity": 0.5,
+      "contactGraceWeeks": 3
+    },
+    {
+      "type": "classmate",
+      "label": "同学",
+      "decay": {
+        "affection": 0.6,
+        "trust": 0.2,
+        "tension": 0
+      },
+      "proximity": 0,
+      "contactGraceWeeks": 3
+    },
+    {
+      "type": "org",
+      "label": "社团",
+      "decay": {
+        "affection": 0.8,
+        "trust": 0.3,
+        "tension": 0
+      },
+      "proximity": 0,
+      "contactGraceWeeks": 3
+    },
+    {
+      "type": "mentor",
+      "label": "导师",
+      "decay": {
+        "affection": 0.5,
+        "trust": 0.2,
+        "tension": 0
+      },
+      "proximity": 0.3,
+      "contactGraceWeeks": 3
+    },
+    {
+      "type": "family",
+      "label": "家人",
+      "decay": {
+        "affection": 0.4,
+        "trust": 0.1,
+        "tension": 0
+      },
+      "proximity": 0.4,
+      "contactGraceWeeks": 3,
+      "pressureIfSilent": 1
+    },
+    {
+      "type": "lover",
+      "label": "恋人",
+      "decay": {
+        "affection": 1.2,
+        "trust": 0.5,
+        "tension": 0.8
+      },
+      "proximity": 0,
+      "contactGraceWeeks": 2
+    }
+  ],
+  "actions": [
+    {
+      "id": "message",
+      "name": "发消息",
+      "desc": "不用花太多时间，但能让对方知道你还记得。",
+      "effects": {
+        "energy": -1
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 2
+        },
+        {
+          "field": "trust",
+          "value": 1
+        },
+        {
+          "field": "tension",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "id": "meal",
+      "name": "一起吃饭",
+      "desc": "花钱，也花时间。",
+      "effects": {
+        "money": -80,
+        "energy": -2
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 4
+        },
+        {
+          "field": "trust",
+          "value": 1
+        },
+        {
+          "field": "tension",
+          "value": -2
+        }
+      ]
+    },
+    {
+      "id": "deep-talk",
+      "name": "深聊一次",
+      "desc": "把最近的事说清楚。",
+      "effects": {
+        "energy": -5,
+        "pressure": -2
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 6
+        },
+        {
+          "field": "trust",
+          "value": 3
+        },
+        {
+          "field": "tension",
+          "value": -4
+        }
+      ]
+    },
+    {
+      "id": "apologize",
+      "name": "道歉 / 和解",
+      "desc": "需要先有足够的张力。",
+      "requires": {
+        "metric": "maxTension",
+        "gte": 30
+      },
+      "effects": {
+        "energy": -3,
+        "pressure": -3
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 3
+        },
+        {
+          "field": "trust",
+          "value": 2
+        },
+        {
+          "field": "tension",
+          "value": -6
+        }
+      ]
+    },
+    {
+      "id": "do-together",
+      "name": "一起完成一件事",
+      "desc": "共同做一件具体的事。",
+      "effects": {
+        "energy": -6,
+        "pressure": 1,
+        "money": -40
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 5
+        },
+        {
+          "field": "trust",
+          "value": 4
+        },
+        {
+          "field": "tension",
+          "value": -2
+        }
+      ]
+    },
+    {
+      "id": "ask-study",
+      "name": "请教学业",
+      "desc": "友情达到 20% 后，可以找对方请教功课。",
+      "kind": "friend",
+      "minFriend": 20,
+      "effects": {
+        "energy": -2,
+        "study": 2,
+        "pressure": -1
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 1
+        },
+        {
+          "field": "trust",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "hang-out",
+      "name": "外出游玩",
+      "desc": "友情达到 30% 后，可以一起出去走走。",
+      "kind": "friend",
+      "minFriend": 30,
+      "effects": {
+        "money": -60,
+        "energy": -5,
+        "pressure": -4
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 6
+        },
+        {
+          "field": "trust",
+          "value": 2
+        },
+        {
+          "field": "tension",
+          "value": -2
+        }
+      ]
+    },
+    {
+      "id": "group-work",
+      "name": "小组作业组队",
+      "desc": "友情达到 30% 后，可以申请和对方组队。",
+      "kind": "friend",
+      "minFriend": 30,
+      "effects": {
+        "study": 2,
+        "energy": -3
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 3
+        },
+        {
+          "field": "trust",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "cover-answer",
+      "name": "代答问题",
+      "desc": "友情达到 50% 后，难回答的问题兄弟替你答。",
+      "kind": "friend",
+      "minFriend": 50,
+      "effects": {
+        "pressure": -3,
+        "selfTrust": 2
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 2
+        },
+        {
+          "field": "trust",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "proxy-sign",
+      "name": "代替签到",
+      "desc": "友情达到 80% 后，可以请对方帮你签到。",
+      "kind": "friend",
+      "minFriend": 80,
+      "effects": {
+        "energy": -1,
+        "pressure": -2
+      },
+      "rel": [
+        {
+          "field": "affection",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "become-best",
+      "name": "结为挚友",
+      "desc": "友情达到 100% 后，可以手动确认挚友身份；挚友每周可帮你分析两次选项。",
+      "kind": "friend",
+      "minFriend": 100,
+      "effects": {},
+      "rel": [
+        {
+          "field": "affection",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "dismiss-best",
+      "name": "解除挚友",
+      "desc": "主动解除挚友身份会降低名声，对方友情值直接降低 40%。",
+      "kind": "special",
+      "effects": {},
+      "rel": [
+        {
+          "field": "affection",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "invite-meal",
+      "name": "邀请吃饭",
+      "desc": "爱情达到 20% 后，可以邀请对方一起吃饭。",
+      "kind": "love",
+      "minLove": 20,
+      "effects": {
+        "money": -100,
+        "pressure": -3
+      },
+      "rel": [
+        {
+          "field": "romance",
+          "value": 3
+        },
+        {
+          "field": "affection",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "逛街",
+      "desc": "爱情达到 30% 后，可以一起逛街。",
+      "kind": "love",
+      "minLove": 30,
+      "effects": {
+        "money": -120,
+        "energy": -4,
+        "pressure": -5
+      },
+      "rel": [
+        {
+          "field": "romance",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "赠送礼物",
+      "desc": "爱情达到 50% 后，可以赠送礼物。",
+      "kind": "love",
+      "minLove": 50,
+      "effects": {
+        "money": -88,
+        "pressure": -2
+      },
+      "rel": [
+        {
+          "field": "romance",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "name": "约会",
+      "desc": "爱情达到 80% 后，可以正式约会。",
+      "kind": "love",
+      "minLove": 80,
+      "effects": {
+        "money": -120,
+        "energy": -6,
+        "pressure": -7
+      },
+      "rel": [
+        {
+          "field": "romance",
+          "value": 8
+        },
+        {
+          "field": "affection",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "set-crush",
+      "name": "选为暗恋目标",
+      "desc": "爱情达到 80% 后可选为暗恋目标；确定后其他角色的爱情值不再增长。",
+      "kind": "love",
+      "minLove": 80,
+      "effects": {},
+      "rel": [
+        {
+          "field": "romance",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "name": "表白",
+      "desc": "选定暗恋目标后可以表白；爱情 100% 且信任 50% 以上才会被接受。",
+      "kind": "love",
+      "minLove": 80,
+      "effects": {},
+      "rel": [
+        {
+          "field": "romance",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "couple-time",
+      "name": "聊天散步",
+      "desc": "确认情侣关系后，聊天散步可以减轻压力。",
+      "kind": "couple",
+      "effects": {
+        "energy": -2,
+        "pressure": -5
+      },
+      "rel": [
+        {
+          "field": "romance",
+          "value": 1
+        },
+        {
+          "field": "affection",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "tension": {
+    "threshold": 60,
+    "explosionCooldownWeeks": 4,
+    "reset": 18
+  },
+  "romance": {
+    "affection": 60,
+    "trust": 50,
+    "weeks": 6
+  }
+}

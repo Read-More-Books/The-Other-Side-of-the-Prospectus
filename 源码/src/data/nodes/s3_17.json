@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s3_05",
+  "x_nodeName": "大创中期检查",
+  "semester": "s3",
+  "elapsedWeeks": 3,
+  "planSlots": 2,
+  "events": {
+    "node": "E2-05",
+    "relation": "E2-11",
+    "encounter": "E2-13"
+  },
+  "x_window": "win.s3_17",
+  "sceneId": "classroom",
+  "x_transition": "中期检查的那个上午，你从图书馆出来，抱着 PPT 进了教室。",
+  "facts": [],
+  "fallbackText": "大创中期检查：PPT 翻到数据那页，组里没人接话。",
+  "status": "active",
+  "nodeOrdinal": 4
+}

@@ -1,0 +1,32 @@
+{
+  "status": "active",
+  "id": "evt.node.s1_03",
+  "x_nodeName": "百团招新的周二",
+  "semester": "s1",
+  "elapsedWeeks": 2,
+  "planSlots": 2,
+  "events": {
+    "node": "E04",
+    "relation": "E10",
+    "encounter": "E12"
+  },
+  "x_window": "win.s1_03",
+  "sceneId": "gate",
+  "x_transition": "军训结束后的周二上午，你从操场回到主干道，百团招新的摊位已经摆开。",
+  "facts": [
+    {
+      "id": "f.club.joined",
+      "kind": "report"
+    },
+    {
+      "id": "f.ke.seed",
+      "kind": "witness"
+    },
+    {
+      "id": "f.zhou.met",
+      "kind": "report"
+    }
+  ],
+  "fallbackText": "报名表被收走，热闹是别人的。",
+  "nodeOrdinal": 2
+}

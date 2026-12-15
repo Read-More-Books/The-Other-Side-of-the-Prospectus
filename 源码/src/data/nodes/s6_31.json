@@ -1,0 +1,19 @@
+{
+  "id": "evt.node.s6_03",
+  "x_nodeName": "秋招正式批",
+  "semester": "s6",
+  "elapsedWeeks": 5,
+  "planSlots": 2,
+  "events": {
+    "node": "E5-03",
+    "relation": "E5-08",
+    "encounter": null
+  },
+  "x_window": "win.s6_31",
+  "sceneId": "city",
+  "x_transition": "说明会结束后的周末，你从行政楼出来，坐车去市里的招聘会。",
+  "facts": [],
+  "fallbackText": "秋招正式批：招聘会散场，手里的宣传单被折成很小一块。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

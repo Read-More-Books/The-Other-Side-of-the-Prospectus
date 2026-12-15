@@ -1,0 +1,707 @@
+[
+  {
+    "id": "L01",
+    "title": "大一挂科",
+    "source": "大一",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "failedCourse"
+        },
+        {
+          "metric": "semester.index",
+          "gte": 0
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "baoyanBlocked": true
+      },
+      "pressure": 6
+    },
+    "text": "挂科记录一直留在教务系统里，保研资格被一票否决。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L02",
+    "title": "大一 GPA 不足 3.0",
+    "source": "大一",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "gpa",
+          "lt": 3
+        },
+        {
+          "metric": "semester.index",
+          "gte": 1
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "transferBlocked": true
+      },
+      "selfTrust": -4
+    },
+    "text": "转专业窗口早已关闭，你偶尔还会想起那张申请表。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L03",
+    "title": "社团过多",
+    "source": "大一",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.clubCount",
+          "gte": 3
+        },
+        {
+          "metric": "semester.index",
+          "gte": 2
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "energy": -8,
+      "pressure": 4
+    },
+    "text": "三个社团的群同时响，你终于退掉了两个。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L04",
+    "title": "大二没有竞赛",
+    "source": "大二",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.competition",
+          "eq": 0
+        },
+        {
+          "metric": "semester.index",
+          "gte": 4
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "flags": {
+        "campWeak": true
+      },
+      "pressure": 5
+    },
+    "text": "夏令营材料里竞赛一栏空着，你只能把课程项目写上去。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L05",
+    "title": "大二没有科研",
+    "source": "大二",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.research",
+          "eq": 0
+        },
+        {
+          "metric": "semester.index",
+          "gte": 4
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "flags": {
+        "recommendationMissing": true
+      },
+      "pressure": 4
+    },
+    "text": "推荐信迟迟没有着落。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L06",
+    "title": "大二暑期实习",
+    "source": "大二",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.internshipCount",
+          "gte": 1
+        },
+        {
+          "metric": "semester.index",
+          "gte": 4
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "flags": {
+        "resumeStrong": true
+      },
+      "pressure": -3
+    },
+    "text": "简历上的实习经历在秋招时救了你一次。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L07",
+    "title": "大三不进实验室",
+    "source": "大三",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "lab",
+          "value": false
+        },
+        {
+          "metric": "semester.index",
+          "gte": 4
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "flags": {
+        "recommendationMissing": true
+      },
+      "selfTrust": -3
+    },
+    "text": "你始终没有固定的导师。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L08",
+    "title": "夏令营 0 offer",
+    "source": "大三",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.summerCampOffer",
+          "eq": 0
+        },
+        {
+          "metric": "semester.index",
+          "gte": 5
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "pressure": 12,
+      "flags": {
+        "baoyanFailed": true
+      }
+    },
+    "text": "夏令营结果出来，你一个优营都没有。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L09",
+    "title": "不投秋招",
+    "source": "大三",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.jobApply",
+          "eq": 0
+        },
+        {
+          "metric": "semester.index",
+          "gte": 6
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "flags": {
+        "springOnly": true
+      },
+      "pressure": 8
+    },
+    "text": "秋招结束时，你的简历还没有投出去。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L10",
+    "title": "考研启动太晚",
+    "source": "大三",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.kaoyanProgress",
+          "lt": 30
+        },
+        {
+          "metric": "semester.index",
+          "gte": 6
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "counter": {
+        "kaoyanProgress": -20
+      },
+      "pressure": 8
+    },
+    "text": "别人开始二轮复习时，你还在补基础。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L11",
+    "title": "大四上拿到 offer",
+    "source": "大四",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.offers",
+          "gte": 1
+        },
+        {
+          "metric": "semester.index",
+          "gte": 6
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "pressure": -8,
+      "energy": 4,
+      "flags": {
+        "offerSettled": true
+      }
+    },
+    "text": "有了保底 offer，毕设的夜里没那么慌。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L12",
+    "title": "毕设开题未过",
+    "source": "大四",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "proposalFailed"
+        },
+        {
+          "metric": "semester.index",
+          "gte": 6
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "thesisFail": true
+      },
+      "pressure": 12
+    },
+    "text": "开题报告被打回，你不得不重新找题。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L13",
+    "title": "毕设中期未过",
+    "source": "大四",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "thesisMidterm",
+          "value": false
+        },
+        {
+          "metric": "semester.index",
+          "gte": 7
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "thesisFail": true
+      },
+      "pressure": 10
+    },
+    "text": "中期检查的问题一直没有解决。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L14",
+    "title": "长期不联系室友",
+    "source": "每周",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "maxSilentWeeks",
+          "gte": 4
+        },
+        {
+          "metric": "semester.index",
+          "gte": 2
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "roommateDrift": true
+      },
+      "pressure": 4
+    },
+    "text": "宿舍群还在，但你们已经很少说话。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L15",
+    "title": "长期不联系家人",
+    "source": "每周",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "silent.family",
+          "gte": 4
+        },
+        {
+          "metric": "semester.index",
+          "gte": 1
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "pressure": 8,
+      "flags": {
+        "familyDistant": true
+      }
+    },
+    "text": "母亲学会了不主动打电话。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L16",
+    "title": "恋人异地不沟通",
+    "source": "每周",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "tension.lover",
+          "gte": 50
+        },
+        {
+          "metric": "semester.index",
+          "gte": 3
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "loverBreakup": true
+      },
+      "pressure": 6
+    },
+    "text": "你们没有吵架，只是慢慢不说了。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L17",
+    "title": "社团留任",
+    "source": "大二",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "orgLeader"
+        },
+        {
+          "metric": "semester.index",
+          "gte": 3
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "energy": -6,
+      "pressure": 4,
+      "counter": {
+        "leadership": 1
+      }
+    },
+    "text": "负责人的头衔占掉了不少周末。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L18",
+    "title": "转专业成功",
+    "source": "大一",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "transferApplied"
+        },
+        {
+          "metric": "gpa",
+          "gte": 3
+        },
+        {
+          "metric": "semester.index",
+          "gte": 1
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "flags": {
+        "transferSuccess": true
+      },
+      "pressure": 6
+    },
+    "text": "补修学分的压力在大二追上了你。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L19",
+    "title": "转专业失败",
+    "source": "大一",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "transferApplied"
+        },
+        {
+          "metric": "gpa",
+          "lt": 3
+        },
+        {
+          "metric": "semester.index",
+          "gte": 1
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "flags": {
+        "transferFail": true
+      },
+      "selfTrust": -6
+    },
+    "text": "名单里没有你，你留在原专业继续读。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L20",
+    "title": "四级未过",
+    "source": "大一",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.cet4",
+          "lt": 425
+        },
+        {
+          "metric": "semester.index",
+          "gte": 2
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "cet4Risk": true
+      },
+      "pressure": 5
+    },
+    "text": "四级成绩单上的数字不够漂亮。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L21",
+    "title": "六级未过",
+    "source": "大三",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.cet6",
+          "lt": 425
+        },
+        {
+          "metric": "semester.index",
+          "gte": 4
+        }
+      ]
+    },
+    "settleAt": "juniorSpring",
+    "effects": {
+      "flags": {
+        "baoyanLanguageRisk": true
+      },
+      "pressure": 4
+    },
+    "text": "部分学校的保研门槛卡住了你。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L22",
+    "title": "兼职过多",
+    "source": "学期",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.partTimeWeeks",
+          "gte": 8
+        },
+        {
+          "metric": "semester.index",
+          "gte": 1
+        }
+      ]
+    },
+    "settleAt": "seniorFall",
+    "effects": {
+      "gpaDelta": -0.2,
+      "money": 1200
+    },
+    "text": "你赚到了一些钱，也少学了一些东西。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L23",
+    "title": "长期熬夜",
+    "source": "每周",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "stat.sleepDebt",
+          "gte": 5
+        },
+        {
+          "metric": "semester.index",
+          "gte": 5
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "healthRisk": true
+      },
+      "energy": -8
+    },
+    "text": "体检报告上多了几项箭头。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L24",
+    "title": "没打听信息",
+    "source": "每周",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.missedWindows",
+          "gte": 5
+        },
+        {
+          "metric": "semester.index",
+          "gte": 2
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "selfTrust": -3,
+      "pressure": 4
+    },
+    "text": "有些机会在你知道它存在之前就结束了。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L25",
+    "title": "offer 城市与恋人城市",
+    "source": "大四",
+    "recordCondition": {
+      "all": [
+        {
+          "metric": "counter.offers",
+          "gte": 1
+        },
+        {
+          "flag": "romance"
+        },
+        {
+          "metric": "semester.index",
+          "gte": 6
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "cityConflict": true
+      },
+      "pressure": 6
+    },
+    "text": "两个城市的距离，最后变成了一道选择题。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L26",
+    "title": "毕设与实习冲突",
+    "source": "大四",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "offerSettled"
+        },
+        {
+          "flag": "thesisMidterm"
+        },
+        {
+          "metric": "semester.index",
+          "gte": 7
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "thesisConflict": true
+      },
+      "pressure": 6
+    },
+    "text": "实习和毕设同时要人，你只能两边跑。",
+    "visibleToPlayer": "partial"
+  },
+  {
+    "id": "L28",
+    "title": "考研二战",
+    "source": "大四",
+    "recordCondition": {
+      "all": [
+        {
+          "flag": "kaoyanFail"
+        },
+        {
+          "metric": "semester.index",
+          "gte": 7
+        }
+      ]
+    },
+    "settleAt": "graduation",
+    "effects": {
+      "flags": {
+        "kaoyanRetry": true
+      },
+      "pressure": 6
+    },
+    "text": "成绩出来那晚，你决定再来一年。",
+    "visibleToPlayer": "partial"
+  }
+]

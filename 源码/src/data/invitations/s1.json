@@ -1,0 +1,62 @@
+[
+  {
+    "id": "inv.s1.w03.chen_rehearse",
+    "nodeId": "evt.node.s1_03",
+    "person": "zhou",
+    "kind": "relation",
+    "optional": true,
+    "title": "周六下午陪我排练",
+    "place": "活动中心 · 二楼排练厅",
+    "weekday": 2,
+    "pull": 4,
+    "axes": ["time", "memory"],
+    "words": ["花时间", "但有人记得你来了"],
+    "acceptPlanId": "P07",
+    "decline": { "memory": 1, "rel": { "zhou": -2 } }
+  },
+  {
+    "id": "inv.s1.w03.tutor_extra",
+    "nodeId": "evt.node.s1_03",
+    "person": null,
+    "kind": "live",
+    "optional": false,
+    "title": "周六下午加一节课",
+    "place": "城东 · 学生家",
+    "weekday": 2,
+    "pull": 4,
+    "axes": ["money", "body"],
+    "words": ["有钱", "但要说一整晚话到嗓子哑"],
+    "acceptPlanId": "P08",
+    "decline": { "memory": 0 }
+  },
+  {
+    "id": "inv.s1.w03.zhao_papers",
+    "nodeId": "evt.node.s1_03",
+    "person": "zhao",
+    "kind": "relation",
+    "optional": true,
+    "title": "周三晚来办公室补个材料",
+    "place": "辅导员办公室",
+    "weekday": 1,
+    "pull": 3,
+    "axes": ["time", "clue"],
+    "words": ["半小时就完", "但能问清一件事的底细"],
+    "acceptPlanId": "P11",
+    "decline": { "memory": 1, "rel": { "zhao": -1 } }
+  },
+  {
+    "id": "inv.s1.w03.quiet",
+    "nodeId": "evt.node.s1_03",
+    "person": null,
+    "kind": "quiet",
+    "optional": false,
+    "title": "什么都不做",
+    "place": "宿舍",
+    "weekday": 3,
+    "pull": 2,
+    "axes": ["rest", "solitude"],
+    "words": ["睡够", "世界安静"],
+    "acceptPlanId": "P13",
+    "decline": { "memory": 0 }
+  }
+]

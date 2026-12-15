@@ -1,0 +1,166 @@
+{
+  "note": "结构性改造已完成；仅 exit 选项文案为模板，正文待写。",
+  "count": 32,
+  "items": [
+    {
+      "eventId": "S2-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S2-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S2-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S2-04",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S2-05",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S2-06",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E2-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E2-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E2-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E2-04",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E2-05",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E2-06",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E3-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E3-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E3-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E3-04",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E3-05",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E3-06",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S5-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S5-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S5-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "S5-04",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E5-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E5-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E5-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E5-04",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E6-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E6-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E6-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E7-01",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E7-02",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    },
+    {
+      "eventId": "E7-03",
+      "field": "choices.exit.text",
+      "reason": "exit 选项文案为模板，待补正文"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+from PIL import Image, ImageDraw, ImageFont
+R = r'D:\DMGAME\_fontwork\FlipsideDisplay-Regular.ttf'
+H = r'D:\DMGAME\_fontwork\FlipsideDisplay-Heavy.ttf'
+img = Image.new('RGB', (1600, 1000), '#efe6d2')
+d = ImageDraw.Draw(img)
+def fr(sz): return ImageFont.truetype(R, sz)
+def fh(sz): return ImageFont.truetype(H, sz)
+d.text((50, 30), 'REGULAR 600', font=fr(26), fill='#776d5b')
+d.text((50, 70), 'FLIPSIDE', font=fr(130), fill='#1d1a13')
+d.text((50, 220), '大学四年 · 江州', font=fr(130), fill='#1d1a13')
+d.text((50, 400), 'The Other Side of the Prospectus', font=fr(58), fill='#1d1a13')
+d.text((850, 30), 'HEAVY 800', font=fr(26), fill='#776d5b')
+d.text((850, 70), 'FLIPSIDE', font=fh(130), fill='#8d3c1d')
+d.text((850, 220), '大学四年 · 江州', font=fh(130), fill='#8d3c1d')
+d.text((50, 600), '0123456789  AaBbCcDdEeFfGg', font=fr(80), fill='#1d1a13')
+d.text((50, 720), '0123456789  AaBbCcDdEeFfGg', font=fh(80), fill='#1d1a13')
+d.line((50, 850, 1550, 850), fill='#b4a488')
+d.text((50, 870), 'the quick brown fox jumps over the lazy dog', font=fr(44), fill='#1d1a13')
+d.text((50, 925), 'the quick brown fox jumps over the lazy dog', font=fh(44), fill='#1d1a13')
+img.save(r'D:\DMGAME\_fontwork\preview-weights.png')
+print('ok')

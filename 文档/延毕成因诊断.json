@@ -1,0 +1,2517 @@
+{
+  "version": "1.3.3",
+  "kernel": "tests/helpers.ts simulate()",
+  "timeMode": "nodes",
+  "totals": {
+    "runs": 16,
+    "creditsHit": 0,
+    "failedHit": 0,
+    "thesisHit": 0,
+    "allThree": 0,
+    "creditsOnly": 0,
+    "endingDelay": 0,
+    "midtermTrue": 16,
+    "midtermFalse": 0,
+    "thesisFailTrue": 0
+  },
+  "firstHitCredits": [
+    "s1:evt.node.s1_01"
+  ],
+  "firstHitFailed": [
+    "s6:evt.node.s6_04",
+    "s6:evt.node.s6_04",
+    "s6:evt.node.s6_04"
+  ],
+  "semesterCredits": [
+    {
+      "seed": 1001,
+      "strategy": "steady",
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.24,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ]
+    },
+    {
+      "seed": 1001,
+      "strategy": "bet",
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.55,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.29,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.35,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.99,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 1,
+          "cumulativeFailed": 1,
+          "gpa": 2.46,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.88,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ]
+    }
+  ],
+  "finalCredits": [
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119,
+    119
+  ],
+  "finalFailed": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pressureTotals": {
+    "eventChoice": -867,
+    "weekly": 431,
+    "eventSettle": 1030,
+    "exam": 732,
+    "other": 0,
+    "positive": 3180.8,
+    "negative": 1859.6000000000001,
+    "eventChoicePos": 453,
+    "weeklyPos": 431,
+    "eventSettlePos": 1318,
+    "examPos": 982
+  },
+  "pressureMaxStep": [
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    },
+    {
+      "phase": "final",
+      "delta": 29
+    },
+    {
+      "phase": "mid",
+      "delta": 17.8
+    }
+  ],
+  "relationTotals": {
+    "gainEvents": 320,
+    "gainTotal": 684.8000000000001,
+    "decayTotal": 4878.4
+  },
+  "relationPerRun": {
+    "gainEvents": 20,
+    "gainTotal": 42.800000000000004,
+    "decayTotal": 304.9,
+    "ratio": 0.14037389307969828
+  },
+  "reports": [
+    {
+      "seed": 1001,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.24,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 80,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 188.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1001,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L01",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.55,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.29,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.35,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.99,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 1,
+          "cumulativeFailed": 1,
+          "gpa": 2.46,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.88,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 40,
+        "weekly": 19,
+        "eventSettle": 27,
+        "exam": 14,
+        "other": 0,
+        "positiveTotal": 141.79999999999998,
+        "negativeTotal": 41.99999999999998,
+        "positiveBy": {
+          "eventChoice": 47,
+          "weekly": 19,
+          "eventSettle": 46,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1008,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.98,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.12,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.31,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.04,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.1,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 79,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 189.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1008,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L01",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": "s6:evt.node.s6_04",
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.53,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.29,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.36,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.83,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 5,
+          "cumulativeFailed": 5,
+          "gpa": 2.17,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.64,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 43,
+        "weekly": 20,
+        "eventSettle": 31,
+        "exam": 6,
+        "other": 0,
+        "positiveTotal": 149.79999999999995,
+        "negativeTotal": 49.99999999999998,
+        "positiveBy": {
+          "eventChoice": 50,
+          "weekly": 20,
+          "eventSettle": 50,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1015,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.18,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.03,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.15,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 80,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 188.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1015,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L01",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": "s6:evt.node.s6_04",
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.52,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.43,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.31,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.95,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 3,
+          "cumulativeFailed": 3,
+          "gpa": 2.03,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.48,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 43,
+        "weekly": 19,
+        "eventSettle": 28,
+        "exam": 10,
+        "other": 0,
+        "positiveTotal": 145.79999999999998,
+        "negativeTotal": 45.99999999999998,
+        "positiveBy": {
+          "eventChoice": 50,
+          "weekly": 19,
+          "eventSettle": 47,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1022,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.88,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.28,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.24,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.09,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.06,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 79,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 189.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1022,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L01",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.55,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.36,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.28,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.71,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 2,
+          "cumulativeFailed": 2,
+          "gpa": 2.23,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.57,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 42,
+        "weekly": 19,
+        "eventSettle": 27,
+        "exam": 12,
+        "other": 0,
+        "positiveTotal": 143.79999999999998,
+        "negativeTotal": 43.99999999999998,
+        "positiveBy": {
+          "eventChoice": 49,
+          "weekly": 19,
+          "eventSettle": 46,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1029,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.09,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.28,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.24,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.07,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.15,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 80,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 188.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1029,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L01",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": "s6:evt.node.s6_04",
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.55,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.39,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.39,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.91,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 3,
+          "cumulativeFailed": 3,
+          "gpa": 2.32,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.63,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 43,
+        "weekly": 19,
+        "eventSettle": 28,
+        "exam": 10,
+        "other": 0,
+        "positiveTotal": 145.79999999999998,
+        "negativeTotal": 45.99999999999998,
+        "positiveBy": {
+          "eventChoice": 50,
+          "weekly": 19,
+          "eventSettle": 47,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1036,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.22,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.25,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.26,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.27,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.11,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 80,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 188.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1036,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L01",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.55,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.43,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.44,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.04,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 2,
+          "cumulativeFailed": 2,
+          "gpa": 2.31,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 1,
+          "cumulativeFailed": 1,
+          "gpa": 2.84,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 44,
+        "weekly": 19,
+        "eventSettle": 27,
+        "exam": 10,
+        "other": 0,
+        "positiveTotal": 143.79999999999995,
+        "negativeTotal": 43.99999999999998,
+        "positiveBy": {
+          "eventChoice": 51,
+          "weekly": 19,
+          "eventSettle": 46,
+          "exam": 28,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1043,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.12,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.12,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.31,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 80,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 188.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1043,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.55,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.32,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.26,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.88,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.78,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.75,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 39,
+        "weekly": 18,
+        "eventSettle": 27,
+        "exam": 16,
+        "other": 0,
+        "positiveTotal": 139.79999999999998,
+        "negativeTotal": 39.99999999999998,
+        "positiveBy": {
+          "eventChoice": 46,
+          "weekly": 18,
+          "eventSettle": 46,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    },
+    {
+      "seed": 1050,
+      "strategy": "steady",
+      "ending": "大厂 offer",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.81,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.16,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.24,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.11,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": -150,
+        "weekly": 35,
+        "eventSettle": 101,
+        "exam": 80,
+        "other": 0,
+        "positiveTotal": 253.79999999999998,
+        "negativeTotal": 188.2,
+        "positiveBy": {
+          "eventChoice": 8,
+          "weekly": 35,
+          "eventSettle": 118,
+          "exam": 93,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "final",
+          "delta": 29
+        }
+      },
+      "relation": {
+        "gainEvents": 26,
+        "gainTotal": 60.6,
+        "decayTotal": 299.7,
+        "positiveSteps": 27,
+        "negativeSteps": 41
+      }
+    },
+    {
+      "seed": 1050,
+      "strategy": "bet",
+      "ending": "一志愿上岸",
+      "nodes": 38,
+      "finalCredits": 119,
+      "finalFailed": 0,
+      "finalThesisFail": false,
+      "finalThesisMidterm": true,
+      "proposalFailed": false,
+      "ledgerIds": [
+        "L15",
+        "L14",
+        "L20",
+        "L22",
+        "L05",
+        "L06",
+        "L07",
+        "L21",
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L16",
+        "L02",
+        "L26"
+      ],
+      "conditions": {
+        "credits": false,
+        "failed": false,
+        "thesis": false
+      },
+      "firstHit": {
+        "credits": "s1:evt.node.s1_01",
+        "failed": null,
+        "thesis": null
+      },
+      "semesters": [
+        {
+          "semesterId": "s1",
+          "credits": 13,
+          "totalCredits": 13,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.3,
+          "week": 14
+        },
+        {
+          "semesterId": "s2",
+          "credits": 19,
+          "totalCredits": 32,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.54,
+          "week": 14
+        },
+        {
+          "semesterId": "s3",
+          "credits": 17,
+          "totalCredits": 49,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.39,
+          "week": 14
+        },
+        {
+          "semesterId": "s4",
+          "credits": 19,
+          "totalCredits": 68,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 3.2,
+          "week": 14
+        },
+        {
+          "semesterId": "s5",
+          "credits": 17,
+          "totalCredits": 85,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.84,
+          "week": 14
+        },
+        {
+          "semesterId": "s6",
+          "credits": 19,
+          "totalCredits": 104,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.67,
+          "week": 14
+        },
+        {
+          "semesterId": "s7",
+          "credits": 15,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 2.52,
+          "week": 14
+        },
+        {
+          "semesterId": "s8",
+          "credits": 0,
+          "totalCredits": 119,
+          "failed": 0,
+          "cumulativeFailed": 0,
+          "gpa": 0,
+          "week": 14
+        }
+      ],
+      "pressure": {
+        "eventChoice": 39,
+        "weekly": 18,
+        "eventSettle": 27,
+        "exam": 16,
+        "other": 0,
+        "positiveTotal": 139.79999999999998,
+        "negativeTotal": 39.99999999999998,
+        "positiveBy": {
+          "eventChoice": 46,
+          "weekly": 18,
+          "eventSettle": 46,
+          "exam": 30,
+          "other": 0
+        },
+        "maxStep": {
+          "phase": "mid",
+          "delta": 17.8
+        }
+      },
+      "relation": {
+        "gainEvents": 14,
+        "gainTotal": 25,
+        "decayTotal": 310.1,
+        "positiveSteps": 14,
+        "negativeSteps": 55
+      }
+    }
+  ]
+}

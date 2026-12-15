@@ -1,0 +1,414 @@
+[
+  {
+    "id": "P01",
+    "group": "学业",
+    "name": "刷题 / 自习",
+    "desc": "这周多刷一套，期末会轻松一点。",
+    "effects": {
+      "study": 10,
+      "energy": -6,
+      "pressure": 1,
+      "focus": 2,
+      "money": 0
+    },
+    "repeatable": true,
+    "opportunityText": "这周多刷一套，期末会轻松一点。",
+    "tags": [
+      "study"
+    ]
+  },
+  {
+    "id": "P02",
+    "group": "学业",
+    "name": "整理错题 / 笔记",
+    "desc": "把不会的弄明白，比多做一套更有用。",
+    "effects": {
+      "study": 4,
+      "energy": -3,
+      "pressure": -2,
+      "focus": 3,
+      "money": 0,
+      "stability": 2.5
+    },
+    "repeatable": true,
+    "opportunityText": "把不会的弄明白，比多做一套更有用。",
+    "examRoutine": true,
+    "tags": [
+      "study"
+    ]
+  },
+  {
+    "id": "P03",
+    "group": "学业",
+    "name": "英语听力",
+    "desc": "耳机里放着真题，走路也在听。",
+    "effects": {
+      "study": 1,
+      "english": 4,
+      "energy": -3,
+      "pressure": 1,
+      "focus": 1,
+      "money": 0,
+      "flags": {
+        "askedTeacher": true
+      }
+    },
+    "repeatable": true,
+    "opportunityText": "耳机里放着真题，走路也在听。",
+    "tags": [
+      "study"
+    ]
+  },
+  {
+    "id": "P04",
+    "group": "学业",
+    "name": "程序设计作业",
+    "desc": "先把能跑通的版本交上去。",
+    "effects": {
+      "study": 5,
+      "energy": -4,
+      "pressure": 1,
+      "focus": 1,
+      "money": 0
+    },
+    "repeatable": true,
+    "opportunityText": "先把能跑通的版本交上去。",
+    "tags": [
+      "study"
+    ]
+  },
+  {
+    "id": "P05",
+    "group": "人际",
+    "name": "宿舍夜聊",
+    "desc": "有些话说开，比憋着强。",
+    "effects": {
+      "study": 0,
+      "energy": -3,
+      "pressure": -4,
+      "focus": 0,
+      "boundary": 1,
+      "money": 0,
+      "rel": {
+        "chen": 2,
+        "zhao": 3,
+        "lin": 3
+      }
+    },
+    "repeatable": true,
+    "opportunityText": "有些话说开，比憋着强。",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "P06",
+    "group": "人际",
+    "name": "约朋友吃饭",
+    "desc": "花点钱，换一个晚上不孤独。",
+    "effects": {
+      "study": 0,
+      "energy": 1,
+      "pressure": -5,
+      "focus": 0,
+      "boundary": 0,
+      "money": -80,
+      "rel": {
+        "zhao": 3,
+        "su": 2,
+        "lin": 1
+      }
+    },
+    "repeatable": true,
+    "opportunityText": "花点钱，换一个晚上不孤独。",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "P07",
+    "group": "人际",
+    "name": "社团活动",
+    "desc": "搬物料、贴海报，也认识了几个人。",
+    "effects": {
+      "study": 0,
+      "energy": -2,
+      "pressure": -3,
+      "focus": 0,
+      "boundary": 1,
+      "selfTrust": 1,
+      "money": 0,
+      "rel": {
+        "zhou": 4
+      }
+    },
+    "repeatable": true,
+    "opportunityText": "搬物料、贴海报，也认识了几个人。",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "P08",
+    "group": "生计",
+    "name": "家教兼职（三级）",
+    "desc": "每月四节课，月底结算一千。名声太低时没人愿意请你。",
+    "effects": {
+      "study": -2,
+      "energy": -5,
+      "pressure": 1,
+      "focus": 1,
+      "money": 250,
+      "counter": {
+        "partTimeWeeks": 1
+      }
+    },
+    "requires": {
+      "metric": "stat.fame",
+      "gt": -20
+    },
+    "repeatable": true,
+    "opportunityText": "每月四节课，月底结算一千。",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "P09",
+    "group": "生存",
+    "name": "早睡",
+    "desc": "今晚不熬，明天才有力气。",
+    "effects": {
+      "study": -4,
+      "energy": 10,
+      "pressure": -3,
+      "focus": 2,
+      "money": 0,
+      "sleep": -1
+    },
+    "repeatable": true,
+    "opportunityText": "今晚不熬，明天才有力气。",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "P10",
+    "group": "生存",
+    "name": "运动",
+    "desc": "跑完步，脑子会清醒一点。",
+    "effects": {
+      "study": -3,
+      "energy": 6,
+      "pressure": -8,
+      "focus": 1,
+      "boundary": 1,
+      "selfTrust": 1,
+      "money": 0
+    },
+    "repeatable": true,
+    "opportunityText": "跑完步，脑子会清醒一点。",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "P11",
+    "group": "人际",
+    "name": "班级事务",
+    "desc": "收表、发通知，张惠说辛苦了。",
+    "effects": {
+      "study": 1,
+      "energy": -2,
+      "pressure": -1,
+      "focus": 0,
+      "boundary": -1,
+      "money": 0,
+      "rel": {
+        "su": 4
+      },
+      "counter": {
+        "partTimeWeeks": 1,
+        "moneyEarned": 300
+      },
+      "experience": [
+        {
+          "id": "part_time",
+          "level": 1,
+          "weeks": 1
+        }
+      ]
+    },
+    "repeatable": true,
+    "opportunityText": "收表、发通知，张惠说辛苦了。",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "P12",
+    "group": "学业",
+    "name": "机房通宵",
+    "desc": "灯灭了一半，屏幕还亮着。",
+    "effects": {
+      "study": 8,
+      "energy": -12,
+      "pressure": 2,
+      "focus": 2,
+      "money": 0,
+      "sleep": 2
+    },
+    "repeatable": true,
+    "opportunityText": "灯灭了一半，屏幕还亮着。",
+    "tags": [
+      "study"
+    ]
+  },
+  {
+    "id": "P13",
+    "group": "自我",
+    "name": "独处 / 散步",
+    "desc": "一个人待会儿，不是浪费时间。",
+    "effects": {
+      "study": -2,
+      "energy": 2,
+      "pressure": -5,
+      "focus": 2,
+      "boundary": 2,
+      "selfTrust": 2,
+      "money": 0
+    },
+    "repeatable": true,
+    "opportunityText": "一个人待会儿，不是浪费时间。",
+    "tags": [
+      "self"
+    ]
+  },
+  {
+    "id": "P14",
+    "group": "生计",
+    "name": "和家里通话",
+    "desc": "母亲说，钱不够就讲。",
+    "effects": {
+      "study": 0,
+      "energy": 0,
+      "pressure": -2,
+      "focus": 0,
+      "boundary": 0,
+      "money": 100,
+      "rel": {
+        "family": 4
+      }
+    },
+    "repeatable": true,
+    "opportunityText": "母亲说，钱不够就讲。",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "P15",
+    "group": "学业",
+    "name": "学英语",
+    "desc": "每天一点，四六级不慌。",
+    "effects": {
+      "study": 3,
+      "english": 2,
+      "energy": -4,
+      "pressure": 1,
+      "focus": 1,
+      "money": 0
+    },
+    "repeatable": true,
+    "opportunityText": "每天一点，四六级不慌。",
+    "tags": [
+      "study"
+    ]
+  },
+  {
+    "id": "P16",
+    "group": "自我",
+    "name": "放空 / 游戏",
+    "desc": "一局接一局，天就黑了。",
+    "effects": {
+      "study": -1,
+      "energy": 3,
+      "pressure": -4,
+      "focus": -2,
+      "selfTrust": 1,
+      "money": 0,
+      "rel": {
+        "lin": 2
+      }
+    },
+    "repeatable": true,
+    "opportunityText": "一局接一局，天就黑了。",
+    "tags": [
+      "self"
+    ]
+  },
+  {
+    "id": "P17",
+    "group": "生计",
+    "name": "擦桌子（一级）",
+    "desc": "食堂收盘子、擦桌子，一次一百。",
+    "effects": {
+      "energy": -4,
+      "pressure": 1,
+      "money": 100,
+      "counter": {
+        "partTimeWeeks": 1
+      }
+    },
+    "requires": {
+      "metric": "stat.fame",
+      "gt": -30
+    },
+    "repeatable": true,
+    "opportunityText": "食堂收盘子、擦桌子，一次一百。",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "P18",
+    "group": "生计",
+    "name": "发传单（二级）",
+    "desc": "站在校门口发一下午，一次一百五。",
+    "effects": {
+      "energy": -5,
+      "pressure": 1,
+      "money": 150,
+      "counter": {
+        "partTimeWeeks": 1
+      }
+    },
+    "requires": {
+      "metric": "stat.fame",
+      "gt": -30
+    },
+    "repeatable": true,
+    "opportunityText": "站在校门口发一下午，一次一百五。",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "P19",
+    "group": "学业",
+    "name": "额外自习（不点名）",
+    "desc": "课表之外自己多坐一会儿。不点名、不补课表，只补一点手感。",
+    "effects": {
+      "study": 4,
+      "energy": -4,
+      "pressure": 1,
+      "focus": 1,
+      "money": 0
+    },
+    "repeatable": true,
+    "opportunityText": "课表之外自己多坐一会儿；不承担出勤，也不补课表字段。",
+    "tags": [
+      "study"
+    ]
+  }
+]

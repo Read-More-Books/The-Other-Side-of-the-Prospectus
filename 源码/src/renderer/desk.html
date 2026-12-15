@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flipside · 桌面多层视差样机</title>
+<link rel="stylesheet" href="./desk3d.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage" class="scene" aria-label="可轻微平移的周计划桌面"></div>
+  <div class="dgrade"></div>
+
+  <div class="hud">
+    <header class="dtop">
+      <div class="dbrand"><span class="dmark"><img src="./assets/brand/badge_simple_reverse_48.png" alt="" aria-hidden="true" draggable="false" /></span><b>FLIPSIDE</b><em>/ 桌面样机</em></div>
+      <div class="dweek">大一上 · 第 1 周 <span>/ 16</span></div>
+      <div class="dstats">
+        <span id="fps">-- FPS</span>
+        <span id="angle">平移 --</span>
+        <span id="yaw">视差 -- 层</span>
+        <button id="resetCam" type="button">重置 R</button>
+      </div>
+    </header>
+
+    <div id="labels" class="labels"></div>
+
+    <aside id="panel" class="panel" hidden>
+      <div class="panel-head">
+        <div>
+          <span id="panelKicker" class="panel-kicker">书堆 / 学业</span>
+          <h2 id="panelTitle">06 个计划</h2>
+        </div>
+        <button id="panelClose" class="panel-close" type="button">Esc</button>
+      </div>
+      <div id="planList" class="plan-list"></div>
+      <div id="panelFoot" class="panel-foot">点击一行放入下一个空槽位；也可以按 1 / 2 / 3 指定槽位。</div>
+    </aside>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <div class="dhint">拖动或 ← → 轻微平移 · 点击物件展开 · Tab 物件 / Enter 展开 / ↑↓ 选计划 / 1·2·3 入槽</div>
+
+    <footer class="dtray">
+      <div id="slots" class="tray-slots"></div>
+      <div class="tray-right">
+        <div id="sum" class="tray-sum">本周合计 · 未安排</div>
+        <button id="completeBtn" class="complete-btn" type="button" disabled>完成排期</button>
+      </div>
+    </footer>
+  </div>
+
+  <div id="complete" class="complete" hidden>
+    <div class="complete-card">
+      <span class="cc-kicker">WEEK 01 / ARRANGED</span>
+      <h2>本周排期完成</h2>
+      <p id="completeSummary"></p>
+      <div class="cc-actions">
+        <button id="continueBtn" type="button">继续调整</button>
+        <button id="resetAllBtn" type="button" class="quiet">清空重排</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./desk3d.ts"></script>
+</body>
+</html>

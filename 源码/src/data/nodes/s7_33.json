@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s7_01",
+  "x_nodeName": "等通知的那个晚上",
+  "semester": "s7",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "E6-01",
+    "relation": "E6-04",
+    "encounter": null
+  },
+  "x_window": "win.s7_33",
+  "sceneId": "rental",
+  "facts": [],
+  "fallbackText": "等通知的那个晚上：手机屏幕亮了又暗，出租屋的灯一直没关。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

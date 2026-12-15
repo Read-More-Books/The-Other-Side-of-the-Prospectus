@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sports-meet",
+    "title": "运动会",
+    "desc": "每年上半学期的两天运动会。看台、检录、加油，热闹得让人暂时忘了绩点。",
+    "semesterIds": ["s1", "s3", "s5", "s7"],
+    "week": 4,
+    "kind": "sports",
+    "effects": { "energy": -4, "pressure": 1, "fame": 2, "selfTrust": 1 },
+    "log": "【校历】运动会开幕。你在看台和操场之间跑了一整天。"
+  },
+  {
+    "id": "music-festival",
+    "title": "音乐节",
+    "desc": "隔年一次的下学期音乐节。草坪上坐满了人，晚风把音响吹得很远。",
+    "semesterIds": ["s2", "s6"],
+    "week": 6,
+    "kind": "music",
+    "effects": { "energy": -2, "pressure": -4, "fame": 1 },
+    "log": "【校历】音乐节在校门口的大草坪开场，你和人群一起站到很晚。"
+  },
+  {
+    "id": "club-week",
+    "title": "社团周",
+    "desc": "大二下的社团周，为期七天。各个社团摆摊、路演、招新。",
+    "semesterIds": ["s4"],
+    "week": 9,
+    "kind": "club",
+    "effects": { "energy": -2, "pressure": -2, "fame": 2 },
+    "log": "【校历】社团周开始。主干道又摆满了摊位，你被拉去帮忙。"
+  },
+  {
+    "id": "food-week",
+    "title": "美食周",
+    "desc": "大二下的美食周。没有加入社团的人，也能在食堂吃到限定窗口。",
+    "semesterIds": ["s4"],
+    "week": 9,
+    "kind": "food",
+    "effects": { "money": -30, "pressure": -3, "energy": 2 },
+    "log": "【校历】美食周开始。食堂门口排起长队，限定窗口每天换菜单。"
+  },
+  {
+    "id": "physical-checkup",
+    "title": "学校体检",
+    "desc": "学校统一安排的体检周，医务室临时开放体检。",
+    "semesterIds": ["s3", "s5"],
+    "week": 5,
+    "kind": "checkup",
+    "effects": { "energy": -2, "pressure": 1 },
+    "log": "【校历】本周学校统一安排体检，医务室排起了长队。"
+  },
+  {
+    "id": "fitness-test",
+    "title": "体测",
+    "desc": "每学年一次的体测。八百米、立定跳远、引体向上，一个都躲不掉。",
+    "semesterIds": ["s1", "s3", "s5", "s7"],
+    "week": 8,
+    "kind": "fitness",
+    "effects": { "energy": -3, "pressure": 2, "fame": 1 },
+    "log": "【校历】体测周。你跑完八百米，在操场边坐了很久。"
+  }
+]

@@ -1,0 +1,554 @@
+[
+  {
+    "id": "ending_delay",
+    "title": "延毕",
+    "hint": "挂科或毕设问题导致延毕。",
+    "priority": 1,
+    "condition": {
+      "any": [
+        {
+          "metric": "failedCount",
+          "gte": 3
+        },
+        {
+          "flag": "thesisFail"
+        },
+        {
+          "metric": "credits",
+          "lt": 100
+        }
+      ]
+    },
+    "body": [
+      "名单出来的时候，你在教务系统里看到了自己的名字。",
+      "你想起那些没去上的课，和那些以为还有时间的晚上。",
+      "毕业照拍完，你还得再留一年。"
+    ],
+    "giveup": [
+      "你放弃了一些课，也放弃了一些本来可以补救的机会。"
+    ],
+    "tags": [
+      "delay"
+    ]
+  },
+  {
+    "id": "ending_dropout",
+    "title": "退学边缘",
+    "hint": "多次挂科、学分严重不足。",
+    "priority": 2,
+    "condition": {
+      "metric": "failedCount",
+      "gte": 6
+    },
+    "body": [
+      "你数了数挂掉的课，发现已经不是一个学期能补完的。",
+      "辅导员找你谈了两次，你都没有说出真正的原因。",
+      "校门还是那个校门，但你已经不太确定自己属于哪里。"
+    ],
+    "giveup": [
+      "你把大部分时间留给了别处，只是那里也没有答案。"
+    ],
+    "tags": [
+      "dropout"
+    ]
+  },
+  {
+    "id": "ending_baoyan_top",
+    "title": "推免上岸",
+    "hint": "保研 + 优秀营员 + 高 GPA。",
+    "priority": 3,
+    "condition": {
+      "all": [
+        {
+          "flag": "baoyan"
+        },
+        {
+          "metric": "counter.summerCampOffer",
+          "gte": 1
+        },
+        {
+          "metric": "gpa",
+          "gte": 3.6
+        }
+      ]
+    },
+    "body": [
+      "夏令营的优营名单里有你。",
+      "九月二十八日，你在推免系统里点了确认。",
+      "艾小同说，早就知道你可以。你笑了笑，没有反驳。"
+    ],
+    "giveup": [
+      "你把很多个周末给了实验室和材料。"
+    ],
+    "tags": [
+      "baoyan",
+      "top"
+    ]
+  },
+  {
+    "id": "ending_baoyan_local",
+    "title": "本校保研",
+    "hint": "拿到推免资格。",
+    "priority": 4,
+    "condition": {
+      "all": [
+        {
+          "flag": "baoyan"
+        },
+        {
+          "metric": "gpa",
+          "gte": 3.2
+        },
+        {
+          "metric": "failedCount",
+          "lte": 0
+        }
+      ]
+    },
+    "body": [
+      "你最终留在了本校。",
+      "导师是熟悉的老师，实验室是去过很多次的那间。",
+      "没有太大的惊喜，但你知道接下来要做什么。"
+    ],
+    "giveup": [
+      "你没有去更远的地方，也少了一次重新开始的机会。"
+    ],
+    "tags": [
+      "baoyan"
+    ]
+  },
+  {
+    "id": "ending_kaoyan_first",
+    "title": "一志愿上岸",
+    "hint": "考研初试、复试通过。",
+    "priority": 5,
+    "condition": {
+      "flag": "kaoyanPass"
+    },
+    "body": [
+      "查分那天，你把手机关了又开。",
+      "分数够进复试，复试也过了。",
+      "你在拟录取名单里找到自己的名字，截了图，却没有发朋友圈。"
+    ],
+    "giveup": [
+      "你把大三下和大四上的大部分周末给了自习室。"
+    ],
+    "tags": [
+      "kaoyan"
+    ]
+  },
+  {
+    "id": "ending_kaoyan_retry",
+    "title": "二战",
+    "hint": "考研落榜，决定再战。",
+    "priority": 6,
+    "condition": {
+      "flag": "kaoyanFail"
+    },
+    "body": [
+      "国家线出来，你差了几分。",
+      "春招的岗位你看了一圈，还是把简历关掉了。",
+      "你和家里说，再给我一年。"
+    ],
+    "giveup": [
+      "你推迟了一年进入社会。"
+    ],
+    "tags": [
+      "kaoyan",
+      "retry"
+    ]
+  },
+  {
+    "id": "ending_job_big",
+    "title": "大厂 offer",
+    "hint": "多段实习 + 多个 offer。",
+    "priority": 7,
+    "condition": {
+      "all": [
+        {
+          "metric": "counter.offers",
+          "gte": 2
+        },
+        {
+          "metric": "counter.internshipCount",
+          "gte": 2
+        }
+      ]
+    },
+    "body": [
+      "秋招结束前，你手里有两个 offer。",
+      "你选了一个城市更远的，因为那里有你想做的方向。",
+      "入职那天，你想起第一次投简历时的紧张。"
+    ],
+    "giveup": [
+      "你放弃了保研和考研的另一条路。"
+    ],
+    "tags": [
+      "job",
+      "top"
+    ]
+  },
+  {
+    "id": "ending_job_ordinary",
+    "title": "普通 offer",
+    "hint": "拿到至少一个 offer。",
+    "priority": 8,
+    "condition": {
+      "metric": "counter.offers",
+      "gte": 1
+    },
+    "body": [
+      "你签了一家公司，薪资不算高，但够生活。",
+      "毕业前的那段时间，你反而比秋招时平静。",
+      "工作不会替你回答所有问题，但至少先有了一个开始。"
+    ],
+    "giveup": [
+      "你没有去更大的城市，也没有再试一次考研。"
+    ],
+    "tags": [
+      "job"
+    ]
+  },
+  {
+    "id": "ending_job_none",
+    "title": "毕业待业",
+    "hint": "投了简历但没有 offer。",
+    "priority": 9,
+    "condition": {
+      "all": [
+        {
+          "flag": "jobSearch"
+        },
+        {
+          "metric": "counter.offers",
+          "eq": 0
+        }
+      ]
+    },
+    "body": [
+      "春招结束，你的邮箱里还是没有 offer。",
+      "你把简历改了很多遍，最后也不知道问题出在哪。",
+      "毕业照还是要拍，日子还是要往下过。"
+    ],
+    "giveup": [
+      "你没有在秋招最热的时候认真投递。"
+    ],
+    "tags": [
+      "job",
+      "none"
+    ]
+  },
+  {
+    "id": "ending_abroad",
+    "title": "出国",
+    "hint": "拿到海外 offer。",
+    "priority": 10,
+    "condition": {
+      "flag": "abroadOffer"
+    },
+    "body": [
+      "offer 邮件在凌晨到达。",
+      "你读了三遍，才确认不是广告。",
+      "机场的广播响起时，你给家里发了一条消息：我到了。"
+    ],
+    "giveup": [
+      "你放弃了国内更熟悉的路。"
+    ],
+    "tags": [
+      "abroad"
+    ]
+  },
+  {
+    "id": "ending_civil",
+    "title": "考公上岸",
+    "hint": "公务员考试通过。",
+    "priority": 11,
+    "condition": {
+      "flag": "civilPass"
+    },
+    "body": [
+      "面试结束那天，你在政府大楼门口站了很久。",
+      "公示名单出来，你的名字在最后一行。",
+      "母亲比你先看到，打电话过来时声音有点抖。"
+    ],
+    "giveup": [
+      "你没有去企业，也没有继续读书。"
+    ],
+    "tags": [
+      "civil"
+    ]
+  },
+  {
+    "id": "ending_transfer_success",
+    "title": "转专业成功",
+    "hint": "转专业申请通过。",
+    "priority": 12,
+    "condition": {
+      "all": [
+        {
+          "flag": "transferApplied"
+        },
+        {
+          "metric": "gpa",
+          "gte": 3
+        }
+      ]
+    },
+    "body": [
+      "转专业名单公示那天，你去了新学院的楼。",
+      "补修学分的日子很满，但你第一次觉得课程和自己有关。",
+      "你想起大一那个不敢提交申请的晚上。"
+    ],
+    "giveup": [
+      "你在原专业积累的部分人脉，慢慢淡了。"
+    ],
+    "tags": [
+      "transfer"
+    ]
+  },
+  {
+    "id": "ending_transfer_fail",
+    "title": "留在原专业",
+    "hint": "申请过转专业，但没有成功。",
+    "priority": 13,
+    "condition": {
+      "flag": "transferApplied"
+    },
+    "body": [
+      "名单里没有你。",
+      "你在原专业的教室里坐了一个下午，最后把书翻开。",
+      "有些门关上了，但日子还得继续。"
+    ],
+    "giveup": [
+      "你曾经离另一条路很近。"
+    ],
+    "tags": [
+      "transfer"
+    ]
+  },
+  {
+    "id": "ending_org_leader",
+    "title": "社团负责人",
+    "hint": "社团负责人 + 就业。",
+    "priority": 14,
+    "condition": {
+      "flag": "orgLeader"
+    },
+    "body": [
+      "毕业前最后一次例会，你把钥匙交给了下一届。",
+      "他们说会记得你。",
+      "你想起第一次搬桌子、贴海报的晚上。"
+    ],
+    "giveup": [
+      "你把很多周末给了活动，而不是图书馆。"
+    ],
+    "tags": [
+      "org"
+    ]
+  },
+  {
+    "id": "ending_research",
+    "title": "学术路线",
+    "hint": "科研经历 + 深造。",
+    "priority": 15,
+    "condition": {
+      "all": [
+        {
+          "metric": "counter.research",
+          "gte": 2
+        },
+        {
+          "any": [
+            {
+              "flag": "baoyan"
+            },
+            {
+              "flag": "abroadOffer"
+            }
+          ]
+        },
+        {
+          "metric": "gpa",
+          "gte": 3.2
+        },
+        {
+          "metric": "failedCount",
+          "lte": 0
+        }
+      ]
+    },
+    "body": [
+      "你最终选择了继续读书。",
+      "实验室的灯还是那么晚才关。",
+      "你开始学着提出问题，而不只是回答问题。"
+    ],
+    "giveup": [
+      "你没有去企业，也放弃了更快的收入。"
+    ],
+    "tags": [
+      "research"
+    ]
+  },
+  {
+    "id": "ending_health_burnout",
+    "title": "透支",
+    "hint": "长期高压，健康透支。",
+    "priority": 16,
+    "condition": {
+      "all": [
+        {
+          "metric": "counter.highPressureWeeks",
+          "gte": 8
+        },
+        {
+          "metric": "stat.pressure",
+          "gte": 85
+        }
+      ]
+    },
+    "body": [
+      "毕业前的一次体检，医生让你先休息。",
+      "你才发现自己已经很久没有睡够。",
+      "那些熬过去的夜，最后都以另一种方式回来了。"
+    ],
+    "giveup": [
+      "你用健康换了一些看得见的成绩。"
+    ],
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "ending_relation_lover",
+    "title": "有人同行",
+    "hint": "恋人线走到最后。",
+    "priority": 17,
+    "condition": {
+      "all": [
+        {
+          "metric": "rel.lover.affection",
+          "gte": 70
+        },
+        {
+          "metric": "rel.lover.trust",
+          "gte": 50
+        },
+        {
+          "flag": "romance"
+        }
+      ]
+    },
+    "body": [
+      "毕业那天，有人在校门口等你。",
+      "你们没有说太多，只是并肩走了一段很长的路。",
+      "四年里很多东西变了，这个人还在。"
+    ],
+    "giveup": [
+      "你为这段关系改过一些计划。"
+    ],
+    "tags": [
+      "lover"
+    ]
+  },
+  {
+    "id": "ending_relation_reconcile",
+    "title": "和解",
+    "hint": "曾经决裂，后来和解。",
+    "priority": 18,
+    "condition": {
+      "flag": "reconciled"
+    },
+    "body": [
+      "你们在毕业前最后一次坐下来。",
+      "没有谁正式道歉，但话说开之后，空气轻了。",
+      "有些人不必一直同行，能好好告别就够了。"
+    ],
+    "giveup": [
+      "你们错过了一段时间。"
+    ],
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "ending_relation_alone",
+    "title": "一个人",
+    "hint": "所有关系都淡了。",
+    "priority": 19,
+    "condition": {
+      "metric": "maxAffection",
+      "lt": 20
+    },
+    "body": [
+      "毕业照里，你站在最边上。",
+      "手机通讯录很长，真正能打电话的人不多。",
+      "你一个人来，也一个人走。"
+    ],
+    "giveup": [
+      "你把时间留给了自己，也关掉了一些门。"
+    ],
+    "tags": [
+      "alone"
+    ]
+  },
+  {
+    "id": "ending_gap",
+    "title": "间隔年",
+    "hint": "毕业后选择 gap。",
+    "priority": 20,
+    "condition": {
+      "flag": "gap"
+    },
+    "body": [
+      "你没有急着入职，也没有再考。",
+      "你买了一张很远的车票。",
+      "不知道回来时会怎样，但至少现在想出发。"
+    ],
+    "giveup": [
+      "你推迟了所有确定的答案。"
+    ],
+    "tags": [
+      "gap"
+    ]
+  },
+  {
+    "id": "ending_home",
+    "title": "回家乡",
+    "hint": "毕业后回到家乡。",
+    "priority": 21,
+    "condition": {
+      "flag": "home"
+    },
+    "body": [
+      "你回到了那个熟悉的小城。",
+      "母亲在车站接你，父亲的头发白了一些。",
+      "生活慢了下来，你开始重新认识这里。"
+    ],
+    "giveup": [
+      "你没有留在大城市。"
+    ],
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "ending_ordinary",
+    "title": "普通但完整",
+    "hint": "没有触发其他结局。",
+    "priority": 22,
+    "condition": {
+      "all": []
+    },
+    "body": [
+      "四年就这样过去了。",
+      "你没有成为最耀眼的人，也没有掉队。",
+      "毕业那天，你在校门口拍了一张照片，然后去赶火车。"
+    ],
+    "giveup": [
+      "你没有特别放弃什么。这已经很少见。"
+    ],
+    "tags": [
+      "ordinary"
+    ]
+  }
+]

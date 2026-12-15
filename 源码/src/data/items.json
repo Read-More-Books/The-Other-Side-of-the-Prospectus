@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ice-tea",
+    "name": "冰红茶",
+    "price": 3,
+    "kind": "drink",
+    "desc": "3 元/瓶。使用后少量降低压力值，一天最多一次（本作按每周回合计）。",
+    "dailyLimit": 1,
+    "effects": {
+      "pressure": -3
+    }
+  },
+  {
+    "id": "milk-tea",
+    "name": "香飘飘奶茶",
+    "price": 8,
+    "kind": "drink",
+    "desc": "8 元/瓶。使用后当晚睡觉额外减少 1 点压力，一天最多一次（本作按每周回合计）。",
+    "dailyLimit": 1
+  },
+  {
+    "id": "latiao",
+    "name": "辣条",
+    "price": 1,
+    "kind": "food",
+    "desc": "1 元/袋。使用后下一次压力增加时增加值减少 0.5，一天最多一次（本作按每周回合计）。",
+    "dailyLimit": 1
+  },
+  {
+    "id": "noodles",
+    "name": "方便面",
+    "price": 4,
+    "kind": "food",
+    "desc": "4 元/袋。可替代一餐；使用后掷 1 骰，结果为 1 时肚子疼去医务室。连续食用两次后改为单数即肚子疼。"
+  },
+  {
+    "id": "chocolate",
+    "name": "巧克力",
+    "price": 15,
+    "kind": "gift",
+    "desc": "15 元/块。赠送给女性同学，对方下次爱情值增加时额外 +3%；同一女同学一周限两次，无法对辅导员戚姐使用。",
+    "giftTarget": "female",
+    "targetWeeklyLimit": 2
+  },
+  {
+    "id": "pulse",
+    "name": "脉动",
+    "price": 4,
+    "kind": "gift",
+    "desc": "4 元/瓶。赠送给男同学，友情值 +1%；同一男同学一周限三次。",
+    "giftTarget": "male",
+    "targetWeeklyLimit": 3
+  },
+  {
+    "id": "shoe-cover",
+    "name": "鞋套",
+    "price": 1,
+    "kind": "equipment",
+    "desc": "1 元/个。前往丽泽楼上课时必须携带一个，进入机房时消耗。"
+  },
+  {
+    "id": "earphone",
+    "name": "听力耳机",
+    "price": 50,
+    "kind": "equipment",
+    "desc": "50 元/个。四六级考试必须携带，永久物品，不会消耗。",
+    "permanent": true,
+    "unique": true
+  },
+  {
+    "id": "teacher-card",
+    "name": "教师饭卡",
+    "price": 0,
+    "kind": "card",
+    "desc": "隐藏道具。获得后教师窗口开放；累计进入 5 次后每次进入都要掷 1 骰，双数会被赶出并失去饭卡。",
+    "hidden": true,
+    "purchasable": false,
+    "unique": true
+  },
+  {
+    "id": "concert-ticket",
+    "name": "演唱会门票",
+    "price": 200,
+    "kind": "ticket",
+    "desc": "必须当日且双人参加，否则作废；可赠送给男性朋友，大幅增加友情值。",
+    "hidden": false,
+    "unique": true,
+    "purchasable": true
+  },
+  {
+    "id": "old-key",
+    "name": "老教学楼钥匙",
+    "price": 0,
+    "kind": "key",
+    "desc": "关键任务道具。获得后老教学楼探索开放，最少 5 人前往。",
+    "hidden": true,
+    "purchasable": false,
+    "unique": true
+  },
+  {
+    "id": "red-rose",
+    "name": "红玫瑰",
+    "price": 30,
+    "kind": "confession",
+    "desc": "表白道具。选定暗恋目标后，表白需要同时持有红玫瑰与精心手工礼品。",
+    "hidden": false,
+    "purchasable": true
+  },
+  {
+    "id": "handmade-gift",
+    "name": "精心手工礼品",
+    "price": 50,
+    "kind": "confession",
+    "desc": "表白道具。选定暗恋目标后，表白需要同时持有红玫瑰与精心手工礼品。",
+    "hidden": false,
+    "purchasable": true
+  }
+]

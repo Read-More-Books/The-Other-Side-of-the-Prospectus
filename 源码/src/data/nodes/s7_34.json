@@ -1,0 +1,20 @@
+{
+  "id": "evt.node.s7_02",
+  "x_nodeName": "那天下雪了",
+  "semester": "s7",
+  "elapsedWeeks": 7,
+  "planSlots": 2,
+  "events": {
+    "node": "E6-02",
+    "relation": "E6-06",
+    "encounter": null
+  },
+  "x_window": "win.s7_34",
+  "sceneId": "office",
+  "x_transition": "第二天的清晨，你从出租屋出来，坐最早一班公交到行政楼前。",
+  "facts": [],
+  "fallbackText": "那天下雪了：行政楼前的台阶落了薄薄一层白，你停在门口。",
+  "status": "active",
+  "nodeOrdinal": 1,
+  "x_variantName": "保研·复试与体检 / 考研·复试 / 就业·终面 / 出国·最后一场考试 / 考公·面试抽签 / 回家·回家的车"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s3_01",
+  "x_nodeName": "课表突然变满的那周",
+  "semester": "s3",
+  "elapsedWeeks": 0,
+  "planSlots": 2,
+  "events": {
+    "node": "E2-01",
+    "relation": "E2-07",
+    "encounter": "E2-13"
+  },
+  "x_window": "win.s3_13",
+  "sceneId": "classroom",
+  "facts": [],
+  "fallbackText": "课表突然变满的那周：新的课表贴出来，空白格几乎没有了。",
+  "status": "active",
+  "nodeOrdinal": 0
+}

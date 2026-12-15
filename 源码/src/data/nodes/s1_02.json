@@ -1,0 +1,32 @@
+{
+  "status": "active",
+  "id": "evt.node.s1_02",
+  "x_nodeName": "军训最后一天",
+  "semester": "s1",
+  "elapsedWeeks": 1,
+  "planSlots": 2,
+  "events": {
+    "node": "E02",
+    "relation": "E08",
+    "encounter": "E33"
+  },
+  "x_window": "win.s1_02",
+  "sceneId": "sports",
+  "x_transition": "报到第二天的清晨，队伍从校门出发，一路走到操场。",
+  "facts": [
+    {
+      "id": "f.drill.finished",
+      "kind": "report"
+    },
+    {
+      "id": "f.su.met",
+      "kind": "report"
+    },
+    {
+      "id": "f.drill.blister",
+      "kind": "witness"
+    }
+  ],
+  "fallbackText": "军训照常结束，你跟着队伍散了。",
+  "nodeOrdinal": 1
+}

@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "W1-01",
+    "semesterId": "s1",
+    "startWeek": 1,
+    "endWeek": 3,
+    "title": "军训方阵 / 通讯员",
+    "group": "G-A",
+    "description": "军训期间的一次分工选择。",
+    "baseInfo": 0,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "军训方阵 / 通讯员。具体条件不清楚。",
+      "2": "军训方阵 / 通讯员。你知道大概的时间、条件和后果。",
+      "3": "军训方阵 / 通讯员。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": -5,
+      "pressure": 3,
+      "rel": {
+        "zhao": 2
+      },
+      "flags": {
+        "military": true
+      }
+    },
+    "missEffects": {
+      "pressure": 2,
+      "selfTrust": -1
+    },
+    "missText": "军训照常结束，你和大多数人一样没有留下名字。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W1-02",
+    "semesterId": "s1",
+    "startWeek": 2,
+    "endWeek": 2,
+    "title": "班委竞选",
+    "group": "G-B",
+    "description": "班会上要选出新一届班委。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "班委竞选。具体条件不清楚。",
+      "2": "班委竞选。你知道大概的时间、条件和后果。",
+      "3": "班委竞选。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 2,
+      "selfTrust": 3,
+      "flags": {
+        "officer": true
+      },
+      "counter": {
+        "leadership": 1
+      },
+      "rel": {
+        "su": 3
+      }
+    },
+    "missEffects": {
+      "pressure": -1,
+      "selfTrust": -2
+    },
+    "missText": "你没有上台。班委名单里没有你的名字。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W1-03",
+    "semesterId": "s1",
+    "startWeek": 3,
+    "endWeek": 4,
+    "title": "社团招新",
+    "group": "G-B",
+    "description": "百团大战，最多认真加入两个。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "社团招新。具体条件不清楚。",
+      "2": "社团招新。你知道大概的时间、条件和后果。",
+      "3": "社团招新。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": -4,
+      "pressure": 1,
+      "flags": {
+        "club": true
+      },
+      "counter": {
+        "clubCount": 1
+      },
+      "rel": {
+        "zhou": 4
+      },
+      "experience": [
+        {
+          "id": "club_general",
+          "level": 1,
+          "weeks": 8
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -1
+    },
+    "missText": "招新结束，你一个社团也没加。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W1-04",
+    "semesterId": "s1",
+    "startWeek": 8,
+    "endWeek": 10,
+    "title": "CET-4 报名",
+    "group": "G-C",
+    "description": "教务系统开放四级报名。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "CET-4 报名。具体条件不清楚。",
+      "2": "CET-4 报名。你知道大概的时间、条件和后果。",
+      "3": "CET-4 报名。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": -30,
+      "flags": {
+        "cet4Registered": true
+      }
+    },
+    "missEffects": {
+      "selfTrust": -1
+    },
+    "missText": "报名截止，你只能等下一次。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W1-05",
+    "semesterId": "s1",
+    "startWeek": 14,
+    "endWeek": 14,
+    "title": "期末复习周",
+    "group": "G-A",
+    "description": "最后两周，图书馆开始通宵。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "期末复习周。具体条件不清楚。",
+      "2": "期末复习周。你知道大概的时间、条件和后果。",
+      "3": "期末复习周。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "study": 8,
+      "pressure": 4,
+      "energy": -4
+    },
+    "missEffects": {
+      "pressure": 5,
+      "selfTrust": -2
+    },
+    "missText": "期末周你没有系统复习，只能临时抱佛脚。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W1-06",
+    "semesterId": "s1",
+    "startWeek": 14,
+    "endWeek": 14,
+    "title": "寒假安排",
+    "group": "G-D",
+    "description": "第一个长假，回家还是留校。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "寒假安排。具体条件不清楚。",
+      "2": "寒假安排。你知道大概的时间、条件和后果。",
+      "3": "寒假安排。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": 6,
+      "pressure": -3,
+      "flags": {
+        "winterPlanned": true
+      }
+    },
+    "missEffects": {
+      "energy": 2,
+      "pressure": 2
+    },
+    "missText": "寒假过完了，你没留下什么印象。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W2-01",
+    "semesterId": "s2",
+    "startWeek": 1,
+    "endWeek": 2,
+    "title": "补考",
+    "group": "G-A",
+    "description": "上学期挂掉的课，要在这里补回来。",
+    "baseInfo": 1,
+    "requires": {
+      "flag": "failedCourse"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "补考。具体条件不清楚。",
+      "2": "补考。你知道大概的时间、条件和后果。",
+      "3": "补考。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "study": 6,
+      "pressure": 3,
+      "flags": {
+        "makeupDone": true
+      }
+    },
+    "missEffects": {
+      "pressure": 5,
+      "flags": {
+        "makeupMissed": true
+      }
+    },
+    "missText": "你没有去补考，挂科记录留了下来。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W2-02",
+    "semesterId": "s2",
+    "startWeek": 3,
+    "endWeek": 4,
+    "title": "转专业申请",
+    "group": "G-B",
+    "description": "一次只能申请一个专业，错过不再补。",
+    "baseInfo": 2,
+    "requires": {
+      "metric": "gpa",
+      "gte": 3
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "转专业申请。具体条件不清楚。",
+      "2": "转专业申请。你知道大概的时间、条件和后果。",
+      "3": "转专业申请。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "flags": {
+        "transferApplied": true
+      }
+    },
+    "missEffects": {
+      "selfTrust": -2,
+      "flags": {
+        "transferMissed": true
+      }
+    },
+    "missText": "转专业申请截止，你没有提交。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W2-03",
+    "semesterId": "s2",
+    "startWeek": 6,
+    "endWeek": 6,
+    "title": "四级冲刺班",
+    "group": "G-C",
+    "description": "校外的短期班，价格不便宜。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "四级冲刺班。具体条件不清楚。",
+      "2": "四级冲刺班。你知道大概的时间、条件和后果。",
+      "3": "四级冲刺班。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": -200,
+      "english": 8,
+      "pressure": 1
+    },
+    "missEffects": {},
+    "missText": "你略过了冲刺班。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W2-04",
+    "semesterId": "s2",
+    "startWeek": 10,
+    "endWeek": 12,
+    "title": "社团留任",
+    "group": "G-B",
+    "description": "社团希望你留下来带下一届。",
+    "baseInfo": 1,
+    "requires": {
+      "flag": "club"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "社团留任。具体条件不清楚。",
+      "2": "社团留任。你知道大概的时间、条件和后果。",
+      "3": "社团留任。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "flags": {
+        "clubLeader": true
+      },
+      "counter": {
+        "leadership": 1
+      },
+      "rel": {
+        "zhou": 4
+      }
+    },
+    "missEffects": {
+      "rel": {
+        "zhou": -2
+      }
+    },
+    "missText": "你没有留任，社团渐渐只剩群消息。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W2-05",
+    "semesterId": "s2",
+    "startWeek": 13,
+    "endWeek": 13,
+    "title": "暑期实践报名",
+    "group": "G-D",
+    "description": "支教、调研、返家乡，选一个。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "暑期实践报名。具体条件不清楚。",
+      "2": "暑期实践报名。你知道大概的时间、条件和后果。",
+      "3": "暑期实践报名。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": -2,
+      "flags": {
+        "summerPlan": true
+      },
+      "experience": [
+        {
+          "id": "volunteer_summer",
+          "level": 1,
+          "weeks": 3
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -1
+    },
+    "missText": "暑假你没有报名任何实践。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W2-06",
+    "semesterId": "s2",
+    "startWeek": 13,
+    "endWeek": 13,
+    "title": "小学期项目",
+    "group": "G-E",
+    "description": "老师说可以带两个本科生做小项目。",
+    "baseInfo": 0,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "小学期项目。具体条件不清楚。",
+      "2": "小学期项目。你知道大概的时间、条件和后果。",
+      "3": "小学期项目。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "study": 5,
+      "energy": -5,
+      "counter": {
+        "research": 1
+      },
+      "flags": {
+        "summerSchool": true
+      },
+      "experience": [
+        {
+          "id": "lab_assistant",
+          "level": 1,
+          "weeks": 4
+        }
+      ]
+    },
+    "missEffects": {},
+    "missText": "小学期结束，你只是听说有人做了项目。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W3-01",
+    "semesterId": "s3",
+    "startWeek": 1,
+    "endWeek": 2,
+    "title": "专业分流",
+    "group": "G-B",
+    "description": "大类招生后的方向选择。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "专业分流。具体条件不清楚。",
+      "2": "专业分流。你知道大概的时间、条件和后果。",
+      "3": "专业分流。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 2,
+      "flags": {
+        "majorChosen": true
+      }
+    },
+    "missEffects": {
+      "pressure": 3,
+      "flags": {
+        "majorDefault": true
+      }
+    },
+    "missText": "你没有提交方向志愿，被分到了默认方向。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W3-02",
+    "semesterId": "s3",
+    "startWeek": 4,
+    "endWeek": 6,
+    "title": "大创组队",
+    "group": "G-E",
+    "description": "找队友、找导师、写申报书。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "大创组队。具体条件不清楚。",
+      "2": "大创组队。你知道大概的时间、条件和后果。",
+      "3": "大创组队。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "counter": {
+        "research": 1
+      },
+      "flags": {
+        "innovation": true
+      },
+      "experience": [
+        {
+          "id": "innovation_project",
+          "level": 1,
+          "weeks": 8
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -2
+    },
+    "missText": "大创组队截止，你没有加入任何队。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W3-03",
+    "semesterId": "s3",
+    "startWeek": 6,
+    "endWeek": 8,
+    "title": "竞赛报名",
+    "group": "G-E",
+    "description": "数学建模、程序设计、电子设计。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "竞赛报名。具体条件不清楚。",
+      "2": "竞赛报名。你知道大概的时间、条件和后果。",
+      "3": "竞赛报名。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 2,
+      "energy": -3,
+      "counter": {
+        "competition": 1
+      },
+      "flags": {
+        "competition": true
+      },
+      "experience": [
+        {
+          "id": "competition_general",
+          "level": 1,
+          "weeks": 6
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -1
+    },
+    "missText": "竞赛报名结束，你今年没有参赛。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W3-04",
+    "semesterId": "s3",
+    "startWeek": 8,
+    "endWeek": 8,
+    "title": "CET-6 报名",
+    "group": "G-C",
+    "description": "六级报名窗口只有几天。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "CET-6 报名。具体条件不清楚。",
+      "2": "CET-6 报名。你知道大概的时间、条件和后果。",
+      "3": "CET-6 报名。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": -30,
+      "flags": {
+        "cet6Registered": true
+      }
+    },
+    "missEffects": {
+      "selfTrust": -1
+    },
+    "missText": "你错过了六级报名。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W3-05",
+    "semesterId": "s3",
+    "startWeek": 12,
+    "endWeek": 12,
+    "title": "寒假安排",
+    "group": "G-D",
+    "description": "竞赛集训、回家、还是准备实习。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "寒假安排。具体条件不清楚。",
+      "2": "寒假安排。你知道大概的时间、条件和后果。",
+      "3": "寒假安排。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": 5,
+      "pressure": -2,
+      "flags": {
+        "winterPlanned": true
+      }
+    },
+    "missEffects": {
+      "pressure": 2
+    },
+    "missText": "寒假很快过去了。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W3-06",
+    "semesterId": "s3",
+    "startWeek": 13,
+    "endWeek": 13,
+    "title": "实验室开放日",
+    "group": "G-E",
+    "description": "实验室开放参观，可以当面找老师。",
+    "baseInfo": 0,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "实验室开放日。具体条件不清楚。",
+      "2": "实验室开放日。你知道大概的时间、条件和后果。",
+      "3": "实验室开放日。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "counter": {
+        "research": 1
+      },
+      "flags": {
+        "lab": true
+      },
+      "experience": [
+        {
+          "id": "lab_assistant",
+          "level": 1,
+          "weeks": 8
+        }
+      ]
+    },
+    "missEffects": {},
+    "missText": "你听说实验室开放过，但已经结束了。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W4-01",
+    "semesterId": "s4",
+    "startWeek": 1,
+    "endWeek": 3,
+    "title": "大创立项",
+    "group": "G-E",
+    "description": "申报书过了初审，要准备答辩。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "innovation"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "大创立项。具体条件不清楚。",
+      "2": "大创立项。你知道大概的时间、条件和后果。",
+      "3": "大创立项。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "flags": {
+        "innovationApproved": true
+      },
+      "experience": [
+        {
+          "id": "innovation_project",
+          "level": 2,
+          "weeks": 12
+        }
+      ]
+    },
+    "missEffects": {
+      "flags": {
+        "innovationFailed": true
+      }
+    },
+    "missText": "立项答辩没有通过。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W4-02",
+    "semesterId": "s4",
+    "startWeek": 3,
+    "endWeek": 6,
+    "title": "暑期实习投递",
+    "group": "G-F",
+    "description": "第一批暑期实习开始收简历。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "暑期实习投递。具体条件不清楚。",
+      "2": "暑期实习投递。你知道大概的时间、条件和后果。",
+      "3": "暑期实习投递。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": -100,
+      "pressure": 2,
+      "flags": {
+        "internshipApplied": true
+      },
+      "counter": {
+        "internshipCount": 1
+      },
+      "experience": [
+        {
+          "id": "internship_summer",
+          "level": 1,
+          "weeks": 8
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -2
+    },
+    "missText": "你没有投暑期实习，简历空了一截。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W4-03",
+    "semesterId": "s4",
+    "startWeek": 8,
+    "endWeek": 10,
+    "title": "社团换届",
+    "group": "G-B",
+    "description": "负责人换届，陈舒涵问你有没有兴趣。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "club"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "社团换届。具体条件不清楚。",
+      "2": "社团换届。你知道大概的时间、条件和后果。",
+      "3": "社团换届。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "flags": {
+        "orgLeader": true
+      },
+      "counter": {
+        "leadership": 1
+      },
+      "rel": {
+        "zhou": 3
+      }
+    },
+    "missEffects": {},
+    "missText": "你继续做一个普通成员。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W4-04",
+    "semesterId": "s4",
+    "startWeek": 12,
+    "endWeek": 12,
+    "title": "暑假安排",
+    "group": "G-D",
+    "description": "实习、竞赛、考研基础、回家。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "暑假安排。具体条件不清楚。",
+      "2": "暑假安排。你知道大概的时间、条件和后果。",
+      "3": "暑假安排。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": 8,
+      "pressure": -3,
+      "flags": {
+        "summerPlanned": true
+      }
+    },
+    "missEffects": {
+      "pressure": 2
+    },
+    "missText": "暑假没有计划，转眼就结束了。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W4-05",
+    "semesterId": "s4",
+    "startWeek": 13,
+    "endWeek": 13,
+    "title": "大创中期",
+    "group": "G-E",
+    "description": "项目要交中期材料。",
+    "baseInfo": 0,
+    "requires": {
+      "flag": "innovationApproved"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "大创中期。具体条件不清楚。",
+      "2": "大创中期。你知道大概的时间、条件和后果。",
+      "3": "大创中期。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "counter": {
+        "research": 1
+      },
+      "experience": [
+        {
+          "id": "innovation_project",
+          "level": 2,
+          "weeks": 12
+        }
+      ]
+    },
+    "missEffects": {
+      "pressure": 3
+    },
+    "missText": "你没有参加大创中期检查。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W4-06",
+    "semesterId": "s4",
+    "startWeek": 13,
+    "endWeek": 14,
+    "title": "实习二轮",
+    "group": "G-F",
+    "description": "有公司补招暑期实习生。",
+    "baseInfo": 1,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "实习二轮。具体条件不清楚。",
+      "2": "实习二轮。你知道大概的时间、条件和后果。",
+      "3": "实习二轮。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": 800,
+      "energy": -6,
+      "counter": {
+        "internshipCount": 1
+      },
+      "experience": [
+        {
+          "id": "internship_summer",
+          "level": 1,
+          "weeks": 6
+        }
+      ]
+    },
+    "missEffects": {},
+    "missText": "补招结束，你错过了。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W5-01",
+    "semesterId": "s5",
+    "startWeek": 1,
+    "endWeek": 3,
+    "title": "保研信息收集",
+    "group": "G-G",
+    "description": "夏令营定位、往年名额、院校偏好。",
+    "baseInfo": 2,
+    "requires": {
+      "metric": "gpa",
+      "gte": 3.2
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "保研信息收集。具体条件不清楚。",
+      "2": "保研信息收集。你知道大概的时间、条件和后果。",
+      "3": "保研信息收集。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "flags": {
+        "baoyanPrep": true
+      },
+      "counter": {
+        "info": 1
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "baoyanInfoMissed": true
+      }
+    },
+    "missText": "你没有系统收集保研信息。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W5-02",
+    "semesterId": "s5",
+    "startWeek": 1,
+    "endWeek": 4,
+    "title": "进实验室",
+    "group": "G-E",
+    "description": "给老师发邮件，争取一个工位。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "进实验室。具体条件不清楚。",
+      "2": "进实验室。你知道大概的时间、条件和后果。",
+      "3": "进实验室。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "flags": {
+        "lab": true
+      },
+      "counter": {
+        "research": 1
+      },
+      "experience": [
+        {
+          "id": "lab_assistant",
+          "level": 2,
+          "weeks": 12
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -1
+    },
+    "missText": "你最终没有进实验室。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W5-03",
+    "semesterId": "s5",
+    "startWeek": 1,
+    "endWeek": 3,
+    "title": "秋招提前批",
+    "group": "G-F",
+    "description": "有实习经历的人先下场。",
+    "baseInfo": 2,
+    "requires": {
+      "metric": "counter.internshipCount",
+      "gte": 1
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "秋招提前批。具体条件不清楚。",
+      "2": "秋招提前批。你知道大概的时间、条件和后果。",
+      "3": "秋招提前批。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "counter": {
+        "offers": 1
+      },
+      "flags": {
+        "jobSearch": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "earlyJobMissed": true
+      }
+    },
+    "missText": "提前批结束，你还没有投简历。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W5-04",
+    "semesterId": "s5",
+    "startWeek": 5,
+    "endWeek": 8,
+    "title": "秋招正式批",
+    "group": "G-F",
+    "description": "正式批岗位最多，也最卷。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "秋招正式批。具体条件不清楚。",
+      "2": "秋招正式批。你知道大概的时间、条件和后果。",
+      "3": "秋招正式批。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "counter": {
+        "offers": 1
+      },
+      "flags": {
+        "jobSearch": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "autumnJobMissed": true
+      }
+    },
+    "missText": "秋招正式批结束，你没有拿到 offer。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W5-05",
+    "semesterId": "s5",
+    "startWeek": 6,
+    "endWeek": 10,
+    "title": "考研择校 / 报名",
+    "group": "G-H",
+    "description": "定学校、定专业、交报名费。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "考研择校 / 报名。具体条件不清楚。",
+      "2": "考研择校 / 报名。你知道大概的时间、条件和后果。",
+      "3": "考研择校 / 报名。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": -200,
+      "pressure": 3,
+      "flags": {
+        "kaoyanRegistered": true
+      },
+      "counter": {
+        "kaoyanProgress": 20
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "kaoyanMissed": true
+      }
+    },
+    "missText": "考研报名截止，你没有报名。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W5-06",
+    "semesterId": "s5",
+    "startWeek": 12,
+    "endWeek": 12,
+    "title": "寒假安排",
+    "group": "G-D",
+    "description": "夏令营材料、考研强化、实习。",
+    "baseInfo": 0,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "寒假安排。具体条件不清楚。",
+      "2": "寒假安排。你知道大概的时间、条件和后果。",
+      "3": "寒假安排。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": 5,
+      "pressure": -2,
+      "counter": {
+        "kaoyanProgress": 10
+      }
+    },
+    "missEffects": {
+      "pressure": 2
+    },
+    "missText": "寒假没有推进任何路线。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W6-01",
+    "semesterId": "s6",
+    "startWeek": 1,
+    "endWeek": 4,
+    "title": "夏令营申请",
+    "group": "G-G",
+    "description": "投材料、等入营、准备面试。",
+    "baseInfo": 2,
+    "requires": {
+      "metric": "gpa",
+      "gte": 3.4
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "夏令营申请。具体条件不清楚。",
+      "2": "夏令营申请。你知道大概的时间、条件和后果。",
+      "3": "夏令营申请。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "flags": {
+        "summerCampApplied": true
+      },
+      "pressure": 3
+    },
+    "missEffects": {
+      "flags": {
+        "summerCampMissed": true
+      }
+    },
+    "missText": "夏令营申请截止，你没有投。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W6-02",
+    "semesterId": "s6",
+    "startWeek": 6,
+    "endWeek": 8,
+    "title": "夏令营入营",
+    "group": "G-G",
+    "description": "拿到入营资格后，还要争取优秀营员。",
+    "baseInfo": 3,
+    "requires": {
+      "flag": "summerCampApplied"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "夏令营入营。具体条件不清楚。",
+      "2": "夏令营入营。你知道大概的时间、条件和后果。",
+      "3": "夏令营入营。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "counter": {
+        "summerCampOffer": 1
+      },
+      "experience": [
+        {
+          "id": "summer_camp",
+          "level": 2,
+          "weeks": 2
+        }
+      ]
+    },
+    "missEffects": {
+      "selfTrust": -3
+    },
+    "missText": "你没有拿到优秀营员。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W6-03",
+    "semesterId": "s6",
+    "startWeek": 10,
+    "endWeek": 12,
+    "title": "预推免",
+    "group": "G-G",
+    "description": "最后一次保研上岸机会。",
+    "baseInfo": 3,
+    "requires": {
+      "all": [
+        {
+          "metric": "gpa",
+          "gte": 3.2
+        },
+        {
+          "metric": "failedCount",
+          "lte": 0
+        }
+      ]
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "预推免。具体条件不清楚。",
+      "2": "预推免。你知道大概的时间、条件和后果。",
+      "3": "预推免。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 5,
+      "flags": {
+        "baoyan": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "baoyanFailed": true
+      }
+    },
+    "missText": "预推免结束，你没有拿到资格。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W6-04",
+    "semesterId": "s6",
+    "startWeek": 13,
+    "endWeek": 13,
+    "title": "推免系统填报",
+    "group": "G-L",
+    "description": "系统一开，名额很快会没。",
+    "baseInfo": 3,
+    "requires": {
+      "all": [
+        {
+          "flag": "baoyan"
+        },
+        {
+          "metric": "gpa",
+          "gte": 3.2
+        },
+        {
+          "metric": "failedCount",
+          "lte": 0
+        }
+      ]
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "推免系统填报。具体条件不清楚。",
+      "2": "推免系统填报。你知道大概的时间、条件和后果。",
+      "3": "推免系统填报。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "flags": {
+        "baoyanFinal": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "baoyanFailed": true
+      }
+    },
+    "missText": "你没有在系统里确认。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W6-05",
+    "semesterId": "s6",
+    "startWeek": 1,
+    "endWeek": 8,
+    "title": "考研强化",
+    "group": "G-H",
+    "description": "暑假是考研拉开差距的时候。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "kaoyanRegistered"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "考研强化。具体条件不清楚。",
+      "2": "考研强化。你知道大概的时间、条件和后果。",
+      "3": "考研强化。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "study": 6,
+      "energy": -6,
+      "pressure": 4,
+      "counter": {
+        "kaoyanProgress": 30
+      }
+    },
+    "missEffects": {
+      "counter": {
+        "kaoyanProgress": -10
+      }
+    },
+    "missText": "考研强化期你没有跟上。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W6-06",
+    "semesterId": "s6",
+    "startWeek": 13,
+    "endWeek": 14,
+    "title": "暑期实习二轮",
+    "group": "G-F",
+    "description": "为秋招补一段实习。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "暑期实习二轮。具体条件不清楚。",
+      "2": "暑期实习二轮。你知道大概的时间、条件和后果。",
+      "3": "暑期实习二轮。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "money": 1000,
+      "energy": -7,
+      "counter": {
+        "internshipCount": 1
+      },
+      "experience": [
+        {
+          "id": "internship_summer",
+          "level": 2,
+          "weeks": 8
+        }
+      ]
+    },
+    "missEffects": {},
+    "missText": "暑期实习二轮结束。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W7-01",
+    "semesterId": "s7",
+    "startWeek": 1,
+    "endWeek": 2,
+    "title": "推免确认",
+    "group": "G-G",
+    "description": "确认待录取，还是放弃去考。",
+    "baseInfo": 3,
+    "requires": {
+      "all": [
+        {
+          "flag": "baoyanFinal"
+        },
+        {
+          "metric": "gpa",
+          "gte": 3.2
+        },
+        {
+          "metric": "failedCount",
+          "lte": 0
+        }
+      ]
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "推免确认。具体条件不清楚。",
+      "2": "推免确认。你知道大概的时间、条件和后果。",
+      "3": "推免确认。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": -3,
+      "flags": {
+        "baoyan": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "baoyanFailed": true
+      }
+    },
+    "missText": "推免确认过期，资格作废。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W7-02",
+    "semesterId": "s7",
+    "startWeek": 2,
+    "endWeek": 6,
+    "title": "秋招正式批",
+    "group": "G-F",
+    "description": "最后一轮大规模校招。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "秋招正式批。具体条件不清楚。",
+      "2": "秋招正式批。你知道大概的时间、条件和后果。",
+      "3": "秋招正式批。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "counter": {
+        "offers": 1
+      },
+      "flags": {
+        "jobSearch": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "autumnJobMissed": true
+      }
+    },
+    "missText": "秋招正式批结束，你没有投。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W7-03",
+    "semesterId": "s7",
+    "startWeek": 6,
+    "endWeek": 6,
+    "title": "考研报名确认",
+    "group": "G-H",
+    "description": "确认报考信息，不能反悔。",
+    "baseInfo": 2,
+    "requires": {
+      "metric": "counter.kaoyanProgress",
+      "gte": 30
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "考研报名确认。具体条件不清楚。",
+      "2": "考研报名确认。你知道大概的时间、条件和后果。",
+      "3": "考研报名确认。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "flags": {
+        "kaoyanRegistered": true
+      },
+      "pressure": 2
+    },
+    "missEffects": {
+      "flags": {
+        "kaoyanMissed": true
+      }
+    },
+    "missText": "你没有完成考研报名确认。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W7-04",
+    "semesterId": "s7",
+    "startWeek": 12,
+    "endWeek": 12,
+    "title": "考研初试",
+    "group": "G-H",
+    "description": "两天四门，考场在城另一头。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "kaoyanRegistered"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "考研初试。具体条件不清楚。",
+      "2": "考研初试。你知道大概的时间、条件和后果。",
+      "3": "考研初试。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 8,
+      "energy": -8,
+      "flags": {
+        "kaoyanTaken": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "kaoyanMissed": true
+      }
+    },
+    "missText": "你没有走进考场。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W7-05",
+    "semesterId": "s7",
+    "startWeek": 10,
+    "endWeek": 13,
+    "title": "毕设开题",
+    "group": "G-I",
+    "description": "选题、开题报告、导师签字。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "毕设开题。具体条件不清楚。",
+      "2": "毕设开题。你知道大概的时间、条件和后果。",
+      "3": "毕设开题。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "flags": {
+        "proposal": true
+      },
+      "experience": [
+        {
+          "id": "thesis_project",
+          "level": 1,
+          "weeks": 8
+        }
+      ]
+    },
+    "missEffects": {
+      "flags": {
+        "proposalFailed": true
+      }
+    },
+    "missText": "开题没有通过。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W7-06",
+    "semesterId": "s7",
+    "startWeek": 14,
+    "endWeek": 14,
+    "title": "寒假：复试 / 春招准备",
+    "group": "G-D",
+    "description": "等成绩，还是先找退路。",
+    "baseInfo": 0,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "寒假：复试 / 春招准备。具体条件不清楚。",
+      "2": "寒假：复试 / 春招准备。你知道大概的时间、条件和后果。",
+      "3": "寒假：复试 / 春招准备。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "energy": 5,
+      "pressure": -2,
+      "counter": {
+        "kaoyanProgress": 10,
+        "offers": 0
+      }
+    },
+    "missEffects": {
+      "pressure": 2
+    },
+    "missText": "这个寒假你没有做任何准备。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W8-01",
+    "semesterId": "s8",
+    "startWeek": 2,
+    "endWeek": 4,
+    "title": "考研复试",
+    "group": "G-H",
+    "description": "过线之后还有面试。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "kaoyanTaken"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "考研复试。具体条件不清楚。",
+      "2": "考研复试。你知道大概的时间、条件和后果。",
+      "3": "考研复试。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 4,
+      "flags": {
+        "kaoyanInterview": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "kaoyanFail": true
+      }
+    },
+    "missText": "你没有参加复试。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W8-02",
+    "semesterId": "s8",
+    "startWeek": 5,
+    "endWeek": 7,
+    "title": "调剂",
+    "group": "G-H",
+    "description": "一志愿没上，还有调剂系统。",
+    "baseInfo": 3,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "调剂。具体条件不清楚。",
+      "2": "调剂。你知道大概的时间、条件和后果。",
+      "3": "调剂。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "flags": {
+        "kaoyanAdjust": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "kaoyanFail": true
+      }
+    },
+    "missText": "调剂系统关闭，你没有填。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W8-03",
+    "semesterId": "s8",
+    "startWeek": 3,
+    "endWeek": 8,
+    "title": "春招",
+    "group": "G-F",
+    "description": "最后一批校招岗位。",
+    "baseInfo": 2,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "春招。具体条件不清楚。",
+      "2": "春招。你知道大概的时间、条件和后果。",
+      "3": "春招。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "pressure": 3,
+      "counter": {
+        "offers": 1
+      },
+      "flags": {
+        "jobSearch": true,
+        "springJob": true
+      }
+    },
+    "missEffects": {
+      "flags": {
+        "jobNone": true
+      }
+    },
+    "missText": "春招结束，你仍然没有 offer。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W8-04",
+    "semesterId": "s8",
+    "startWeek": 6,
+    "endWeek": 8,
+    "title": "毕设中期",
+    "group": "G-I",
+    "description": "中期检查，决定能不能按期答辩。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "proposal"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "毕设中期。具体条件不清楚。",
+      "2": "毕设中期。你知道大概的时间、条件和后果。",
+      "3": "毕设中期。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "flags": {
+        "thesisMidterm": true
+      },
+      "pressure": 3
+    },
+    "missEffects": {
+      "flags": {
+        "thesisFail": true
+      }
+    },
+    "missText": "中期检查没有通过。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W8-05",
+    "semesterId": "s8",
+    "startWeek": 10,
+    "endWeek": 13,
+    "title": "查重 / 答辩",
+    "group": "G-K",
+    "description": "最后一道门。",
+    "baseInfo": 2,
+    "requires": {
+      "flag": "thesisMidterm"
+    },
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "查重 / 答辩。具体条件不清楚。",
+      "2": "查重 / 答辩。你知道大概的时间、条件和后果。",
+      "3": "查重 / 答辩。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "flags": {
+        "thesisPass": true
+      },
+      "pressure": 4
+    },
+    "missEffects": {
+      "flags": {
+        "thesisFail": true
+      }
+    },
+    "missText": "答辩没有通过。",
+    "visibleWhenLocked": false
+  },
+  {
+    "id": "W8-06",
+    "semesterId": "s8",
+    "startWeek": 14,
+    "endWeek": 14,
+    "title": "毕业去向",
+    "group": "G-J",
+    "description": "入职、二战、gap、回家。",
+    "baseInfo": 0,
+    "infoText": {
+      "0": "最近好像有事，但你还没打听清楚。",
+      "1": "毕业去向。具体条件不清楚。",
+      "2": "毕业去向。你知道大概的时间、条件和后果。",
+      "3": "毕业去向。你连名额、偏好和往年数据都打听清楚了。"
+    },
+    "effects": {
+      "flags": {
+        "destinationChosen": true
+      },
+      "pressure": -3
+    },
+    "missEffects": {
+      "pressure": 3
+    },
+    "missText": "毕业去向表空着，你还没想好。",
+    "visibleWhenLocked": false
+  }
+]

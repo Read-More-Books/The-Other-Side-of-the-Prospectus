@@ -1,0 +1,13 @@
+FLIPSIDE DISPLAY — custom typeface
+Copyright (c) 2026 DMGAME. All rights reserved.
+
+Original vector glyphs created for Flipside (The Other Side of the Prospectus),
+including the FLIPSIDE wordmark, the Latin alphabet, figures, punctuation and the
+six Chinese title glyphs 大 学 四 年 江 州.
+
+The font files may be used, embedded, reproduced and redistributed as part of the
+Flipside game, its builds, documentation and promotional materials. Redistribution
+of the typeface as a standalone font product, or modification and resale of the
+glyph outlines, requires written permission from the project owner.
+
+The typeface is an original work; no third-party outline data was used.

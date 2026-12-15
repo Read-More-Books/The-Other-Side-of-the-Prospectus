@@ -1,0 +1,28 @@
+# ============ 依赖与构建产物 ============
+node_modules/
+dist/
+dist-electron/
+release/
+构建输出/
+*.log
+Thumbs.db
+.DS_Store
+
+# ============ 体积过大的非源码目录 ============
+素材/
+旧版本/
+临时/
+_workspace/
+
+# ============ 大体积二进制 ============
+*.blend
+*.blend1
+*.exe
+*.pak
+*.pdb
+
+# ============ 大 PNG 过程截图（prototype/shots 内约 2~3MB/张） ============
+源码/prototype/shots/
+
+# ============ IDE 本地配置 ============
+.trae/

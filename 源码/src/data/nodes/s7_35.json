@@ -1,0 +1,18 @@
+{
+  "id": "evt.node.s7_03",
+  "x_nodeName": "毕设中期检查",
+  "semester": "s7",
+  "elapsedWeeks": 7,
+  "planSlots": 2,
+  "events": {
+    "node": "E6-03",
+    "relation": "E6-07",
+    "encounter": null
+  },
+  "x_window": "win.s7_35",
+  "sceneId": "office",
+  "facts": [],
+  "fallbackText": "毕设中期检查：老师翻到目录那页，问你这一章什么时候补。",
+  "status": "active",
+  "nodeOrdinal": 2
+}

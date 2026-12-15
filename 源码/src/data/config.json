@@ -1,0 +1,146 @@
+{
+  "timeMode": "weeks",
+  "cohortSize": 120,
+  "classSize": 30,
+  "initialStats": {
+    "energy": 74,
+    "pressure": 0,
+    "focus": 58,
+    "selfTrust": 45,
+    "boundary": 42,
+    "money": 2000,
+    "fame": 0,
+    "sleepDebt": 0
+  },
+  "initialRelations": {
+    "chen": 15,
+    "zhao": 15,
+    "lin": 15,
+    "su": 10,
+    "ke": 10,
+    "he": 10,
+    "zhou": 10,
+    "xiaoman": 10,
+    "mentor": 10,
+    "teacher": 10,
+    "family": 60,
+    "mom": 55,
+    "dad": 55,
+    "lover": 25,
+    "laok": 30
+  },
+  "loverNames": [
+    "沈知夏",
+    "江叙"
+  ],
+  "baseline": {
+    "pressureBase": 1,
+    "pressureSleepDebt": 1,
+    "sleepDebtDanger": 3,
+    "energyRecover": 5,
+    "focusBase": 1.5,
+    "focusSleepDebt": 1
+  },
+  "money": {
+    "initial": 2000,
+    "monthlyRemittance": 1500,
+    "monthEveryWeeks": 4,
+    "networkFee": 50,
+    "waterFee": 20,
+    "homeTicket": 600,
+    "mealPrice": 15,
+    "mealsPerDay": 3,
+    "daysPerWeek": 7,
+    "scholarship": {
+      "first": 1000,
+      "second": 800,
+      "third": 500,
+      "firstPct": 0.05,
+      "secondPct": 0.1,
+      "thirdPct": 0.2
+    },
+    "partTime": {
+      "clean": 100,
+      "flyer": 150,
+      "tutorMonthly": 1000,
+      "tutorSessions": 4
+    }
+  },
+  "makeup": {
+    "passBonus": 10,
+    "passScore": 60,
+    "retakePressure": 4,
+    "passPressure": -2,
+    "deferredAutoPass": true
+  },
+  "autoSlot": {
+    "pressure": 1,
+    "focus": -1,
+    "study": 2
+  },
+  "windowGroupLimits": {
+    "G-A": 2,
+    "G-B": 2,
+    "G-C": 3,
+    "G-D": 2,
+    "G-E": 2,
+    "G-F": 2,
+    "G-G": 1,
+    "G-H": 1,
+    "G-I": 1,
+    "G-J": 1,
+    "G-K": 1,
+    "G-L": 1
+  },
+  "highPressureThreshold": 60,
+  "newGamePlus": {
+    "trustBonusPerEnding": 1,
+    "maxBonus": 10,
+    "money": 500
+  },
+  "relationships": {
+    "friendTiers": {
+      "study": 20,
+      "outing": 30,
+      "answer": 50,
+      "proxy": 80,
+      "best": 100
+    },
+    "loveTiers": {
+      "meal": 20,
+      "shopping": 30,
+      "gift": 50,
+      "date": 80,
+      "confess": 80
+    },
+    "bestFriend": {
+      "dismissFame": -15,
+      "dismissFriendPct": 0.4
+    },
+    "confess": {
+      "successLove": 100,
+      "successTrust": 50,
+      "failPressure": 6
+    },
+    "loan": {
+      "friendMax": 500,
+      "crushMax": 300,
+      "dueWeeks": 4,
+      "overdueFame": -20,
+      "friendLossPct": 0.5,
+      "loveLossPct": 0.5,
+      "minFame": -20
+    },
+    "analyze": {
+      "perWeek": 2
+    }
+  },
+  "content": {
+    "semesters": 8,
+    "windows": 48,
+    "ledgerEntries": 27,
+    "endings": 22,
+    "plans": 19
+  },
+  "gpaSlope": 1
+}

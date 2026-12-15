@@ -1,0 +1,2705 @@
+{
+  "kernel": "tests/helpers.ts simulate()",
+  "timeMode": "nodes",
+  "attempts": 288,
+  "distribution": {
+    "大厂 offer": 16,
+    "普通 offer": 44,
+    "一志愿上岸": 96,
+    "考公上岸": 64,
+    "毕业待业": 34,
+    "出国": 32,
+    "社团负责人": 2
+  },
+  "byMode": {
+    "safe": {
+      "大厂 offer": 16,
+      "普通 offer": 14,
+      "毕业待业": 2
+    },
+    "stake": {
+      "一志愿上岸": 32
+    },
+    "relational": {
+      "普通 offer": 30,
+      "社团负责人": 2
+    },
+    "flat": {
+      "一志愿上岸": 32
+    },
+    "club": {
+      "考公上岸": 32
+    },
+    "job": {
+      "毕业待业": 32
+    },
+    "kaoyan": {
+      "一志愿上岸": 32
+    },
+    "abroad": {
+      "出国": 32
+    },
+    "civil": {
+      "考公上岸": 32
+    }
+  },
+  "examples": [
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 4,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "社团负责人",
+      "offers": 0,
+      "maxAffection": 36.750000000000206
+    }
+  ],
+  "results": [
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 4,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 4,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 4,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 4,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1001,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 4,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 4,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1001,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1001,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1001,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1008,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1008,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1008,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1008,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1015,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1015,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1015,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1015,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 3,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "大厂 offer",
+      "offers": 2,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "safe",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "stake",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 57.299999999999955
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 2,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "普通 offer",
+      "offers": 1,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "社团负责人",
+      "offers": 0,
+      "maxAffection": 36.750000000000206
+    },
+    {
+      "seed": 1022,
+      "mode": "relational",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "社团负责人",
+      "offers": 0,
+      "maxAffection": 97.74999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 3,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 2,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 21.7500000000002
+    },
+    {
+      "seed": 1022,
+      "mode": "flat",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "club",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 0
+    },
+    {
+      "seed": 1022,
+      "mode": "job",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "毕业待业",
+      "offers": 0,
+      "maxAffection": 56.30000000000011
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "一志愿上岸",
+      "offers": 1,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "kaoyan",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "一志愿上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "abroad",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "出国",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 0,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 1,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 2,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "academic",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 21.150000000000198
+    },
+    {
+      "seed": 1022,
+      "mode": "civil",
+      "holiday": 3,
+      "planSet": "social-self",
+      "ending": "考公上岸",
+      "offers": 0,
+      "maxAffection": 97.59999999999991
+    }
+  ]
+}

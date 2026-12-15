@@ -1,0 +1,1153 @@
+/* ============================================================
+   FLIPSIDE · 表现层 v4
+   加载顺序：styles.base.css → styles.design.css → styles.v3.css → styles.v4.css
+
+   v4 只做三件事：
+   1) 把三层语言（SHELL / OP / LIFE）收敛到同一套排版、间距、描边、
+      圆角、动效与状态 token，各层只保留材质与语义色差异。
+   2) 去掉残留的 transform 倾斜、合成斜体、字体 fallback 造成的错位。
+   3) 用 16px 根字号 + 3 档整数断点，保证 1024/1280/1920 与
+      100%–200% 显示缩放下文字始终按整数像素排版。
+
+   不改引擎、数值、数据结构、存档格式。
+   ============================================================ */
+
+/* ---------- 1. 统一 token ---------- */
+
+:root {
+  /* 字号阶梯：全部整数 px，避免半像素/分数像素导致发虚 */
+  --fs-11: 11px;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-15: 15px;
+  --fs-16: 16px;
+  --fs-17: 17px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-22: 22px;
+  --fs-26: 26px;
+  --fs-30: 30px;
+  --fs-34: 34px;
+  --fs-40: 40px;
+  --fs-48: 48px;
+  --fs-56: 56px;
+  --fs-64: 64px;
+
+  /* 行高：UI / 正文 / 标题三档 */
+  --lh-tight: 1.2;
+  --lh-ui: 1.5;
+  --lh-body: 1.7;
+
+  /* 间距阶梯：4 的倍数，三层共用 */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+
+  /* 描边 / 圆角：纸面与监控共用同一组结构尺寸 */
+  --st-1: 1px;
+  --st-2: 2px;
+  --st-3: 3px;
+  --rad-ui: 2px;
+
+  /* 动效：只保留三档，且只动 color/background/border/opacity/transform */
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 280ms;
+  --ease-ui: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  /* 纸张与监控共用的组件别名 */
+  --card-pad-x: var(--sp-4);
+  --card-pad-y: var(--sp-3);
+}
+
+/* 根字号固定 16：文字用整数 px，布局用相对单位；断点只做阶梯变化。 */
+html {
+  font-size: 16px;
+}
+
+/* ---------- 2. 全局文字栅格：禁合成、禁斜体、整数抗锯齿 ---------- */
+
+html,
+body {
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+  text-rendering: auto;
+  font-synthesis: none;
+}
+
+body,
+body * {
+  font-style: normal;
+  font-synthesis: none;
+}
+
+/* 中文正文不再用 em 的浏览器默认斜体（项目里 em 只做提示色） */
+em,
+i {
+  font-style: normal;
+}
+
+/* ---------- 3. 去掉残留的文字倾斜 ---------- */
+
+/* 成绩单/假期/考试页的印章标签 */
+.rp-stamp,
+/* 公告栏弹层的标题、kicker、说明便签 */
+.modal.layer-life h2,
+.modal.layer-life .m-kicker,
+.modal.layer-life .rp-note,
+.modal.layer-life .rel-card,
+.modal.layer-life .rel-card:nth-child(2n),
+.modal.layer-life .rel-card:nth-child(3n),
+/* 回看便签 */
+.backlog-modal .bl-item,
+.backlog-modal .bl-item:nth-child(3n),
+.backlog-modal .bl-item:nth-child(3n + 2),
+/* 标题页骑缝章 */
+.title-inner::after {
+  transform: none !important;
+}
+
+/* 便签上的胶带是图形，不是文字；保留轻微旋转，但不再影响文字层。 */
+.backlog-modal .bl-item::before,
+.modal.layer-life .rel-card::before,
+.modal.layer-life .rel-card:nth-child(3n)::before {
+  pointer-events: none;
+}
+
+/* ---------- 4. 基线 / 行内对齐 ---------- */
+
+/* 所有“标签 + 值 + 单位”的行统一按基线对齐 */
+.t-kicker,
+.rp-kicker,
+.ed-kicker,
+.m-kicker,
+.rel-head,
+.tm,
+.t-endings,
+.uc-line,
+.cp-row,
+.sys-row,
+.rel-bars span,
+.delta,
+.choice-btn .ci,
+.stat-pill,
+.ws {
+  align-items: center;
+}
+
+/* 关系卡三条数值：名称、进度条、数字按同一行中线对齐 */
+.modal.layer-life .rel-bars span {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-1);
+}
+
+.modal.layer-life .rel-bars i {
+  margin-top: 0;
+}
+
+/* 小标签与正文混排时，不再靠 vertical-align 猜基线 */
+.tm-no,
+.tm-meta,
+.pc-no,
+.pc-tag,
+.badge,
+.auto-badge,
+.warn-badge,
+.rp-box .k,
+.ed-stats .k,
+.le-type {
+  vertical-align: middle;
+}
+
+/* ---------- 5. 字号阶梯落到组件 ---------- */
+
+/* 5.1 SHELL · 标题页 */
+.t-title,
+.t-title-en {
+  font-size: var(--fs-48);
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+}
+
+.t-kicker,
+.t-sub,
+.t-meta,
+.t-side-text,
+.t-endings,
+.t-status {
+  font-size: var(--fs-11);
+}
+
+.t-note {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+
+.tm {
+  font-size: var(--fs-14);
+  line-height: var(--lh-ui);
+}
+
+.tm-no,
+.tm-meta {
+  font-size: var(--fs-11);
+}
+
+/* 5.2 SHELL · 文档页（成绩单 / 假期 / 考试 / 结局） */
+.rp-title {
+  font-size: var(--fs-30);
+  line-height: var(--lh-tight);
+}
+
+.rp-kicker,
+.rp-stamp,
+.rp-sub,
+.rp-box .k,
+.rp-note,
+.ho-desc,
+.cp-row,
+.cps-label {
+  font-size: var(--fs-12);
+}
+
+.rp-box .v {
+  font-size: var(--fs-22);
+}
+
+.rp-box .v.small-v,
+.ho-title {
+  font-size: var(--fs-14);
+}
+
+.exam-table th,
+.exam-table td,
+.exam-table td:first-child {
+  font-size: var(--fs-13);
+}
+
+.ed-title {
+  font-size: var(--fs-40);
+  line-height: var(--lh-tight);
+}
+
+.ed-kicker,
+.ed-sub {
+  font-size: var(--fs-11);
+}
+
+.ed-body {
+  font-size: var(--fs-16);
+  line-height: var(--lh-body);
+}
+
+.ed-giveup h3,
+.ed-stats .k {
+  font-size: var(--fs-12);
+}
+
+.ed-giveup li {
+  font-size: var(--fs-13);
+  line-height: var(--lh-body);
+}
+
+.ed-stats b {
+  font-size: var(--fs-18);
+}
+
+.cp-score .cps-num {
+  font-size: var(--fs-56);
+}
+
+/* 5.3 OP · 周计划 / 事件 / 结果 */
+.plan-head h2 {
+  font-size: var(--fs-22);
+  line-height: var(--lh-tight);
+}
+
+.ph-sub,
+.plan-count span,
+.plan-foot .hint,
+.week-tip,
+.mini-course,
+.person,
+.wi-desc,
+.id-grid small {
+  font-size: var(--fs-12);
+  line-height: var(--lh-ui);
+}
+
+.plan-section > span {
+  font-size: var(--fs-13);
+}
+
+.plan-section,
+.plan-section em,
+.plan-count small,
+.plan-count span,
+.plan-legend,
+.pc-no,
+.pc-tag,
+.pc-eff,
+.pc-eff em,
+.pc-lock,
+.wi-info,
+.id-photo-tag,
+.id-grid,
+.id-row,
+.sk,
+.sp-name,
+.sp-sub,
+.tb-tool,
+.next-hint,
+.ev-head,
+.ev-week,
+.ev-meta {
+  font-size: var(--fs-11);
+}
+
+.pc-name {
+  font-size: var(--fs-14);
+}
+
+.pc-desc {
+  font-size: var(--fs-12);
+  line-height: 1.5;
+}
+
+.ev-title {
+  font-size: var(--fs-18);
+}
+
+.speaker {
+  font-size: var(--fs-16);
+}
+
+.line-txt {
+  font-size: var(--fs-17);
+  line-height: var(--lh-body);
+}
+
+.choice-btn {
+  font-size: var(--fs-14);
+  line-height: var(--lh-ui);
+}
+
+.result-body {
+  font-size: var(--fs-14);
+  line-height: var(--lh-body);
+}
+
+.modal h2,
+.m-title {
+  font-size: var(--fs-22);
+  line-height: var(--lh-tight);
+}
+
+.m-kicker,
+.m-sub,
+.m-note,
+.m-help,
+.feedback,
+.save-note,
+.update-meta,
+.update-status,
+.uc-line,
+.uc-notes {
+  font-size: var(--fs-12);
+  line-height: var(--lh-ui);
+}
+
+/* 5.4 通用弹层 / 设置 */
+.settings-modal h2 {
+  font-size: var(--fs-22);
+}
+
+.settings-modal .m-section h3,
+.m-section h3 {
+  font-size: var(--fs-14);
+}
+
+.settings-modal .set-label {
+  font-size: var(--fs-13);
+}
+
+.settings-modal .set-hint,
+.sys-k,
+.sys-path,
+.sys-v,
+.set-val,
+.set-select {
+  font-size: var(--fs-12);
+}
+
+/* 5.5 LIFE · 关系 / 回看 */
+.modal.layer-life .rel-head b,
+.modal.layer-life.rel-modal .rel-head b {
+  font-size: var(--fs-14);
+}
+
+.modal.layer-life .m-kicker {
+  font-size: var(--fs-12);
+}
+
+.rel-head span,
+.rel-meta,
+.rel-bars {
+  font-size: var(--fs-12);
+}
+
+.modal.layer-life.rel-modal .rel-actions .btn {
+  font-size: var(--fs-11);
+}
+
+.backlog-modal .bl-who {
+  font-size: var(--fs-12);
+}
+
+.backlog-modal .bl-txt {
+  font-size: var(--fs-13);
+  line-height: var(--lh-body);
+}
+
+/* 5.6 图鉴 / 账本 / 存档 */
+.gal-progress,
+.gal-card .gc-num,
+.gal-card .gc-desc,
+.gal-card .gc-date,
+.ledger-summary span,
+.le-meta,
+.lr-top span,
+.lr-text,
+.ss-meta,
+.save-empty {
+  font-size: var(--fs-12);
+}
+
+.gal-card .gc-title,
+.ss-title,
+.ledger-h {
+  font-size: var(--fs-14);
+}
+
+.ledger-exp b,
+.ledger-row b {
+  font-size: var(--fs-13);
+}
+
+/* 5.7 顶栏 / 底栏 / 窗口栏 */
+.wb-home kbd,
+kbd,
+.kbd {
+  font-size: var(--fs-11);
+}
+
+#windowbar .wb-mark {
+  font-size: var(--fs-12);
+}
+
+#windowbar .wb-sub {
+  font-size: var(--fs-11);
+}
+
+.tb-brandtext,
+.tb-week,
+.tb-money,
+.tb-btn {
+  font-size: var(--fs-12);
+}
+
+.tb-week b {
+  font-size: var(--fs-14);
+}
+
+.tb-week em {
+  font-size: var(--fs-11);
+}
+
+.sp-val {
+  font-size: var(--fs-14);
+}
+
+.sv {
+  font-size: var(--fs-12);
+}
+
+/* ---------- 6. 组件几何 / 状态统一 ---------- */
+
+/* 6.1 按钮：三层共用高度与圆角，只换语义色 */
+.btn,
+.btn.small,
+.btn.tiny {
+  border-radius: var(--rad-ui);
+  transition: background-color var(--dur-1) var(--ease-ui),
+    border-color var(--dur-1) var(--ease-ui), color var(--dur-1) var(--ease-ui),
+    opacity var(--dur-1) var(--ease-ui);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:focus-visible,
+.tm:focus-visible,
+.plan-card:focus-visible,
+.choice-btn:focus-visible,
+.tb-btn:focus-visible,
+.tb-menu-item:focus-visible,
+button:focus-visible,
+a:focus-visible,
+[role="switch"]:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: var(--st-2) solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 6.2 卡片 / 弹层：统一圆角、内边距与状态动效 */
+.modal,
+.plan-card,
+.aside-box,
+.id-card,
+.save-slot,
+.gal-card,
+.ledger-exp,
+.ledger-row,
+.rel-card,
+.report-inner,
+.ending-inner,
+.holiday-option,
+.rp-box,
+.update-card,
+.choose-card {
+  border-radius: var(--rad-ui);
+}
+
+.plan-card,
+.save-slot,
+.gal-card,
+.rel-card,
+.holiday-option,
+.update-card {
+  transition: background-color var(--dur-1) var(--ease-ui),
+    border-color var(--dur-1) var(--ease-ui), transform var(--dur-1) var(--ease-ui);
+}
+
+.modal,
+.report-inner,
+.ending-inner {
+  animation-duration: var(--dur-2);
+  animation-timing-function: var(--ease-ui);
+}
+
+.ov-back {
+  animation-duration: var(--dur-2);
+  animation-timing-function: var(--ease-ui);
+}
+
+.title-inner {
+  animation-duration: var(--dur-3);
+  animation-timing-function: var(--ease-ui);
+}
+
+.choice-btn,
+.tm,
+.tb-btn,
+.tb-menu-item {
+  transition-duration: var(--dur-1);
+  transition-timing-function: var(--ease-ui);
+}
+
+/* 6.3 弹层标题与分节：统一 8/12/16 节奏 */
+.overlay-wrap {
+  padding: var(--sp-2);
+}
+
+.modal {
+  padding: var(--sp-5) var(--sp-6);
+  max-height: 100%;
+}
+
+.modal.layer-life.rel-modal {
+  max-height: 100%;
+}
+
+.modal h2,
+.m-title {
+  margin-top: var(--sp-1);
+}
+
+.m-sub {
+  margin-top: var(--sp-1);
+}
+
+.m-section {
+  margin-top: var(--sp-4);
+}
+
+.m-section h3 {
+  margin-bottom: var(--sp-1);
+}
+
+.m-actions {
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-3);
+}
+
+/* 6.4 设置页：两栏只在空间足够时启用 */
+.settings-modal {
+  padding: var(--sp-4) var(--sp-5) var(--sp-3);
+  column-gap: var(--sp-5);
+}
+
+.settings-modal .set-row {
+  min-height: 32px;
+  padding: var(--sp-1) 0;
+}
+
+.settings-modal .m-actions {
+  margin-top: var(--sp-2);
+  padding-top: var(--sp-2);
+}
+
+/* 6.5 关系卡：统一内边距，避免纸张标签挤压文字 */
+.modal.layer-life.rel-modal .rel-card {
+  padding: var(--sp-2) var(--sp-3);
+}
+
+.modal.layer-life.rel-modal .rel-actions {
+  gap: var(--sp-1);
+  margin-top: var(--sp-1);
+  padding-top: var(--sp-1);
+}
+
+/* 6.6 页面级栅格：三层共用同一 4/8/12/16/24 节奏 */
+.plan-screen {
+  grid-template-columns: minmax(0, 1fr) 316px;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4) var(--sp-3);
+}
+
+.plan-grid {
+  gap: var(--sp-2);
+  grid-auto-rows: minmax(88px, 1fr);
+}
+
+.plan-card {
+  padding: var(--sp-2);
+}
+
+.report-screen {
+  padding: var(--sp-4) 3vw var(--sp-3);
+}
+
+.report-inner,
+.ending-inner {
+  padding: var(--sp-5) var(--sp-6) var(--sp-5);
+}
+
+.title-inner {
+  justify-content: safe center;
+  padding: var(--sp-7) var(--sp-6) var(--sp-6);
+  scrollbar-width: thin;
+  scrollbar-color: var(--shell-rule-strong) transparent;
+}
+
+.title-inner::-webkit-scrollbar {
+  width: 6px;
+}
+
+.title-inner::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.title-inner::-webkit-scrollbar-thumb {
+  background: var(--shell-rule-strong);
+}
+
+/* ---------- 7. 尺寸 / DPI 自适应 ---------- */
+
+/* 1024–1180：缩小页面级留白，保持 11px 以上可读字号 */
+@media (max-width: 1180px) {
+  .title-inner {
+    width: min(560px, 56vw);
+    justify-content: safe center;
+    padding: 40px var(--sp-5) var(--sp-5);
+  }
+
+  .t-title,
+  .t-title-en {
+    font-size: var(--fs-40);
+  }
+
+  .plan-screen {
+    grid-template-columns: minmax(0, 1fr) 288px;
+    gap: var(--sp-2);
+    padding: var(--sp-2) var(--sp-3) var(--sp-2);
+  }
+
+  .plan-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .plan-head h2 {
+    font-size: var(--fs-20);
+  }
+
+  .report-inner {
+    padding: var(--sp-4) var(--sp-5) var(--sp-4);
+  }
+
+  .rp-title {
+    font-size: var(--fs-26);
+  }
+
+  .ed-title {
+    font-size: var(--fs-40);
+  }
+
+  .gal-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .modal {
+    padding: var(--sp-4) var(--sp-5);
+  }
+
+  .settings-modal {
+    padding: var(--sp-3) var(--sp-4);
+    column-gap: var(--sp-4);
+  }
+}
+
+/* ≤900：单列，侧栏隐藏；这是桌面最小窗口之外的兜底 */
+@media (max-width: 900px) {
+  .title-inner {
+    width: 88vw;
+  }
+
+  .plan-screen {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plan-aside {
+    display: none;
+  }
+
+  .settings-modal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ≥1700：大屏只抬一级字号，不改变版式比例 */
+@media (min-width: 1700px) {
+  .title-inner {
+    width: min(760px, 44vw);
+  }
+
+  .t-title,
+  .t-title-en {
+    font-size: var(--fs-64);
+  }
+
+  .rp-title {
+    font-size: var(--fs-30);
+  }
+
+  .report-inner {
+    width: min(1180px, calc(100vw - 120px));
+  }
+
+  .plan-head h2 {
+    font-size: var(--fs-26);
+  }
+
+  .modal h2,
+  .m-title,
+  .settings-modal h2 {
+    font-size: var(--fs-24);
+  }
+
+  .ed-title {
+    font-size: var(--fs-48);
+  }
+
+  .ed-body {
+    font-size: var(--fs-18);
+  }
+
+  .line-txt {
+    font-size: var(--fs-18);
+  }
+}
+
+/* 640 高度：只压缩纵向留白，不减字号 */
+@media (max-height: 700px) {
+  .modal {
+    padding: var(--sp-3) var(--sp-5);
+  }
+
+  .settings-modal {
+    padding: var(--sp-2) var(--sp-4) var(--sp-3);
+  }
+
+  .settings-modal .set-row {
+    min-height: 32px;
+    padding: var(--sp-1) 0;
+  }
+
+  .settings-modal .m-section {
+    margin-top: var(--sp-2);
+  }
+
+  .plan-head h2 {
+    font-size: var(--fs-20);
+  }
+
+  .plan-grid {
+    grid-auto-rows: minmax(92px, 1fr);
+  }
+
+  .textbox {
+    min-height: 132px;
+    padding: var(--sp-3) var(--sp-4) var(--sp-2);
+  }
+
+  .choice-area {
+    bottom: 164px;
+  }
+
+  .report-inner {
+    padding: var(--sp-4) var(--sp-5) var(--sp-3);
+  }
+
+  .exam-table td {
+    padding: 5px 9px;
+  }
+
+  .ed-body {
+    font-size: var(--fs-14);
+  }
+
+  .ed-title {
+    font-size: var(--fs-34);
+  }
+}
+
+/* 540 高度：1920×1080 @200% 的等价视口。保证开始游戏仍在首屏。 */
+@media (max-height: 560px) {
+  .title-inner {
+    width: min(560px, 58vw);
+    padding: 38px var(--sp-4) var(--sp-3);
+  }
+
+  .t-title,
+  .t-title-en {
+    font-size: var(--fs-34);
+  }
+
+  .t-note {
+    display: none;
+  }
+
+  .t-menu {
+    margin-top: var(--sp-3);
+  }
+
+  .tm {
+    height: 34px;
+  }
+
+  .t-kicker,
+  .t-sub {
+    margin-bottom: var(--sp-1);
+  }
+
+  .t-endings {
+    margin-top: var(--sp-2);
+  }
+
+  .t-side,
+  .title-art .film-rail {
+    display: none;
+  }
+
+  .plan-head {
+    padding-bottom: var(--sp-1);
+  }
+
+  .plan-grid {
+    grid-auto-rows: minmax(100px, 1fr);
+  }
+
+  .plan-card {
+    padding: var(--sp-1) var(--sp-2);
+  }
+
+  .settings-modal {
+    padding: var(--sp-2) var(--sp-4);
+  }
+}
+
+/* ---------- 8. 减少动态 ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .modal,
+  .report-inner,
+  .ending-inner,
+  .choice-area,
+  .tm,
+  .plan-card,
+  .btn {
+    animation: none !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ---------- 9. 字体与人物图（v5） ---------- */
+
+/*
+ * 主标题：不再叠加 -webkit-text-stroke。v3 把 .t-line-2 改成印章红实色后，
+ * design.css 的 1.2px 墨色描边仍在生效，红字 + 黑边会让笔画看起来又粗又歪。
+ * 字距归零：新字体自带稳定的字侧边距，负字距只会造成 "of the" 拥挤。
+ */
+.t-title,
+.t-title-en {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.04;
+}
+
+.t-line-2 {
+  color: var(--shell-seal);
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+/* 竖排：四列显式字格，每字 1em 见方，列间距固定；不依赖 vhea/vmtx 与行高推导。 */
+.t-side {
+  top: 0;
+  bottom: 0;
+  transform: none;
+  align-items: center;
+}
+
+.t-side-text {
+  writing-mode: horizontal-tb;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.t-side-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.t-side-col i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1em;
+  height: 1em;
+  font-style: normal;
+  line-height: 1;
+}
+
+.t-side-col i + i {
+  margin-top: 0.42em;
+}
+
+/* 事件立绘：抬到文本框上方，人物完整可见；不再被 146px 高的对白框盖住。 */
+.portrait {
+  bottom: 168px;
+  height: min(62%, 520px);
+}
+
+.portrait-frame {
+  background: transparent;
+}
+
+@media (max-height: 620px) {
+  .portrait {
+    bottom: 156px;
+    height: min(56%, 420px);
+  }
+}
+
+/* 关系卡头像：40px 方形档案照，按人脸位置裁切。 */
+.modal.layer-life .rel-head {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 9px;
+}
+
+.rel-avatar {
+  display: block;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border: 1px solid var(--life-line, rgba(88, 72, 44, 0.28));
+  background: var(--life-paper-2, #efe4cb);
+}
+
+.rel-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  filter: saturate(0.9) contrast(1.03);
+}
+
+/* 结局图鉴：解锁卡显示路线代表人物，未解锁卡保持封存斜纹。 */
+.gc-shot {
+  position: relative;
+  height: 78px;
+  margin-bottom: 8px;
+  overflow: hidden;
+  border: 1px solid var(--shell-rule);
+  background: var(--shell-paper-2);
+}
+
+.gc-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  filter: grayscale(0.12) sepia(0.06) contrast(1.03);
+}
+
+.gc-shot.is-locked {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(185, 177, 160, 0.22) 0 6px,
+    transparent 6px 12px
+  );
+}
+
+.gc-redact {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--shell-ink-3);
+}
+
+.gal-card .gc-num {
+  position: static;
+  display: block;
+  margin-top: 6px;
+}
+
+/* 名声值顶栏与匿名学生证照片（第一波地基） */
+.tb-fame {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 9px;
+  border: 1px solid var(--op-rule);
+  border-radius: 2px;
+  background: var(--op-panel);
+  color: var(--op-phosphor, #7fe2c2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.tb-fame b {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.tb-fame.warn {
+  border-color: rgba(255, 91, 74, 0.6);
+  color: var(--op-alert);
+  background: rgba(255, 91, 74, 0.1);
+}
+.id-silhouette {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  color: var(--op-mute);
+}
+.id-silhouette svg {
+  width: 62%;
+  height: 62%;
+  fill: currentColor;
+  opacity: 0.68;
+}
+
+/* ---------- 对齐审计：窗口栏 / 顶栏 ---------- */
+
+/* 窗口栏：徽标、FLIPSIDE、副标题统一按中线对齐，不再用 baseline 让徽标下沉。 */
+#windowbar .wb-drag {
+  align-items: center;
+}
+#windowbar .wb-badge {
+  display: block;
+  flex: none;
+}
+#windowbar .wb-mark,
+#windowbar .wb-sub {
+  line-height: 1;
+}
+#windowbar .wb-home {
+  line-height: 1;
+}
+
+/* 顶栏：两行品牌字整体居中，避免大字基线看起来偏高；周次按基线对齐。 */
+#topbar .tb-brandtext {
+  justify-content: center;
+  line-height: 1;
+}
+#topbar .tb-brandtext small {
+  margin-top: 4px;
+  line-height: 1;
+}
+#topbar .tb-logo {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+#topbar .tb-logo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+#topbar .tb-btn,
+#topbar .tb-menu-btn,
+#topbar .tb-menu-item {
+  line-height: 1;
+}
+#topbar .tb-week {
+  align-items: baseline;
+}

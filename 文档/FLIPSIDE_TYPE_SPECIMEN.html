@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FLIPSIDE — Type Specimen</title>
+<style>
+  @font-face {
+    font-family: "Flipside Display";
+    src: url("./fonts/FlipsideDisplay-Label.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Flipside Display";
+    src: url("./fonts/FlipsideDisplay-Regular.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Flipside Display";
+    src: url("./fonts/FlipsideDisplay-Heavy.woff2") format("woff2");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Flipside Text SC";
+    src: url("./fonts/FlipsideTextSC-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Flipside Text SC";
+    src: url("./fonts/FlipsideTextSC-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Flipside Text SC";
+    src: url("./fonts/FlipsideTextSC-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --paper: #efe6d2;
+    --paper-2: #e7dbc2;
+    --ink: #1d1a13;
+    --ink-2: #3b3428;
+    --rust: #8d3c1d;
+    --rust-2: #b45a33;
+    --line: #c3b59c;
+    --line-2: #a99a80;
+    --muted: #6f6553;
+    --display: "Flipside Display", "Flipside Text SC", serif;
+    --text: "Flipside Text SC", "Source Han Serif SC", "Noto Serif SC", serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { background: #d8cbb2; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+  .sheet {
+    width: 1200px;
+    margin: 30px auto;
+    padding: 54px 64px 72px;
+    position: relative;
+    background:
+      radial-gradient(1200px 500px at 15% -10%, rgba(255,255,255,.55), transparent 60%),
+      radial-gradient(900px 500px at 90% 10%, rgba(180,88,44,.09), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(29,26,19,.022) 0 1px, transparent 1px 4px),
+      var(--paper);
+    box-shadow: 0 18px 50px rgba(40,30,18,.18);
+    overflow: hidden;
+  }
+  .sheet::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: .32;
+    background-image:
+      radial-gradient(rgba(29,26,19,.10) .7px, transparent .8px),
+      radial-gradient(rgba(255,255,255,.55) .7px, transparent .8px);
+    background-size: 5px 5px, 7px 7px;
+    background-position: 0 0, 2px 3px;
+    mix-blend-mode: multiply;
+  }
+
+  .eyebrow {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .stamp {
+    float: right;
+    transform: rotate(1.5deg);
+    border: 1px solid rgba(141,60,29,.55);
+    color: var(--rust);
+    padding: 7px 10px 6px;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: .22em;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .hero { border-bottom: 2px solid var(--ink); padding-bottom: 26px; }
+  .wordmark {
+    margin: 18px 0 6px;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 168px;
+    line-height: .82;
+    letter-spacing: .012em;
+  }
+  .subtitle {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 1.1;
+    letter-spacing: .01em;
+  }
+  .subtitle em { font-style: normal; color: var(--rust); }
+  .cn-title {
+    margin-top: 12px;
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 1.2;
+    letter-spacing: .14em;
+  }
+  .cn-title span { color: var(--rust); }
+  .hero-meta {
+    margin-top: 18px;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: .14em;
+    color: var(--muted);
+  }
+
+  section { margin-top: 46px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 20px;
+  }
+  .sec-no {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: .2em;
+    color: var(--rust);
+  }
+  .sec-title {
+    font-family: var(--text);
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: .03em;
+  }
+  .sec-note {
+    font-family: var(--text);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 420px;
+    text-align: right;
+  }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .stat {
+    border: 1px solid var(--line);
+    padding: 14px 14px 12px;
+    background: rgba(255,255,255,.18);
+  }
+  .stat b {
+    display: block;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 34px;
+    line-height: 1;
+    letter-spacing: .01em;
+  }
+  .stat span {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--muted);
+    letter-spacing: .06em;
+  }
+
+  .charset { display: grid; grid-template-columns: 92px 1fr; gap: 0 18px; }
+  .charset .lab {
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: .18em;
+    color: var(--muted);
+    padding-top: 10px;
+    text-transform: uppercase;
+  }
+  .charset .row { padding: 8px 0 12px; border-bottom: 1px solid rgba(169,154,128,.45); min-width: 0; }
+  .charset .row:last-child { border-bottom: 0; }
+  .sample-upper, .sample-lower {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 42px;
+    line-height: 1.25;
+    letter-spacing: .015em;
+    word-break: break-all;
+  }
+  .sample-lower { font-weight: 500; }
+  .sample-digits {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 46px;
+    letter-spacing: .02em;
+  }
+  .sample-punct {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 27px;
+    line-height: 1.55;
+    word-break: break-all;
+    overflow-wrap: anywhere;
+  }
+  .cjk-display {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 92px;
+    line-height: 1.25;
+    letter-spacing: .12em;
+  }
+  .cjk-display span { color: var(--rust); }
+  .cjk-note {
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: .04em;
+  }
+
+  .weights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .weight {
+    border: 1px solid var(--line);
+    padding: 16px;
+    background: rgba(255,255,255,.16);
+  }
+  .weight .tag {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: .2em;
+    color: var(--rust);
+    text-transform: uppercase;
+  }
+  .weight .big {
+    margin: 12px 0 4px;
+    font-family: var(--display);
+    font-size: 34px;
+    line-height: 1;
+  }
+  .weight.w-label .big { font-weight: 500; }
+  .weight.w-reg .big { font-weight: 600; }
+  .weight.w-heavy .big { font-weight: 800; }
+  .weight .cn { font-family: var(--display); font-size: 24px; letter-spacing: .1em; }
+  .weight .small { margin-top: 10px; font-size: 11px; color: var(--muted); line-height: 1.6; }
+
+  .ladder { display: grid; grid-template-columns: 78px 1fr; gap: 6px 18px; align-items: baseline; }
+  .ladder .size {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: .08em;
+  }
+  .ladder .line {
+    font-family: var(--display);
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  table.nums { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  table.nums th {
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: .16em;
+    color: var(--muted);
+    text-align: right;
+    padding: 0 10px 8px;
+    border-bottom: 1px solid var(--line-2);
+    text-transform: uppercase;
+  }
+  table.nums th:first-child { text-align: left; }
+  table.nums td {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 22px;
+    text-align: right;
+    padding: 10px;
+    border-bottom: 1px solid rgba(169,154,128,.4);
+  }
+  table.nums td:first-child {
+    text-align: left;
+    font-family: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .04em;
+  }
+  .digits-strip {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 40px;
+    font-variant-numeric: tabular-nums;
+  }
+  .digits-strip span { flex: 1; text-align: center; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+
+  .pairing { display: grid; grid-template-columns: 1.05fr .95fr; gap: 34px; }
+  .pairing h3 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.15;
+    letter-spacing: .01em;
+  }
+  .pairing .cn-body {
+    font-family: var(--text);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 2.0;
+    letter-spacing: .02em;
+    color: var(--ink-2);
+  }
+  .pairing .en-body {
+    font-family: var(--text);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--ink-2);
+  }
+  .pairing .cn-body b { font-weight: 600; }
+  .caption {
+    margin-top: 12px;
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: .14em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .mock {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 22px;
+    padding: 18px;
+    border: 1px solid var(--line-2);
+    background: linear-gradient(180deg, rgba(255,255,255,.30), rgba(255,255,255,.08));
+  }
+  .mock-title { font-family: var(--display); font-weight: 800; font-size: 40px; line-height: .95; }
+  .mock-title span { color: var(--rust); }
+  .mock-sub {
+    margin-top: 8px;
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: .18em;
+    color: var(--muted);
+  }
+  .mock-menu { margin-top: 16px; }
+  .mock-menu div {
+    display: flex;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(169,154,128,.45);
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 12px;
+  }
+  .mock-menu div:first-child {
+    background: var(--rust);
+    color: #f3e7d2;
+    border-bottom-color: transparent;
+    padding-left: 10px;
+  }
+  .mock-menu i {
+    font-style: normal;
+    font-family: var(--text);
+    font-weight: 500;
+    opacity: .7;
+    font-variant-numeric: tabular-nums;
+  }
+  .mock-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .mock-table th {
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 9px;
+    letter-spacing: .12em;
+    color: var(--muted);
+    text-align: right;
+    padding: 0 6px 6px;
+    border-bottom: 1px solid var(--line-2);
+  }
+  .mock-table th:first-child { text-align: left; }
+  .mock-table td {
+    font-family: var(--text);
+    font-weight: 500;
+    font-size: 11px;
+    text-align: right;
+    padding: 7px 6px;
+    border-bottom: 1px solid rgba(169,154,128,.4);
+  }
+  .mock-table td:first-child { text-align: left; }
+  .mock-table .big { font-family: var(--display); font-weight: 600; font-size: 17px; }
+  .mock-table .rust { color: var(--rust); }
+
+  .dodont { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .do, .dont { border: 1px solid var(--line); padding: 16px 18px; }
+  .do { background: rgba(255,255,255,.22); }
+  .dont { background: rgba(141,60,29,.045); }
+  .do h4, .dont h4 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: .18em;
+  }
+  .do h4 { color: var(--ink); }
+  .dont h4 { color: var(--rust); }
+  .do ul, .dont ul { margin: 0; padding-left: 18px; }
+  .do li, .dont li {
+    font-size: 12px;
+    line-height: 1.85;
+    color: var(--ink-2);
+    padding-left: 2px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 18px;
+    border-top: 2px solid var(--ink);
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 10px;
+    line-height: 1.8;
+    color: var(--muted);
+    letter-spacing: .04em;
+  }
+  footer b { color: var(--ink); font-weight: 600; }
+  .filelist { columns: 2; column-gap: 28px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="stamp">CAMPUS ARCHIVE<br />TYPE SPECIMEN<br />No. 01 / 2026</div>
+  <div class="eyebrow">FLIPSIDE · THE OTHER SIDE OF THE PROSPECTUS · TYPE SPECIMEN</div>
+
+  <header class="hero">
+    <h1 class="wordmark">FLIPSIDE</h1>
+    <div class="subtitle">The Other Side <em>of the Prospectus</em></div>
+    <div class="cn-title">大学四年 <span>江州</span></div>
+    <div class="hero-meta">
+      <span>DISPLAY 500 / 600 / 800</span>
+      <span>TEXT SC 400 / 500 / 600</span>
+      <span>LATIN + 6 CJK TITLE GLYPHS</span>
+      <span>UPM 1000</span>
+    </div>
+  </header>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">01 / 字形规则</div>
+        <div class="sec-title">刻版与油印的骨架</div>
+      </div>
+      <div class="sec-note">横细竖粗、字重偏沉、边缘有轻微不完美。Display 与 Text SC 共享同一基线；数字为等高、等宽表格数字。</div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1000</b><span>UPM / 印刷坐标单位</span></div>
+      <div class="stat"><b>700</b><span>大写高 70% · 小写 x-height 50%</span></div>
+      <div class="stat"><b>118 / 40</b><span>Regular 竖 / 横笔宽比 2.95 : 1</span></div>
+      <div class="stat"><b>580</b><span>表格数字统一字宽 · 等高</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">02 / 字符集</div>
+        <div class="sec-title">拉丁全套与中文标题字</div>
+      </div>
+      <div class="sec-note">A–Z、a–z、0–9、常用标点；中文标题字 6 个：大 学 四 年 江 州。正文中文由 Text SC 子集承担。</div>
+    </div>
+    <div class="charset">
+      <div class="lab">UPPERCASE</div>
+      <div class="row"><div class="sample-upper">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div></div>
+      <div class="lab">LOWERCASE</div>
+      <div class="row"><div class="sample-lower">abcdefghijklmnopqrstuvwxyz</div></div>
+      <div class="lab">FIGURES</div>
+      <div class="row"><div class="sample-digits">0123456789</div></div>
+      <div class="lab">PUNCTUATION</div>
+      <div class="row"><div class="sample-punct">.,:;!? '" - – — ( ) [ ] { } / \ … · × → + = &lt; &gt; * _ # % ¥ $ € ° ©</div></div>
+      <div class="lab">CJK TITLE</div>
+      <div class="row">
+        <div class="cjk-display">大学四年 <span>江州</span></div>
+        <div class="cjk-note">手工矢量字形 · 与拉丁同骨架 · 仅用于标题/印章/字标，不用于长正文</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">03 / 字重</div>
+        <div class="sec-title">三个可用字重</div>
+      </div>
+      <div class="sec-note">Label 用于 13–18px 的标签；Regular 用于章节标题；Heavy 用于字标与主标题。不要合成粗体。</div>
+    </div>
+    <div class="weights">
+      <div class="weight w-label">
+        <div class="tag">LABEL · 500</div>
+        <div class="big">FLIPSIDE</div>
+        <div class="cn">大学四年</div>
+        <div class="small">窗口字标 / 小标签 / 序号<br />最小 13px，长串避免</div>
+      </div>
+      <div class="weight w-reg">
+        <div class="tag">REGULAR · 600</div>
+        <div class="big">FLIPSIDE</div>
+        <div class="cn">大学四年</div>
+        <div class="small">章节标题 / 副标题 / 中大字<br />18px 以上为主</div>
+      </div>
+      <div class="weight w-heavy">
+        <div class="tag">HEAVY · 800</div>
+        <div class="big">FLIPSIDE</div>
+        <div class="cn">大学四年</div>
+        <div class="small">主标题 / 开机字标 / 大字数字<br />48px 以上最佳</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">04 / 字号</div>
+        <div class="sec-title">大小字号样张</div>
+      </div>
+      <div class="sec-note">Display 的横笔在 14px 以下会变细；14px 以下的数据表与标签请使用 Text SC 500。</div>
+    </div>
+    <div class="ladder">
+      <div class="size">96</div><div class="line" style="font-size:96px">The Other Side</div>
+      <div class="size">72</div><div class="line" style="font-size:72px">The Other Side</div>
+      <div class="size">48</div><div class="line" style="font-size:48px">The Other Side</div>
+      <div class="size">32</div><div class="line" style="font-size:32px">The Other Side of the Prospectus</div>
+      <div class="size">24</div><div class="line" style="font-size:24px">The Other Side of the Prospectus</div>
+      <div class="size">18</div><div class="line" style="font-size:18px">The Other Side of the Prospectus</div>
+      <div class="size">14</div><div class="line" style="font-size:14px;font-weight:500">The Other Side of the Prospectus</div>
+      <div class="size">12</div><div class="line" style="font-size:12px;font-weight:500">The Other Side of the Prospectus</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">05 / 数字</div>
+        <div class="sec-title">等宽表格数字</div>
+      </div>
+      <div class="sec-note">数字为等高、等宽（580/1000 em），适合 GPA、周次、排名、分数与序号；表格中启用 tabular-nums。</div>
+    </div>
+    <table class="nums">
+      <thead><tr><th>ITEM</th><th>WEEK</th><th>GPA</th><th>RANK</th><th>SCORE</th><th>CREDITS</th></tr></thead>
+      <tbody>
+        <tr><td>高等数学</td><td>08</td><td>3.85</td><td>12</td><td>78.6</td><td>5</td></tr>
+        <tr><td>大学英语</td><td>12</td><td>3.42</td><td>21</td><td>73.9</td><td>3</td></tr>
+        <tr><td>程序设计基础</td><td>16</td><td>3.10</td><td>30</td><td>71.6</td><td>4</td></tr>
+        <tr><td>体育（篮球）</td><td>20</td><td>3.66</td><td>15</td><td>78.3</td><td>1</td></tr>
+      </tbody>
+    </table>
+    <div class="digits-strip">
+      <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span>
+      <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">06 / 搭配</div>
+        <div class="sec-title">标题与中文正文</div>
+      </div>
+      <div class="sec-note">Display 负责“物证”的标题层；Text SC 负责“档案”的阅读层。两者共享基线与墨色。</div>
+    </div>
+    <div class="pairing">
+      <div>
+        <h3>第 8 周 · 期中成绩单</h3>
+        <div class="cn-body">
+          你从县城考进江州大学。带着一个不算清楚的理想，和一笔不算宽裕的生活费。每周三个时间槽，两个计划由你决定。有些机会要先打听，才会出现在你面前。
+          <br /><br />
+          <b>期中成绩只占最终成绩的一部分。</b>真正拉开差距的，是接下来八周你还能不能坐下来。
+        </div>
+        <div class="caption">TEXT SC · 400 / 15px · LINE-HEIGHT 2.0</div>
+      </div>
+      <div>
+        <h3>The Other Side of the Prospectus</h3>
+        <div class="en-body">
+          A four-year film in eight semesters. Two plans each week, one archive of everything you almost said. The prospectus is printed on both sides; the other side is the one you write yourself.
+        </div>
+        <div class="caption">DISPLAY · 600 / TITLE · TEXT SC · 400 / BODY</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">07 / 界面</div>
+        <div class="sec-title">游戏内使用示例</div>
+      </div>
+      <div class="sec-note">标题页、菜单序号与成绩单：Display 只出现在标题层，数据表使用 Text SC 的等宽数字。</div>
+    </div>
+    <div class="mock">
+      <div>
+        <div class="mock-title">The Other Side<br /><span>of the Prospectus</span></div>
+        <div class="mock-sub">A FOUR-YEAR FILM · 8 SEMESTERS · 128 WEEKS</div>
+        <div class="mock-menu">
+          <div><i>01</i> 开始新游戏</div>
+          <div><i>02</i> 读取存档</div>
+          <div><i>03</i> 结局图鉴</div>
+          <div><i>04</i> 设置</div>
+          <div><i>05</i> 退出游戏</div>
+        </div>
+      </div>
+      <div>
+        <table class="mock-table">
+          <thead><tr><th>课程</th><th>学分</th><th>期中</th><th>等级</th></tr></thead>
+          <tbody>
+            <tr><td>高等数学</td><td>5</td><td>70.1</td><td class="rust">C</td></tr>
+            <tr><td>大学英语</td><td>3</td><td>76.0</td><td>B-</td></tr>
+            <tr><td>程序设计基础</td><td>4</td><td>69.7</td><td class="rust">C</td></tr>
+            <tr><td>体育（篮球）</td><td>1</td><td>75.9</td><td>B-</td></tr>
+          </tbody>
+        </table>
+        <div style="margin-top:14px;display:flex;gap:18px;align-items:flex-end">
+          <div><div class="caption">MIDTERM AVG</div><div class="big" style="font-family:var(--display);font-weight:800;font-size:38px">71.8</div></div>
+          <div><div class="caption">CLASS RANK</div><div class="big" style="font-family:var(--display);font-weight:600;font-size:30px">13 <small style="font-family:var(--text);font-weight:500;font-size:11px">/ 30</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <div class="sec-no">08 / 用法</div>
+        <div class="sec-title">宜与忌</div>
+      </div>
+      <div class="sec-note">把 Display 当“标题与印章”，把 Text SC 当“可读的正文”。不要用 Display 排长段落。</div>
+    </div>
+    <div class="dodont">
+      <div class="do">
+        <h4>宜 / USE</h4>
+        <ul>
+          <li>主标题、开机字标、窗口字标、章节标题使用 Display。</li>
+          <li>13–18px 的标签使用 Display Label 500；更小用 Text SC 500。</li>
+          <li>中文正文、对白、说明、成绩单表格使用 Text SC 400/500。</li>
+          <li>数字表启用 <b>font-variant-numeric: tabular-nums</b>。</li>
+          <li>需要强调时优先换字重（400→600），不要描边或加阴影。</li>
+        </ul>
+      </div>
+      <div class="dont">
+        <h4>忌 / AVOID</h4>
+        <ul>
+          <li>不要用 Display 排超过两行的正文。</li>
+          <li>不要在 14px 以下的数据表里使用 Display 数字。</li>
+          <li>不要拉伸、倾斜、描边、渐变或加投影。</li>
+          <li>不要给中文正文加大字距，也不要用假粗体。</li>
+          <li>不要用 Display 的 6 个中文标题字排长句；缺字会回退到 Text SC。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <b>FLIPSIDE DISPLAY</b> · 原创矢量字形，项目所有 · © 2026 DMGAME<br />
+      <b>FLIPSIDE TEXT SC</b> · Noto Serif SC 子集，SIL OFL 1.1 · 1455 字符 · 3 字重<br />
+      文件：woff2 + ttf · Label / Regular / Heavy · Regular / Medium / SemiBold
+    </div>
+    <div class="filelist">
+      FlipsideDisplay-Label.woff2<br />
+      FlipsideDisplay-Regular.woff2<br />
+      FlipsideDisplay-Heavy.woff2<br />
+      FlipsideTextSC-Regular.woff2<br />
+      FlipsideTextSC-Medium.woff2<br />
+      FlipsideTextSC-SemiBold.woff2
+    </div>
+  </footer>
+</div>
+</body>
+</html>

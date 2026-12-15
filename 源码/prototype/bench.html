@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DOM vs Canvas 文字渲染基准</title>
+    <style>
+      @font-face {
+        font-family: "Flipside Text SC";
+        src: url("../src/renderer/assets/fonts/FlipsideTextSC-Regular.woff2") format("woff2");
+        font-weight: 400;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Flipside Text SC";
+        src: url("../src/renderer/assets/fonts/FlipsideTextSC-Medium.woff2") format("woff2");
+        font-weight: 500;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Flipside Display";
+        src: url("../src/renderer/assets/fonts/FlipsideDisplay-Regular.woff2") format("woff2");
+        font-weight: 600;
+        font-display: swap;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; background: #080a08; color: #f3ecda; }
+      body {
+        font-family: "Flipside Text SC", "Source Han Sans SC", "Noto Sans SC", sans-serif;
+        padding: 22px 28px 40px;
+      }
+      h1 { margin: 0; font-family: "Flipside Display", sans-serif; font-size: 26px; font-weight: 600; letter-spacing: .02em; }
+      .sub { margin-top: 4px; font: 10px/1.5 Consolas, monospace; letter-spacing: .08em; color: rgba(243,236,218,.45); }
+      .wrap { max-width: 1180px; margin: 18px auto 0; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .panel { border: 1px solid rgba(243,236,218,.18); background: #0c100c; padding: 12px 14px 14px; }
+      .panel h2 { margin: 0 0 8px; font: 600 14px/1.3 "Flipside Display", sans-serif; }
+      .panel .note { margin-bottom: 8px; font: 8px/1.5 Consolas, monospace; color: rgba(243,236,218,.4); }
+      #dom-host {
+        height: 360px; overflow: auto; padding: 12px 14px;
+        background: #090c09; border: 1px solid rgba(243,236,218,.1);
+        font-family: "Flipside Text SC", "Source Han Serif SC", "Noto Serif SC", serif;
+        font-size: 20px; line-height: 1.62; letter-spacing: .01em;
+        text-align: justify; text-spacing-trim: space-first; line-break: strict;
+        color: rgba(243,236,218,.92);
+      }
+      #dom-host p { margin: 0 0 .9em; }
+      #bench-canvas { width: 100%; height: 360px; display: block; background: #090c09; border: 1px solid rgba(243,236,218,.1); }
+      #results { margin-top: 16px; }
+      table { width: 100%; border-collapse: collapse; font: 10px/1.5 Consolas, monospace; }
+      th, td { padding: 5px 8px; border-bottom: 1px solid rgba(243,236,218,.12); text-align: left; }
+      th { color: rgba(243,236,218,.5); font-weight: 400; letter-spacing: .06em; }
+      td b { color: #e0a45e; font-weight: 500; }
+      .good { color: #9caf98; }
+      .bad { color: #e28e76; }
+      #status { margin: 12px 0; font: 10px/1.5 Consolas, monospace; color: #e0a45e; }
+      #clarity { margin-top: 16px; border: 1px solid rgba(243,236,218,.18); padding: 12px 14px; background: #0c100c; }
+      #clarity h2 { margin: 0 0 8px; font: 600 14px/1.3 "Flipside Display", sans-serif; }
+      .clarity-row { display: grid; grid-template-columns: 130px 1fr 1fr; gap: 10px; align-items: center; padding: 5px 0; border-bottom: 1px solid rgba(243,236,218,.08); }
+      .clarity-row .lab { font: 8.5px/1.4 Consolas, monospace; color: rgba(243,236,218,.45); }
+      .clarity-row .dom13 { font: 400 13px/1.6 "Flipside Text SC", serif; }
+      .clarity-row .dom20 { font: 400 20px/1.6 "Flipside Text SC", serif; }
+      .clarity-row canvas { width: 100%; height: 32px; display: block; }
+      .clarity-row.big canvas { height: 44px; }
+      .hidden { display: none; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>DOM / CSS vs Canvas 2D · 中文文字基准</h1>
+      <div class="sub" id="meta">等待运行…</div>
+      <div id="status">准备中…</div>
+
+      <div class="grid">
+        <section class="panel">
+          <h2>DOM / CSS</h2>
+          <div class="note">真实事件文本拼接 · 20px / 1.62 · 可选中 · 有语义节点</div>
+          <div id="dom-host"></div>
+        </section>
+        <section class="panel">
+          <h2>Canvas 2D</h2>
+          <div class="note">同字号 / 同行高 / 同宽度 · 手写断行与标点悬挂 · 位图</div>
+          <canvas id="bench-canvas"></canvas>
+        </section>
+      </div>
+
+      <div id="results"></div>
+
+      <section id="clarity">
+        <h2>小字号清晰度对照（DOM 左 / Canvas 右）</h2>
+        <div class="clarity-row">
+          <span class="lab">13px 正文</span>
+          <span class="dom13" id="clar-dom13">报到那天下了雨。宿舍在六楼，没有电梯。</span>
+          <canvas id="clar-can13"></canvas>
+        </div>
+        <div class="clarity-row big">
+          <span class="lab">20px 正文</span>
+          <span class="dom20" id="clar-dom20">明天六点半，别迟到。</span>
+          <canvas id="clar-can20"></canvas>
+        </div>
+      </section>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./bench.js"></script>
+  </body>
+</html>
