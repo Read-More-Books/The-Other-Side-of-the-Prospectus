@@ -324,14 +324,15 @@
 
 ## 5. 重新构建与打包
 
+完整步骤见 [构建与发布](../文档/构建与发布.md)。常用命令（在 `源码/` 目录执行）：
+
 ```powershell
-cd "D:\DMGAME\大学四年游戏设计文档\90_项目"
 npm install
 npm run build      # 数据校验 + 类型检查 + 主进程/preload + 渲染层
-npm test           # 30 个测试
+npm test           # 单元 / 无头回归测试
 npm run smoke      # Electron 真实 IPC 跑完四年
-npm run capture:visual  # 1x/2x 截图到 release/captures/，并生成 compare-dpi.png
-npm run package    # release/Flipside-0.1.0.exe（NSIS 安装包）
+npm run capture:visual  # 1x/2x 截图到 _workspace/screenshots/，并生成 compare-dpi.png
+npm run package    # release/Flipside-<version>.exe（NSIS 安装包，版本取自 package.json）
 ```
 
 如果 Electron 二进制下载慢：

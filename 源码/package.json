@@ -4,6 +4,10 @@
   "version": "1.3.3",
   "description": "《The Other Side of the Prospectus》八学期叙事生活模拟 · Electron 桌面版",
   "author": "DMGAME",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Read-More-Books/The-Other-Side-of-the-Prospectus.git"
+  },
   "private": true,
   "license": "UNLICENSED",
   "main": "dist-electron/main/main.js",
@@ -27,7 +31,7 @@
     "plan:parallax:1024": "npm run build:renderer && electron scripts/planParallax.cjs --capture --size=1024x640",
     "props:build": "node tools/desk_props/build.cjs --all",
     "props:check": "node tools/desk_props/validate_glb.cjs",
-    "package": "npm run build && electron-builder --win nsis",
+    "package": "npm run build && electron-builder --win nsis --publish never",
     "postinstall": "node scripts/make-icon.mjs",
     "scan:values": "tsx scripts/scan-values.ts",
     "diagnose:delay": "tsx scripts/diagnose-delay.ts",
