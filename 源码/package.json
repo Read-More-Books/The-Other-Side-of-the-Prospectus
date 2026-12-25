@@ -103,5 +103,8 @@
       "artifactName": "Flipside-${version}.exe",
       "deleteAppDataOnUninstall": false
     }
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }

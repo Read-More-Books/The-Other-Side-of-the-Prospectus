@@ -15,12 +15,12 @@
 
 ## 快速开始
 
-目标平台是 Windows 10/11 x64；需要 Node.js 20 或更高版本。PowerShell：
+目标平台是 Windows 10/11 x64；需要 Node.js 22.12 或更高版本（含 npm）。PowerShell：
 
 ```powershell
 git clone https://github.com/Read-More-Books/The-Other-Side-of-the-Prospectus.git
 cd "The-Other-Side-of-the-Prospectus\源码"
-npm install
+npm ci            # 按 package-lock.json 安装依赖（本次实测 357 个包）
 npm run dev       # 编译主进程，启动 Vite(5173) + Electron
 npm run verify    # 数据校验 + 类型检查 + 全量 Vitest
 npm run build     # 数据校验 + 类型检查 + 主进程/preload + 渲染层产物
@@ -28,7 +28,9 @@ npm run smoke     # 构建后用 Electron 真实 IPC 跑流程（需要可用桌
 npm run package   # electron-builder 生成 release/Flipside-<version>.exe
 ```
 
-本次实测：`npm run verify` 通过（24 个测试文件、165 条测试），`npm run build` 四步通过；`npm run smoke` 在当前执行环境里未完成，详见交接文档。`npm run package` 本次未重跑。
+`npm ci` 后即可运行 `verify` / `build`，不需要先有 Electron 运行时。首次执行 `npm run dev`、`npm run smoke` 或 `npm start` 时，Electron 45 才会按需下载 Windows 运行时到 `node_modules/electron/dist/`（本次实测约 239 MB，不随仓库分发）。
+
+2026-12-25 在远端提交 `fa818a6` 的全新克隆里复验（Windows、Node v26.15.0、npm 11.21.3）：`npm ci` 成功（357 个包）；`npm run verify` 通过（24 个测试文件、165 条测试）；`npm run build` 四步通过。`npm run smoke` 的构建阶段通过，但 Electron 在当前自动化环境启动即以 `-2147483645` 退出，需在可用的 Windows 桌面终端补跑；`npm run package` 本次未重跑。详见[交接文档的验证记录](文档/开发交接_2026-12-25.md#5-验证记录本机实测)。
 
 ## 源码导览
 
@@ -63,4 +65,5 @@ npm run package   # electron-builder 生成 release/Flipside-<version>.exe
 ## 协作约定
 
 - 只改与当前任务相关的文件；`node_modules/`、`dist*/`、`release/`、`*.exe`、`素材/`、`旧版本/`、`临时/`、`_workspace/` 等已由 `.gitignore` 排除，不要为提交文档强行纳入大二进制。
+- 文本文件由 [`.gitattributes`](.gitattributes) 统一按 LF 检出；源码纯度测试也兼容已有的 CRLF 工作区，不要删除该策略。
 - 提交前至少运行 `npm run verify`；涉及构建或发布时另跑 `npm run build` / `npm run smoke` / `npm run package`，并在交接或提交说明中区分实测与未测。
