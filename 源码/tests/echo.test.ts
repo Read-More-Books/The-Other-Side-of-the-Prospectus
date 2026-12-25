@@ -16,7 +16,8 @@ function stateWithPlans(): ReturnType<typeof createGame> {
 
 describe('第 4 条 事件位与 C 位纯度', () => {
   it('pickEchoSlot 不含队列调用（源码级纯度）', () => {
-    const source = fs.readFileSync(path.resolve('src/core/nodeRules.ts'), 'utf8');
+    // Windows 上 core.autocrlf=true 可能把检出内容转成 CRLF；源码检查不应依赖检出换行风格。
+    const source = fs.readFileSync(path.resolve('src/core/nodeRules.ts'), 'utf8').replace(/\r\n/g, '\n');
     const start = source.indexOf('export function pickEchoSlot');
     expect(start).toBeGreaterThanOrEqual(0);
     const end = source.indexOf('\n}\n', start);
